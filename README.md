@@ -1,0 +1,107 @@
+# FinHot MCP & Public Financial Intelligence API
+
+[![Website](https://img.shields.io/badge/Website-FinHot%20EN-0f172a)](https://finhot.wangdada8208.xyz/en)
+[![Chinese Edition](https://img.shields.io/badge/中文版-金融热榜-1d4ed8)](https://finhot.wangdada8208.xyz)
+[![MCP](https://img.shields.io/badge/MCP-Streamable%20HTTP-059669)](https://finhot.wangdada8208.xyz/en/agent)
+[![OpenAPI](https://img.shields.io/badge/OpenAPI-3.1-6366f1)](https://finhot.wangdada8208.xyz/openapi-v1.json)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+
+[中文说明](./README.zh-CN.md)
+
+Connect AI agents, coding assistants, and financial workflows to **[FinHot](https://finhot.wangdada8208.xyz/en)** — a signal-first, bilingual (English & Chinese) China and global financial market intelligence stream clustered by story across 27 primary regulatory filings and financial wires, with a daily brief published at 08:00 UTC+8.
+
+**No API key required.** All MCP tools, REST API v1 endpoints, Agent Markdown endpoints, `llms.txt`, and RSS feeds are anonymous and read-only.
+
+---
+
+## Remote MCP Server
+
+- **Endpoint**: `https://finhot.wangdada8208.xyz/api/mcp`
+- **Transport**: Remote Streamable HTTP (MCP `2024-11-05`, server v4.0.0)
+- **Authentication**: None (read-only public access)
+- **Languages**: Pass `"lang": "en"` for English or `"lang": "zh"` for Chinese in any tool call.
+
+### Quick Setup
+
+#### Cursor / Windsurf / Cline / Claude Desktop (Streamable HTTP)
+
+```json
+{
+  "mcpServers": {
+    "finhot": {
+      "url": "https://finhot.wangdada8208.xyz/api/mcp"
+    }
+  }
+}
+```
+
+#### Claude Code / CLI
+
+```bash
+claude mcp add --transport http finhot https://finhot.wangdada8208.xyz/api/mcp
+```
+
+### Available MCP Tools (7)
+
+| Tool | Description | Key Parameters |
+|---|---|---|
+| `finhot_get_latest` | Latest curated or all-public market items (`24h` / `7d`) | `window`, `mode`, `category`, `limit`, `lang` |
+| `finhot_search` | Search the last 7 days by company, topic, ticker, or person | `q`, `window`, `category`, `limit`, `lang` |
+| `finhot_get_hot_topics` | Current Top 10 trending financial events ranked by multi-source signal | `limit`, `lang` |
+| `finhot_get_story` | Evolving timeline, latest development, AI digest, and related events for a story | `public_id`, `report_limit`, `lang` |
+| `finhot_get_daily` | Curated daily market brief (latest or `YYYY-MM-DD`) | `date`, `lang` |
+| `finhot_get_weekly` | Weekly market review grouped by theme | `week`, `lang` |
+| `finhot_get_monthly` | Monthly financial intelligence synthesis | `month`, `lang` |
+
+---
+
+## Public REST API, Agent Markdown & `llms.txt`
+
+| Surface | English URL | Chinese URL |
+|---|---|---|
+| Curated Home | https://finhot.wangdada8208.xyz/en | https://finhot.wangdada8208.xyz/ |
+| Trending Events | https://finhot.wangdada8208.xyz/en/hot | https://finhot.wangdada8208.xyz/hot |
+| Daily Brief | https://finhot.wangdada8208.xyz/en/daily | https://finhot.wangdada8208.xyz/daily |
+| Topics Index (37 Hubs) | https://finhot.wangdada8208.xyz/en/topics | https://finhot.wangdada8208.xyz/topics |
+| Agent Access Guide | https://finhot.wangdada8208.xyz/en/agent | https://finhot.wangdada8208.xyz/agent |
+| `llms.txt` | https://finhot.wangdada8208.xyz/en/llms.txt | https://finhot.wangdada8208.xyz/llms.txt |
+| Agent Markdown Index | https://finhot.wangdada8208.xyz/api/v1/agent?lang=en | https://finhot.wangdada8208.xyz/api/v1/agent |
+| REST API v1 (Latest Items) | https://finhot.wangdada8208.xyz/api/v1/items?lang=en | https://finhot.wangdada8208.xyz/api/v1/items |
+| REST API v1 (Hot Topics) | https://finhot.wangdada8208.xyz/api/v1/hot-topics?lang=en | https://finhot.wangdada8208.xyz/api/v1/hot-topics |
+| OpenAPI 3.1 Spec | https://finhot.wangdada8208.xyz/openapi-v1.json | https://finhot.wangdada8208.xyz/openapi-v1.json |
+
+---
+
+## Bilingual RSS Feeds
+
+Subscribe in Feedly, Folo (Follow), Inoreader, NetNewsWire, or any RSS reader:
+
+- **English Curated Feed (Recommended)**: `https://finhot.wangdada8208.xyz/en/feed.xml`
+- **English Daily Brief RSS**: `https://finhot.wangdada8208.xyz/en/feed/daily.xml`
+- **English Weekly Review RSS**: `https://finhot.wangdada8208.xyz/en/feed/weekly.xml`
+- **Chinese Curated Feed**: `https://finhot.wangdada8208.xyz/feed.xml`
+- **Chinese Daily Brief RSS**: `https://finhot.wangdada8208.xyz/feed/daily.xml`
+- **Category Feeds**: `/en/feed/category/{macro|market|company|capital|industry|regulation|opinion}.xml`
+
+---
+
+## Runnable Examples (Zero Dependencies)
+
+```bash
+# Node.js 20+ — test remote MCP tools/list and finhot_get_hot_topics
+node examples/mcp-demo.mjs
+
+# Python 3 — fetch curated English items and trending stories via REST API v1
+python3 examples/rest-demo.py
+```
+
+---
+
+## Data Coverage & Attribution
+
+- **27 primary & financial wire sources** covering China regulatory announcements (CSRC, PBOC, SAFE, NBS, CNINFO), US SEC filings (Nvidia, Apple, Microsoft, Amazon, Alibaba, JD, PDD, Baidu, NIO), and real-time market wires.
+- Please attribute FinHot with a link back to the corresponding story/item URL when redistributing summaries.
+
+## License
+
+MIT © [FinHot](https://finhot.wangdada8208.xyz/en)

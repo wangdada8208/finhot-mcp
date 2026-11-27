@@ -1,0 +1,71 @@
+# 金融热榜（FinHot）MCP 与开放金融情报接口
+
+[English Documentation](./README.md)
+
+将 AI 助手、编程代理与金融研究流程一键接入 **[金融热榜（FinHot）](https://finhot.wangdada8208.xyz)** —— 覆盖 27 个监管公告、SEC 披露与财经快讯源的中英双语金融市场情报流，按事件聚合时间线，每日北京时间 08:00 发布精选日报。
+
+**免密钥、零注册、开箱即用。** 全部 MCP 工具、REST API v1、Agent Markdown 接口、`llms.txt` 与 RSS 订阅均为公开只读服务。
+
+---
+
+## 远程 MCP 服务
+
+- **接口地址**：`https://finhot.wangdada8208.xyz/api/mcp`
+- **协议**：Remote Streamable HTTP（MCP `2024-11-05`，v4.0.0）
+- **语言切换**：调用任意工具时传 `"lang": "zh"`（中文）或 `"lang": "en"`（英文）。
+
+### 客户端配置示例（Cursor / Windsurf / Cline / Claude Desktop）
+
+```json
+{
+  "mcpServers": {
+    "finhot": {
+      "url": "https://finhot.wangdada8208.xyz/api/mcp"
+    }
+  }
+}
+```
+
+### 7 个只读 MCP 工具
+
+| 工具名 | 用途 | 常用参数 |
+|---|---|---|
+| `finhot_get_latest` | 获取最近 24 小时或 7 天精选 / 全量金融快讯 | `window`, `mode`, `category`, `limit`, `lang` |
+| `finhot_search` | 按公司、行业、主题或人物检索近 7 天情报 | `q`, `window`, `category`, `limit`, `lang` |
+| `finhot_get_hot_topics` | 获取当前 Top 10 热门金融事件排行 | `limit`, `lang` |
+| `finhot_get_story` | 查看单个事件的演进时间线、AI 摘要与关联报道 | `public_id`, `report_limit`, `lang` |
+| `finhot_get_daily` | 获取每日金融精选日报（最新一期或指定日期） | `date`, `lang` |
+| `finhot_get_weekly` | 获取每周金融重点复盘 | `week`, `lang` |
+| `finhot_get_monthly` | 获取月度金融情报综述 | `month`, `lang` |
+
+---
+
+## 网页入口、开放接口与 RSS 订阅
+
+- **中文版主页**：https://finhot.wangdada8208.xyz/
+- **英文版主页**：https://finhot.wangdada8208.xyz/en
+- **热门事件榜**：https://finhot.wangdada8208.xyz/hot （英文：https://finhot.wangdada8208.xyz/en/hot ）
+- **每日简报**：https://finhot.wangdada8208.xyz/daily （英文：https://finhot.wangdada8208.xyz/en/daily ）
+- **专题页（37 个金融专题）**：https://finhot.wangdada8208.xyz/topics
+- **Agent 接入指南**：https://finhot.wangdada8208.xyz/agent
+- **`llms.txt`**：https://finhot.wangdada8208.xyz/llms.txt （英文：https://finhot.wangdada8208.xyz/en/llms.txt ）
+- **OpenAPI 3.1 文档**：https://finhot.wangdada8208.xyz/openapi-v1.json
+- **中文精选 RSS**：`https://finhot.wangdada8208.xyz/feed.xml`
+- **中文日报 RSS**：`https://finhot.wangdada8208.xyz/feed/daily.xml`
+- **英文精选 RSS**：`https://finhot.wangdada8208.xyz/en/feed.xml`
+
+---
+
+## 零依赖运行示例
+
+```bash
+# Node.js 20+：调用远程 MCP 工具列表与热门事件
+node examples/mcp-demo.mjs
+
+# Python 3：调用 REST API v1 获取中英文快讯与热榜
+python3 examples/rest-demo.py
+```
+
+## 开源协议
+
+MIT © [金融热榜 FinHot](https://finhot.wangdada8208.xyz)
