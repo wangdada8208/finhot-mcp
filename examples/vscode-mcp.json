@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "finhot": {
+      "type": "http",
+      "url": "https://finhot.wangdada8208.xyz/api/mcp"
+    }
+  }
+}

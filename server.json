@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.wangdada8208/finhot",
+  "title": "FinHot",
+  "description": "Bilingual China and global finance news, trending stories, and market briefs.",
+  "repository": {
+    "url": "https://github.com/wangdada8208/finhot-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "websiteUrl": "https://finhot.wangdada8208.xyz/en",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://finhot.wangdada8208.xyz/api/mcp"
+    }
+  ]
+}

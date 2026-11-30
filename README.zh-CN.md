@@ -53,10 +53,17 @@
 - **中文精选 RSS**：`https://finhot.wangdada8208.xyz/feed.xml`
 - **中文日报 RSS**：`https://finhot.wangdada8208.xyz/feed/daily.xml`
 - **英文精选 RSS**：`https://finhot.wangdada8208.xyz/en/feed.xml`
+- **OPML 一键导入文件**：[`finhot.opml`](./finhot.opml)（聚合中文/英文精选与日报 RSS，可导入 Feedly、Folo、Inoreader、NetNewsWire 等阅读器）
 
 ---
 
 ## 零依赖运行示例
+
+客户端配置文件：
+
+- [`examples/mcp-config.json`](./examples/mcp-config.json)：Cursor、Windsurf、Claude Desktop 及兼容 MCP 客户端的 `mcpServers` 配置。
+- [`examples/vscode-mcp.json`](./examples/vscode-mcp.json)：VS Code `.vscode/mcp.json` 格式。
+- [`examples/claude-code.sh`](./examples/claude-code.sh)：Claude Code 一键配置脚本。
 
 ```bash
 # Node.js 20+：调用远程 MCP 工具列表与热门事件

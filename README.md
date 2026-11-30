@@ -42,6 +42,12 @@ Connect AI agents, coding assistants, and financial workflows to **[FinHot](http
 claude mcp add --transport http finhot https://finhot.wangdada8208.xyz/api/mcp
 ```
 
+Ready-to-copy client files are in [`examples/`](./examples):
+
+- [`examples/mcp-config.json`](./examples/mcp-config.json) — portable `mcpServers` config for Cursor, Windsurf, Claude Desktop, and compatible MCP clients.
+- [`examples/vscode-mcp.json`](./examples/vscode-mcp.json) — VS Code `.vscode/mcp.json` format (`servers` + `type: "http"`).
+- [`examples/claude-code.sh`](./examples/claude-code.sh) — copy-paste Claude Code setup script.
+
 ### Available MCP Tools (7)
 
 | Tool | Description | Key Parameters |
@@ -83,6 +89,7 @@ Subscribe in Feedly, Folo (Follow), Inoreader, NetNewsWire, or any RSS reader:
 - **Chinese Curated Feed**: `https://finhot.wangdada8208.xyz/feed.xml`
 - **Chinese Daily Brief RSS**: `https://finhot.wangdada8208.xyz/feed/daily.xml`
 - **Category Feeds**: `/en/feed/category/{macro|market|company|capital|industry|regulation|opinion}.xml`
+- **OPML Import Bundle**: [`finhot.opml`](./finhot.opml) — one-click import of the curated and daily English + Chinese feeds into Feedly, Folo, Inoreader, NetNewsWire, and other OPML-compatible readers.
 
 ---
 

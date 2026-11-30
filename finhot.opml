@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>FinHot — Bilingual Financial Intelligence Feeds</title>
+    <dateCreated>Mon, 30 Nov 2026 14:15:15 GMT</dateCreated>
+    <ownerName>FinHot</ownerName>
+  </head>
+  <body>
+    <outline text="FinHot English" title="FinHot English">
+      <outline type="rss" text="FinHot — Curated" title="FinHot — Curated" xmlUrl="https://finhot.wangdada8208.xyz/en/feed.xml" htmlUrl="https://finhot.wangdada8208.xyz/en" />
+      <outline type="rss" text="FinHot Daily Brief" title="FinHot Daily Brief" xmlUrl="https://finhot.wangdada8208.xyz/en/feed/daily.xml" htmlUrl="https://finhot.wangdada8208.xyz/en/daily" />
+    </outline>
+    <outline text="金融热榜中文" title="金融热榜中文">
+      <outline type="rss" text="金融热榜 — 精选" title="金融热榜 — 精选" xmlUrl="https://finhot.wangdada8208.xyz/feed.xml" htmlUrl="https://finhot.wangdada8208.xyz/" />
+      <outline type="rss" text="金融热榜 日报" title="金融热榜 日报" xmlUrl="https://finhot.wangdada8208.xyz/feed/daily.xml" htmlUrl="https://finhot.wangdada8208.xyz/daily" />
+    </outline>
+  </body>
+</opml>
