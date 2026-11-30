@@ -4,6 +4,7 @@
 [![Chinese Edition](https://img.shields.io/badge/中文版-金融热榜-1d4ed8)](https://finhot.wangdada8208.xyz)
 [![MCP](https://img.shields.io/badge/MCP-Streamable%20HTTP-059669)](https://finhot.wangdada8208.xyz/en/agent)
 [![Glama MCP Score](https://glama.ai/mcp/connectors/xyz.wangdada8208.finhot/fin-hot/badges/score.svg)](https://glama.ai/mcp/connectors/xyz.wangdada8208.finhot/fin-hot)
+[![FinHot on mcp.tc](https://mcp.tc/i/finhot/badge.svg)](https://mcp.tc/i/finhot)
 [![OpenAPI](https://img.shields.io/badge/OpenAPI-3.1-6366f1)](https://finhot.wangdada8208.xyz/openapi-v1.json)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
