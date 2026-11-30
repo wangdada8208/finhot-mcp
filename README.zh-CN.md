@@ -52,8 +52,9 @@
 - **OpenAPI 3.1 文档**：https://finhot.wangdada8208.xyz/openapi-v1.json
 - **中文精选 RSS**：`https://finhot.wangdada8208.xyz/feed.xml`
 - **中文日报 RSS**：`https://finhot.wangdada8208.xyz/feed/daily.xml`
+- **中文周报 RSS**：`https://finhot.wangdada8208.xyz/feed/weekly.xml`
 - **英文精选 RSS**：`https://finhot.wangdada8208.xyz/en/feed.xml`
-- **OPML 一键导入文件**：[`finhot.opml`](./finhot.opml)（聚合中文/英文精选与日报 RSS，可导入 Feedly、Folo、Inoreader、NetNewsWire 等阅读器）
+- **OPML 一键导入文件**：[`finhot.opml`](./finhot.opml)（聚合中文/英文精选、日报与周报 RSS，可导入 Feedly、Folo、Inoreader、NetNewsWire 等阅读器）
 
 ---
 
