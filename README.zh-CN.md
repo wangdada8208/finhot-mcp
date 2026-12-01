@@ -26,6 +26,14 @@
 }
 ```
 
+### Gemini CLI 扩展
+
+```bash
+gemini extensions install https://github.com/wangdada8208/finhot-mcp
+```
+
+仓库根目录已内置 `gemini-extension.json`，Gemini CLI 可直接加载托管版 FinHot MCP 服务，无需 API 密钥。
+
 ### 7 个只读 MCP 工具
 
 | 工具名 | 用途 | 常用参数 |

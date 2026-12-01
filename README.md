@@ -43,6 +43,14 @@ Connect AI agents, coding assistants, and financial workflows to **[FinHot](http
 claude mcp add --transport http finhot https://finhot.wangdada8208.xyz/api/mcp
 ```
 
+#### Gemini CLI extension
+
+```bash
+gemini extensions install https://github.com/wangdada8208/finhot-mcp
+```
+
+The repository root includes `gemini-extension.json`, so Gemini CLI can load the hosted FinHot MCP server without any API key.
+
 Ready-to-copy client files are in [`examples/`](./examples):
 
 - [`examples/mcp-config.json`](./examples/mcp-config.json) — portable `mcpServers` config for Cursor, Windsurf, Claude Desktop, and compatible MCP clients.

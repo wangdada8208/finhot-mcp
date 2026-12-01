@@ -1,0 +1,14 @@
+{
+  "name": "finhot",
+  "version": "1.0.1",
+  "description": "Bilingual China and global finance news, trending stories, and market briefs.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "finhot": {
+      "url": "https://finhot.wangdada8208.xyz/api/mcp",
+      "type": "http",
+      "timeout": 30000,
+      "description": "Read-only bilingual China and global financial market intelligence."
+    }
+  }
+}
