@@ -7,8 +7,17 @@
     "url": "https://github.com/wangdada8208/finhot-mcp",
     "source": "github"
   },
-  "version": "1.0.0",
+  "version": "1.0.2",
   "websiteUrl": "https://finhot.wangdada8208.xyz/en",
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/wangdada8208/finhot-mcp/main/assets/icon-400.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "400x400"
+      ]
+    }
+  ],
   "remotes": [
     {
       "type": "streamable-http",

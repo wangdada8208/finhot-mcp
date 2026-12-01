@@ -1,6 +1,6 @@
 {
   "name": "finhot",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Bilingual China and global finance news, trending stories, and market briefs.",
   "contextFileName": "GEMINI.md",
   "mcpServers": {
