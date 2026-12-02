@@ -12,7 +12,7 @@
 
 Connect AI agents, coding assistants, and financial workflows to **[FinHot](https://finhot.wangdada8208.xyz/en)** — a signal-first, bilingual (English & Chinese) China and global financial market intelligence stream clustered by story across 27 primary regulatory filings and financial wires, with a daily brief published at 08:00 UTC+8.
 
-**No API key required.** All MCP tools, REST API v1 endpoints, Agent Markdown endpoints, `llms.txt`, and RSS feeds are anonymous and read-only.
+**No API key required.** All MCP tools, REST API v1 endpoints, Agent Markdown endpoints, `llms.txt`, and RSS feeds are anonymous and read-only. Third-party directories: [Glama](https://glama.ai/mcp/connectors/xyz.wangdada8208.finhot/fin-hot), [mcp.tc](https://mcp.tc/i/finhot), [Brelsford Open MCP Registry](https://bounty.brelsfordsoftware.com/registry/servers/xyz.wangdada8208.finhot%2Ffinhot), and [TradingAIHub](https://tradingaihub.com/tools/finhot-mcp/).
 
 ---
 
