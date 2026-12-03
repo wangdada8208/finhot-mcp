@@ -13,7 +13,9 @@
 
 Connect AI agents, coding assistants, and financial workflows to **[FinHot](https://finhot.wangdada8208.xyz/en)** — a signal-first, bilingual (English & Chinese) China and global financial market intelligence stream clustered by story across 27 primary regulatory filings and financial wires, with a daily brief published at 08:00 UTC+8.
 
-**No API key required.** All MCP tools, REST API v1 endpoints, Agent Markdown endpoints, `llms.txt`, and RSS feeds are anonymous and read-only. Third-party directories: [Glama](https://glama.ai/mcp/connectors/xyz.wangdada8208.finhot/fin-hot), [mcp.tc](https://mcp.tc/i/finhot), [mcptry](https://mcptry.com/servers/io.github.wangdada8208/finhot), [Awesome MCP Servers](https://sagargupta.online/awesome-mcp-servers/?q=FinHot), [Brelsford Open MCP Registry](https://bounty.brelsfordsoftware.com/registry/servers/xyz.wangdada8208.finhot%2Ffinhot), and [TradingAIHub](https://tradingaihub.com/tools/finhot-mcp/).
+**No API key required.** All MCP tools, REST API v1 endpoints, Agent Markdown endpoints, `llms.txt`, and RSS feeds are anonymous and read-only. Third-party directories: [Glama](https://glama.ai/mcp/connectors/xyz.wangdada8208.finhot/fin-hot), [mcp.tc](https://mcp.tc/i/finhot), [mcptry](https://mcptry.com/servers/io.github.wangdada8208/finhot), [Awesome MCP Servers](https://sagargupta.online/awesome-mcp-servers/?q=FinHot), [mcpHQ Awesome MCP Servers](https://mcphq.org/servers/finhot/), [Reqistry](https://reqistry.dev/apis/finhot-financial-intelligence-api), [TechTools Launchpad](https://techtools.cz/tools/launchpad/?tool=15779), [Brelsford Open MCP Registry](https://bounty.brelsfordsoftware.com/registry/servers/xyz.wangdada8208.finhot%2Ffinhot), and [TradingAIHub](https://tradingaihub.com/tools/finhot-mcp/).
+
+The upstream [marcelscruz/public-apis README](https://github.com/marcelscruz/public-apis/blob/main/README.md#finance) also includes FinHot. The [publicapis.dev resource page](https://publicapis.dev/resource/finhot/19uitdeg) is currently a preview. The public website listing is still queued.
 
 ---
 

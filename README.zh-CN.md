@@ -4,7 +4,9 @@
 
 将 AI 助手、编程代理与金融研究流程一键接入 **[金融热榜（FinHot）](https://finhot.wangdada8208.xyz)** —— 覆盖 27 个监管公告、SEC 披露与财经快讯源的中英双语金融市场情报流，按事件聚合时间线，每日北京时间 08:00 发布精选日报。
 
-**免密钥、零注册、开箱即用。** 全部 MCP 工具、REST API v1、Agent Markdown 接口、`llms.txt` 与 RSS 订阅均为公开只读服务。第三方目录：[Glama A 级](https://glama.ai/mcp/connectors/xyz.wangdada8208.finhot/fin-hot)、[mcp.tc](https://mcp.tc/i/finhot)、[mcptry](https://mcptry.com/servers/io.github.wangdada8208/finhot)、[Awesome MCP Servers](https://sagargupta.online/awesome-mcp-servers/?q=FinHot)、[Brelsford Open MCP Registry](https://bounty.brelsfordsoftware.com/registry/servers/xyz.wangdada8208.finhot%2Ffinhot)、[TradingAIHub](https://tradingaihub.com/tools/finhot-mcp/)。
+**免密钥、零注册、开箱即用。** 全部 MCP 工具、REST API v1、Agent Markdown 接口、`llms.txt` 与 RSS 订阅均为公开只读服务。第三方目录：[Glama A 级](https://glama.ai/mcp/connectors/xyz.wangdada8208.finhot/fin-hot)、[mcp.tc](https://mcp.tc/i/finhot)、[mcptry](https://mcptry.com/servers/io.github.wangdada8208/finhot)、[Awesome MCP Servers](https://sagargupta.online/awesome-mcp-servers/?q=FinHot)、[mcpHQ Awesome MCP Servers](https://mcphq.org/servers/finhot/)、[Reqistry](https://reqistry.dev/apis/finhot-financial-intelligence-api)、[TechTools Launchpad](https://techtools.cz/tools/launchpad/?tool=15779)、[Brelsford Open MCP Registry](https://bounty.brelsfordsoftware.com/registry/servers/xyz.wangdada8208.finhot%2Ffinhot)、[TradingAIHub](https://tradingaihub.com/tools/finhot-mcp/)。
+
+上游 [marcelscruz/public-apis README](https://github.com/marcelscruz/public-apis/blob/main/README.md#finance) 也已收录 FinHot。publicapis.dev 的[资源页](https://publicapis.dev/resource/finhot/19uitdeg)目前只是预览。网站的正式收录页仍在发布队列中。
 
 ---
 
