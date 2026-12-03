@@ -86,6 +86,9 @@ Ready-to-copy client files are in [`examples/`](./examples):
 | REST API v1 (Latest Items) | https://finhot.wangdada8208.xyz/api/v1/items?lang=en | https://finhot.wangdada8208.xyz/api/v1/items |
 | REST API v1 (Hot Topics) | https://finhot.wangdada8208.xyz/api/v1/hot-topics?lang=en | https://finhot.wangdada8208.xyz/api/v1/hot-topics |
 | OpenAPI 3.1 Spec | https://finhot.wangdada8208.xyz/openapi-v1.json | https://finhot.wangdada8208.xyz/openapi-v1.json |
+| Public Machine-Readable API Discovery · RFC 9727 Linkset | https://finhot.wangdada8208.xyz/.well-known/api-catalog | https://finhot.wangdada8208.xyz/.well-known/api-catalog |
+| Public Machine-Readable API Discovery · APIs.json Inventory | https://finhot.wangdada8208.xyz/.well-known/apis.json | https://finhot.wangdada8208.xyz/.well-known/apis.json |
+| Public Machine-Readable API Discovery · APIs.json Alias | https://finhot.wangdada8208.xyz/apis.json | https://finhot.wangdada8208.xyz/apis.json |
 
 ---
 

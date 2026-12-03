@@ -58,6 +58,9 @@ gemini extensions install https://github.com/wangdada8208/finhot-mcp
 - **Agent 接入指南**：https://finhot.wangdada8208.xyz/agent
 - **`llms.txt`**：https://finhot.wangdada8208.xyz/llms.txt （英文：https://finhot.wangdada8208.xyz/en/llms.txt ）
 - **OpenAPI 3.1 文档**：https://finhot.wangdada8208.xyz/openapi-v1.json
+- **公开机器可读 API 发现入口（RFC 9727 Linkset）**：https://finhot.wangdada8208.xyz/.well-known/api-catalog
+- **公开机器可读 API 清单（APIs.json）**：https://finhot.wangdada8208.xyz/.well-known/apis.json
+- **APIs.json 清单别名**：https://finhot.wangdada8208.xyz/apis.json
 - **中文精选 RSS**：`https://finhot.wangdada8208.xyz/feed.xml`
 - **中文日报 RSS**：`https://finhot.wangdada8208.xyz/feed/daily.xml`
 - **中文周报 RSS**：`https://finhot.wangdada8208.xyz/feed/weekly.xml`
