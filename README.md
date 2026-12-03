@@ -5,6 +5,7 @@
 [![MCP](https://img.shields.io/badge/MCP-Streamable%20HTTP-059669)](https://finhot.wangdada8208.xyz/en/agent)
 [![Glama MCP Score](https://glama.ai/mcp/connectors/xyz.wangdada8208.finhot/fin-hot/badges/score.svg)](https://glama.ai/mcp/connectors/xyz.wangdada8208.finhot/fin-hot)
 [![FinHot on mcp.tc](https://mcp.tc/i/finhot/badge.svg)](https://mcp.tc/i/finhot)
+[![Listed in Awesome MCP Servers](https://sagargupta.online/awesome-mcp-servers/badge.svg)](https://github.com/Sagargupta16/awesome-mcp-servers)
 [![OpenAPI](https://img.shields.io/badge/OpenAPI-3.1-6366f1)](https://finhot.wangdada8208.xyz/openapi-v1.json)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
@@ -12,7 +13,7 @@
 
 Connect AI agents, coding assistants, and financial workflows to **[FinHot](https://finhot.wangdada8208.xyz/en)** — a signal-first, bilingual (English & Chinese) China and global financial market intelligence stream clustered by story across 27 primary regulatory filings and financial wires, with a daily brief published at 08:00 UTC+8.
 
-**No API key required.** All MCP tools, REST API v1 endpoints, Agent Markdown endpoints, `llms.txt`, and RSS feeds are anonymous and read-only. Third-party directories: [Glama](https://glama.ai/mcp/connectors/xyz.wangdada8208.finhot/fin-hot), [mcp.tc](https://mcp.tc/i/finhot), [mcptry](https://mcptry.com/servers/io.github.wangdada8208/finhot), [Brelsford Open MCP Registry](https://bounty.brelsfordsoftware.com/registry/servers/xyz.wangdada8208.finhot%2Ffinhot), and [TradingAIHub](https://tradingaihub.com/tools/finhot-mcp/).
+**No API key required.** All MCP tools, REST API v1 endpoints, Agent Markdown endpoints, `llms.txt`, and RSS feeds are anonymous and read-only. Third-party directories: [Glama](https://glama.ai/mcp/connectors/xyz.wangdada8208.finhot/fin-hot), [mcp.tc](https://mcp.tc/i/finhot), [mcptry](https://mcptry.com/servers/io.github.wangdada8208/finhot), [Awesome MCP Servers](https://sagargupta.online/awesome-mcp-servers/?q=FinHot), [Brelsford Open MCP Registry](https://bounty.brelsfordsoftware.com/registry/servers/xyz.wangdada8208.finhot%2Ffinhot), and [TradingAIHub](https://tradingaihub.com/tools/finhot-mcp/).
 
 ---
 
