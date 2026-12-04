@@ -76,6 +76,10 @@ gemini extensions install https://github.com/wangdada8208/finhot-mcp
 
 The repository root includes `gemini-extension.json`, so Gemini CLI can load the hosted FinHot MCP server without any API key.
 
+#### Agent Plugins package
+
+The repository root also includes `plugin.json` and `mcp.json` following the Agent Plugins 1.0.0 specification. Compatible clients can discover the hosted FinHot streamable HTTP MCP server from the portable package without copying client-specific JSON.
+
 Ready-to-copy client files are in [`examples/`](./examples):
 
 - [`examples/mcp-config.json`](./examples/mcp-config.json) — portable `mcpServers` config for Cursor, Windsurf, Claude Desktop, and compatible MCP clients.

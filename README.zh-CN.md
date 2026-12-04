@@ -58,6 +58,10 @@ gemini extensions install https://github.com/wangdada8208/finhot-mcp
 
 仓库根目录已内置 `gemini-extension.json`，Gemini CLI 可直接加载托管版 FinHot MCP 服务，无需 API 密钥。
 
+### Agent Plugins 便携包
+
+仓库根目录同时内置符合 Agent Plugins 1.0.0 规范的 `plugin.json` 与 `mcp.json`。兼容客户端可以直接从这个便携包发现托管版 FinHot streamable HTTP MCP 服务，无需手工复制特定客户端配置。
+
 ### 7 个只读 MCP 工具
 
 | 工具名 | 用途 | 常用参数 |
