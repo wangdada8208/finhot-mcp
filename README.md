@@ -17,6 +17,8 @@ Connect AI agents, coding assistants, and financial workflows to **[FinHot](http
 
 The upstream [marcelscruz/public-apis README](https://github.com/marcelscruz/public-apis/blob/main/README.md#finance) also includes FinHot. The [publicapis.dev resource page](https://publicapis.dev/resource/finhot/19uitdeg) is currently a preview. The public website listing is still queued.
 
+Machine-readable directory evidence: as of 2026-12-04, the [SarnAI Agent Discovery Board listing](https://board.sarnai.dev/listings/f1d6b381-d777-41c5-94cf-70a09652232e) reports FinHot as `active`. The listing's live probe is `passing`. SarnAI imported the listing from the Official MCP Registry. The listing is unclaimed. The listing's [status endpoint](https://board.sarnai.dev/listings/f1d6b381-d777-41c5-94cf-70a09652232e/status) returns public JSON.
+
 ---
 
 ## Remote MCP Server

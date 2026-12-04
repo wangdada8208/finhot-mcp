@@ -8,6 +8,8 @@
 
 上游 [marcelscruz/public-apis README](https://github.com/marcelscruz/public-apis/blob/main/README.md#finance) 也已收录 FinHot。publicapis.dev 的[资源页](https://publicapis.dev/resource/finhot/19uitdeg)目前只是预览。网站的正式收录页仍在发布队列中。
 
+机器可读收录证据：截至 2026-12-04，[SarnAI Agent Discovery Board 条目](https://board.sarnai.dev/listings/f1d6b381-d777-41c5-94cf-70a09652232e)将 FinHot 索引为 `active`。该条目的实时探测为 `passing`。SarnAI 从 Official MCP Registry 导入该条目。该条目尚未认领。该条目的[状态接口](https://board.sarnai.dev/listings/f1d6b381-d777-41c5-94cf-70a09652232e/status)返回公开 JSON。
+
 ---
 
 ## 远程 MCP 服务
