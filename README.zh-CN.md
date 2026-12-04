@@ -4,11 +4,13 @@
 
 将 AI 助手、编程代理与金融研究流程一键接入 **[金融热榜（FinHot）](https://finhot.wangdada8208.xyz)** —— 覆盖 27 个监管公告、SEC 披露与财经快讯源的中英双语金融市场情报流，按事件聚合时间线，每日北京时间 08:00 发布精选日报。
 
-**免密钥、零注册、开箱即用。** 全部 MCP 工具、REST API v1、Agent Markdown 接口、`llms.txt` 与 RSS 订阅均为公开只读服务。第三方目录：[Glama A 级](https://glama.ai/mcp/connectors/xyz.wangdada8208.finhot/fin-hot)、[mcp.tc](https://mcp.tc/i/finhot)、[mcptry](https://mcptry.com/servers/io.github.wangdada8208/finhot)、[Awesome MCP Servers](https://sagargupta.online/awesome-mcp-servers/?q=FinHot)、[mcpHQ Awesome MCP Servers](https://mcphq.org/servers/finhot/)、[Reqistry](https://reqistry.dev/apis/finhot-financial-intelligence-api)、[TechTools Launchpad](https://techtools.cz/tools/launchpad/?tool=15779)、[WealthMCP](https://wealthmcp.ai/server/b40b3baf-a2fa-4039-a585-ccd8aad95dfd)、[Brelsford Open MCP Registry](https://bounty.brelsfordsoftware.com/registry/servers/xyz.wangdada8208.finhot%2Ffinhot)、[protogrid](https://protogrid.dev/servers/io.github.wangdada8208/finhot)、[TradingAIHub](https://tradingaihub.com/tools/finhot-mcp/)。
+**免密钥、零注册、开箱即用。** 全部 MCP 工具、REST API v1、Agent Markdown 接口、`llms.txt` 与 RSS 订阅均为公开只读服务。第三方目录：[Glama A 级](https://glama.ai/mcp/connectors/xyz.wangdada8208.finhot/fin-hot)、[mcp.tc](https://mcp.tc/i/finhot)、[mcptry](https://mcptry.com/servers/io.github.wangdada8208/finhot)、[Awesome MCP Servers](https://sagargupta.online/awesome-mcp-servers/?q=FinHot)、[mcpHQ Awesome MCP Servers](https://mcphq.org/servers/finhot/)、[Reqistry](https://reqistry.dev/apis/finhot-financial-intelligence-api)、[TechTools Launchpad](https://techtools.cz/tools/launchpad/?tool=15779)、[WealthMCP](https://wealthmcp.ai/server/b40b3baf-a2fa-4039-a585-ccd8aad95dfd)、[Brelsford Open MCP Registry](https://bounty.brelsfordsoftware.com/registry/servers/xyz.wangdada8208.finhot%2Ffinhot)、[protogrid](https://protogrid.dev/servers/io.github.wangdada8208/finhot)、[llmslist](https://llmslist.com/sites/finhot)、[TradingAIHub](https://tradingaihub.com/tools/finhot-mcp/)。
 
 上游 [marcelscruz/public-apis README](https://github.com/marcelscruz/public-apis/blob/main/README.md#finance) 也已收录 FinHot。publicapis.dev 的[资源页](https://publicapis.dev/resource/finhot/19uitdeg)目前只是预览。网站的正式收录页仍在发布队列中。
 
 WealthMCP 收录证据：公开的 [WealthMCP 条目](https://wealthmcp.ai/server/b40b3baf-a2fa-4039-a585-ccd8aad95dfd)位于 Market & Financial Data 分类，将 FinHot 标为 Community / Source MCP server，认证方式为 Auth None、托管方式为 Remote，并公开展示远程 MCP endpoint。WealthMCP 同时加入了编辑整理的使用注意事项；该条目不是验证徽章，也不是官方背书。
+
+llmslist 收录证据：截至 2026-12-04，[llmslist 条目](https://llmslist.com/sites/finhot)显示 FinHot 的 `llms.txt` 已验证可访问（HTTP 200），AI Resource Readiness 评分为 95/100。llmslist 对该条目的最近检查时间为 2026-12-03。
 
 protogrid 收录证据：截至 2026-12-04，[protogrid 条目](https://protogrid.dev/servers/io.github.wangdada8208/finhot)展示 Official MCP Registry 中的 1.0.2 版本、7 个只读工具、免认证接入、最近 30 天探测成功率 100%、p50 延迟 853 ms、p95 延迟 3290 ms。protogrid 明确说明这些信号来自官方注册表订阅源和其免凭据探测，并未进行代码审计。
 
