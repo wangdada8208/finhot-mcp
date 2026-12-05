@@ -145,12 +145,17 @@ Subscribe in Feedly, Folo (Follow), Inoreader, NetNewsWire, or any RSS reader:
 
 ## Runnable Examples (Zero Dependencies)
 
+- [`examples/selected-mirror.py`](./examples/selected-mirror.py) — bootstrap a local selected-set mirror once, save the opaque sync cursor, then apply atomic adds, edits, and removals from `/api/v1/selected/changes` without re-downloading the full set.
+
 ```bash
 # Node.js 20+ — test remote MCP tools/list and finhot_get_hot_topics
 node examples/mcp-demo.mjs
 
 # Python 3 — fetch curated English items and trending stories via REST API v1
 python3 examples/rest-demo.py
+
+# Python 3 — bootstrap or resume an exact selected-set mirror
+python3 examples/selected-mirror.py --state /tmp/finhot-selected-mirror.json
 ```
 
 ---

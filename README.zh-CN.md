@@ -114,12 +114,17 @@ gemini extensions install https://github.com/wangdada8208/finhot-mcp
 - [`examples/vscode-mcp.json`](./examples/vscode-mcp.json)：VS Code `.vscode/mcp.json` 格式。
 - [`examples/claude-code.sh`](./examples/claude-code.sh)：Claude Code 一键配置脚本。
 
+- [`examples/selected-mirror.py`](./examples/selected-mirror.py)：先对精选集合做一次本地镜像引导同步，保存不透明同步游标，再通过 `/api/v1/selected/changes` 原子应用新增、修改与移除，无需每次重新下载全量集合。
+
 ```bash
 # Node.js 20+：调用远程 MCP 工具列表与热门事件
 node examples/mcp-demo.mjs
 
 # Python 3：调用 REST API v1 获取中英文快讯与热榜
 python3 examples/rest-demo.py
+
+# Python 3：引导同步或继续同步精选集合本地镜像
+python3 examples/selected-mirror.py --state /tmp/finhot-selected-mirror.json
 ```
 
 
