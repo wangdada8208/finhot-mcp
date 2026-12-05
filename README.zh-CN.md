@@ -122,6 +122,19 @@ node examples/mcp-demo.mjs
 python3 examples/rest-demo.py
 ```
 
+
+## 覆盖范围、时间戳与修订语义
+
+FinHot 是实时监测与情报流，不是可回放任意历史时刻的行情或新闻档案库。
+
+- **覆盖窗口**：`/api/v1/items` 与 Agent 关键词搜索是滚动近期视图（24 小时或 7 天），不是完整历史档案。需要精确镜像精选集合的客户端，应先通过 `/api/v1/selected/snapshot` 做一次引导同步，再跟随 `/api/v1/selected/changes` 接收新增、修改和移除。
+- **首次发现时间**：每个 API 条目都暴露 `publishedAt`（可信的原文发布时间；未知时可为 `null`）和 `discoveredAt`（FinHot 首次收到并规范化该条目的时间）。`discoveredAt` 就是首次发现时间。排序游标是不透明值，不能从这两个字段自行推断。
+- **历史回灌**：信源首次导入或显式标记的回灌条目，在原文时间可信时按原文时间归档，不会当作新消息重新进入“今天”的实时流或推送。回灌可以扩展信源覆盖，但不代表服务提供完整的 point-in-time 历史档案。
+- **事件聚类与摘要**：故事（story）是会演进的事件聚类。新证据可以增加报道、修订标题或综述，偶尔也会合并事件；被合并的旧公开 ID 会用 308 跳转到存续事件。公开 story API 提供当前状态。AI 综述会随证据演进增量重写，并暴露 `digestUpdatedAt`；它不作为可回放历史时刻的时间序列提供。
+- **更正机制**：撤回与更正经过同一个公开读取层作用于网页、RSS、API 和 MCP。使用 snapshot/changes 的客户端会收到修改与移除，本地镜像因此能收敛到当前状态，而不是继续保留过期摘要。
+
+准确的参数与游标语义见公开 [OpenAPI 3.1 文档](https://finhot.wangdada8208.xyz/openapi-v1.json)。
+
 ## 开源协议
 
 MIT © [金融热榜 FinHot](https://finhot.wangdada8208.xyz)

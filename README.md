@@ -160,6 +160,19 @@ python3 examples/rest-demo.py
 - **27 primary & financial wire sources** covering China regulatory announcements (CSRC, PBOC, SAFE, NBS, CNINFO), US SEC filings (Nvidia, Apple, Microsoft, Amazon, Alibaba, JD, PDD, Baidu, NIO), and real-time market wires.
 - Please attribute FinHot with a link back to the corresponding story/item URL when redistributing summaries.
 
+
+### Coverage, timestamps, and revision semantics
+
+FinHot is a live monitoring and intelligence feed, not a point-in-time historical market-data archive.
+
+- **Coverage window**: `/api/v1/items` and agent keyword search are rolling recent views (24 hours or 7 days). They are not complete historical archives. Clients that need an exact mirror of the curated selected set should bootstrap once from `/api/v1/selected/snapshot` and then follow `/api/v1/selected/changes` for adds, edits, and removals.
+- **First-seen timestamps**: each API item exposes `publishedAt` (the trusted source publication time when known; it can be `null`) and `discoveredAt` (when FinHot first received and canonicalized the item). `discoveredAt` is the first-seen timestamp. Ordering cursors are opaque and must not be inferred from either field.
+- **Backfill**: initial source imports or explicit backfilled items are archived by their source time when that time is trustworthy, and they do not re-enter today's live feed or push stream as if they were new. Backfill can extend source coverage, but it does not turn the service into a complete point-in-time archive.
+- **Clusters and summaries**: stories are evolving clusters. New evidence can add reports, revise titles or digests, and occasionally merge clusters; merged public IDs redirect (308) to the surviving story. The public story API serves the current state. AI digests are rewritten incrementally as evidence evolves, expose `digestUpdatedAt`, and are not offered as an as-of historical time series.
+- **Corrections**: withdrawals and corrections flow through the same public read layer for web, RSS, API, and MCP. Snapshot/changes consumers receive edits and removals so a local mirror can converge instead of keeping stale summaries.
+
+The exact endpoint parameters and cursor semantics are documented in the public [OpenAPI 3.1 specification](https://finhot.wangdada8208.xyz/openapi-v1.json).
+
 ## License
 
 MIT © [FinHot](https://finhot.wangdada8208.xyz/en)
