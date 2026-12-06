@@ -135,6 +135,7 @@ gemini extensions install https://github.com/wangdada8208/finhot-mcp
 - [`examples/vscode-mcp.json`](./examples/vscode-mcp.json)：VS Code `.vscode/mcp.json` 格式。
 - [`examples/claude-code.sh`](./examples/claude-code.sh)：Claude Code 一键配置脚本。
 
+- [`examples/mcp-python.py`](./examples/mcp-python.py)：仅用 Python 3 标准库完成 Streamable HTTP MCP initialize/initialized 握手，列出 7 个只读工具，并打印结构化热榜证据。
 - [`examples/selected-mirror.py`](./examples/selected-mirror.py)：先对精选集合做一次本地镜像引导同步，保存不透明同步游标，再通过 `/api/v1/selected/changes` 原子应用新增、修改与移除，无需每次重新下载全量集合。
 - [`examples/report-links.py`](./examples/report-links.py)：读取最新日报、周报与月报，并打印客户端应用于署名和深层链接的中英文规范网页地址。
 - [`examples/watchlist-alerts.py`](./examples/watchlist-alerts.py)：使用 ETag 条件请求轮询关注词查询。首次运行只建立当前结果基线，不输出提醒。之后只把新出现的条目输出到 stdout。加上 `--jsonl PATH` 时，也会把同批提醒追加到 JSONL 文件。
@@ -143,6 +144,9 @@ gemini extensions install https://github.com/wangdada8208/finhot-mcp
 ```bash
 # Node.js 20+：调用远程 MCP 工具列表与热门事件
 node examples/mcp-demo.mjs
+
+# Python 3：完成 MCP 生命周期、列出工具并打印热榜证据
+python3 examples/mcp-python.py
 
 # Python 3：调用 REST API v1 获取中英文快讯与热榜
 python3 examples/rest-demo.py

@@ -167,6 +167,7 @@ Subscribe in Feedly, Folo (Follow), Inoreader, NetNewsWire, or any RSS reader:
 
 ## Runnable Examples (Zero Dependencies)
 
+- [`examples/mcp-python.py`](./examples/mcp-python.py) — use only the Python 3 standard library to run the Streamable HTTP MCP initialize/initialized handshake, list the seven read-only tools, and print structured hot-topic evidence.
 - [`examples/selected-mirror.py`](./examples/selected-mirror.py) — bootstrap a local selected-set mirror once, save the opaque sync cursor, then apply atomic adds, edits, and removals from `/api/v1/selected/changes` without re-downloading the full set.
 - [`examples/report-links.py`](./examples/report-links.py) — fetch the latest daily, weekly, and monthly reports and print the canonical bilingual human-readable links that clients should use for attribution and deep linking.
 - [`examples/watchlist-alerts.py`](./examples/watchlist-alerts.py) — poll a watchlist query with ETag conditional requests. The first run seeds current matches without alerts. Later runs emit only new items to stdout. With `--jsonl PATH`, it also appends the same alerts to a JSONL file.
@@ -175,6 +176,9 @@ Subscribe in Feedly, Folo (Follow), Inoreader, NetNewsWire, or any RSS reader:
 ```bash
 # Node.js 20+ — test remote MCP tools/list and finhot_get_hot_topics
 node examples/mcp-demo.mjs
+
+# Python 3 — run the MCP lifecycle, list tools, and print hot-topic evidence
+python3 examples/mcp-python.py
 
 # Python 3 — fetch curated English items and trending stories via REST API v1
 python3 examples/rest-demo.py
