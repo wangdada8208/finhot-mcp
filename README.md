@@ -168,6 +168,7 @@ Subscribe in Feedly, Folo (Follow), Inoreader, NetNewsWire, or any RSS reader:
 - [`examples/selected-mirror.py`](./examples/selected-mirror.py) — bootstrap a local selected-set mirror once, save the opaque sync cursor, then apply atomic adds, edits, and removals from `/api/v1/selected/changes` without re-downloading the full set.
 - [`examples/report-links.py`](./examples/report-links.py) — fetch the latest daily, weekly, and monthly reports and print the canonical bilingual human-readable links that clients should use for attribution and deep linking.
 - [`examples/watchlist-alerts.py`](./examples/watchlist-alerts.py) — poll a watchlist query with ETag conditional requests. The first run seeds current matches without alerts. Later runs emit only new items to stdout. With `--jsonl PATH`, it also appends the same alerts to a JSONL file.
+- [`examples/hot-topics-minimal.py`](./examples/hot-topics-minimal.py) — use the compact `limit` + `fields=minimal` hot-topics response and follow first-class `storyId` / `links.storyApi` values instead of scraping rank or reconstructing story URLs.
 
 ```bash
 # Node.js 20+ — test remote MCP tools/list and finhot_get_hot_topics
@@ -181,6 +182,9 @@ python3 examples/selected-mirror.py --state /tmp/finhot-selected-mirror.json
 
 # Python 3 — seed or poll a watchlist query for new matches
 python3 examples/watchlist-alerts.py --q Nvidia --state /tmp/finhot-nvidia-watchlist.json
+
+# Python 3 — fetch compact hot topics and first-class story links
+python3 examples/hot-topics-minimal.py --lang en --limit 5
 ```
 
 ---

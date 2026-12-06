@@ -136,6 +136,7 @@ gemini extensions install https://github.com/wangdada8208/finhot-mcp
 - [`examples/selected-mirror.py`](./examples/selected-mirror.py)：先对精选集合做一次本地镜像引导同步，保存不透明同步游标，再通过 `/api/v1/selected/changes` 原子应用新增、修改与移除，无需每次重新下载全量集合。
 - [`examples/report-links.py`](./examples/report-links.py)：读取最新日报、周报与月报，并打印客户端应用于署名和深层链接的中英文规范网页地址。
 - [`examples/watchlist-alerts.py`](./examples/watchlist-alerts.py)：使用 ETag 条件请求轮询关注词查询。首次运行只建立当前结果基线，不输出提醒。之后只把新出现的条目输出到 stdout。加上 `--jsonl PATH` 时，也会把同批提醒追加到 JSONL 文件。
+- [`examples/hot-topics-minimal.py`](./examples/hot-topics-minimal.py)：使用紧凑的 `limit` + `fields=minimal` 热榜响应，并直接读取第一层 `storyId` / `links.storyApi`，避免抓取页面排名或手工拼接故事地址。
 
 ```bash
 # Node.js 20+：调用远程 MCP 工具列表与热门事件
@@ -149,6 +150,9 @@ python3 examples/selected-mirror.py --state /tmp/finhot-selected-mirror.json
 
 # Python 3：建立关注词基线，或继续轮询新匹配条目
 python3 examples/watchlist-alerts.py --q Nvidia --state /tmp/finhot-nvidia-watchlist.json
+
+# Python 3：读取紧凑热榜与第一层故事链接
+python3 examples/hot-topics-minimal.py --lang zh --limit 5
 ```
 
 
