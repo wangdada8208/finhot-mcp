@@ -2,6 +2,20 @@
 
 FinHot is a hosted remote MCP server. Do not clone, build, install, or run any local package. No API key or account is required.
 
+## Raycast
+
+FinHot is included in Raycast's official Model Context Protocol Registry as `finhot`. Open the registry in Raycast and search for **FinHot**, or use this deeplink:
+
+```text
+raycast://extensions/raycast/model-context-protocol-registry/search-servers?context=%7B%22query%22%3A%22FinHot%22%2C%22registry%22%3A%22official%22%7D
+```
+
+Raycast connects directly to `https://finhot.wangdada8208.xyz/api/mcp` over HTTP. No account, API key, or local Node.js proxy is required in Raycast. For other MCP clients, the registry fallback is:
+
+```bash
+npx -y mcp-remote https://finhot.wangdada8208.xyz/api/mcp
+```
+
 ## Cline CLI
 
 ```bash

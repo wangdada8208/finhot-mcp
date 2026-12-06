@@ -13,7 +13,7 @@
 
 Connect AI agents, coding assistants, and financial workflows to **[FinHot](https://finhot.wangdada8208.xyz/en)** — a signal-first, bilingual (English & Chinese) China and global financial market intelligence stream clustered by story across 27 primary regulatory filings and financial wires, with a daily brief published at 08:00 UTC+8.
 
-**No API key required.** All MCP tools, REST API v1 endpoints, Agent Markdown endpoints, `llms.txt`, and RSS feeds are anonymous and read-only. Third-party directories: [Glama](https://glama.ai/mcp/connectors/io.github.wangdada8208/finhot), [mcp.tc](https://mcp.tc/i/finhot), [mcptry](https://mcptry.com/servers/io.github.wangdada8208/finhot), [Awesome MCP Servers](https://sagargupta.online/awesome-mcp-servers/?q=FinHot), [AIAnytime Awesome MCP Servers](https://github.com/AIAnytime/Awesome-MCP-Servers), [MobinX awesome-mcp-list](https://github.com/MobinX/awesome-mcp-list), [aowang-ai awesome-finance-agents](https://github.com/aowang-ai/awesome-finance-agents), [MCP Registry (ai.mcpharbor.dev)](https://ai.mcpharbor.dev/servers/io.github.wangdada8208/finhot), [mcpservers.org](https://mcpservers.org/servers/finhot-wangdada8208-xyz-en-agent), [HostedMCP](https://hostedmcp.org/servers/wangdada8208/finhot-mcp), [mcpHQ Awesome MCP Servers](https://mcphq.org/servers/finhot/), [Reqistry](https://reqistry.dev/apis/finhot-financial-intelligence-api), [TechTools Launchpad](https://techtools.cz/tools/launchpad/?tool=15779), [WealthMCP](https://wealthmcp.ai/server/b40b3baf-a2fa-4039-a585-ccd8aad95dfd), [Brelsford Open MCP Registry](https://bounty.brelsfordsoftware.com/registry/servers/xyz.wangdada8208.finhot%2Ffinhot), [protogrid](https://protogrid.dev/servers/io.github.wangdada8208/finhot), [llmslist](https://llmslist.com/sites/finhot), [LLMS Central](https://llmscentral.com/domain/finhot.wangdada8208.xyz), [AI-Powered MCP Directory](https://ai-powered.com/mcp/finhot), [AgentAtlas](https://agentatlas.dev/servers/io-github-wangdada8208-finhot/), [Gemini CLI Extensions gallery](https://geminicli.com/extensions/?q=finhot), [TradingAIHub](https://tradingaihub.com/tools/finhot-mcp/), [Prowl](https://prowlrank.com/service/finhot), and [wangzhe3224 awesome-systematic-trading](https://github.com/wangzhe3224/awesome-systematic-trading).
+**No API key required.** All MCP tools, REST API v1 endpoints, Agent Markdown endpoints, `llms.txt`, and RSS feeds are anonymous and read-only. Third-party directories: [Glama](https://glama.ai/mcp/connectors/io.github.wangdada8208/finhot), [Raycast MCP Registry](https://github.com/raycast/extensions/tree/main/extensions/model-context-protocol-registry), [mcp.tc](https://mcp.tc/i/finhot), [mcptry](https://mcptry.com/servers/io.github.wangdada8208/finhot), [Awesome MCP Servers](https://sagargupta.online/awesome-mcp-servers/?q=FinHot), [AIAnytime Awesome MCP Servers](https://github.com/AIAnytime/Awesome-MCP-Servers), [MobinX awesome-mcp-list](https://github.com/MobinX/awesome-mcp-list), [aowang-ai awesome-finance-agents](https://github.com/aowang-ai/awesome-finance-agents), [MCP Registry (ai.mcpharbor.dev)](https://ai.mcpharbor.dev/servers/io.github.wangdada8208/finhot), [mcpservers.org](https://mcpservers.org/servers/finhot-wangdada8208-xyz-en-agent), [HostedMCP](https://hostedmcp.org/servers/wangdada8208/finhot-mcp), [mcpHQ Awesome MCP Servers](https://mcphq.org/servers/finhot/), [Reqistry](https://reqistry.dev/apis/finhot-financial-intelligence-api), [TechTools Launchpad](https://techtools.cz/tools/launchpad/?tool=15779), [WealthMCP](https://wealthmcp.ai/server/b40b3baf-a2fa-4039-a585-ccd8aad95dfd), [Brelsford Open MCP Registry](https://bounty.brelsfordsoftware.com/registry/servers/xyz.wangdada8208.finhot%2Ffinhot), [protogrid](https://protogrid.dev/servers/io.github.wangdada8208/finhot), [llmslist](https://llmslist.com/sites/finhot), [LLMS Central](https://llmscentral.com/domain/finhot.wangdada8208.xyz), [AI-Powered MCP Directory](https://ai-powered.com/mcp/finhot), [AgentAtlas](https://agentatlas.dev/servers/io-github-wangdada8208-finhot/), [Gemini CLI Extensions gallery](https://geminicli.com/extensions/?q=finhot), [TradingAIHub](https://tradingaihub.com/tools/finhot-mcp/), [Prowl](https://prowlrank.com/service/finhot), and [wangzhe3224 awesome-systematic-trading](https://github.com/wangzhe3224/awesome-systematic-trading).
 
 The upstream [marcelscruz/public-apis README](https://github.com/marcelscruz/public-apis/blob/main/README.md#finance) also includes FinHot. The [publicapis.dev resource page](https://publicapis.dev/resource/finhot/19uitdeg) is currently a preview. The public website listing is still queued.
 
@@ -51,6 +51,8 @@ Prowl evidence: as of 2026-12-05, the public [Prowl service page](https://prowlr
 
 Glama registry-canonical evidence: as of 2026-12-06, Glama's legacy connector page is marked "Replaced by its MCP Registry listing" and its canonical link points to the [registry-canonical FinHot connector](https://glama.ai/mcp/connectors/io.github.wangdada8208/finhot). That page returns HTTP 200, links the public `wangdada8208/finhot-mcp` repository, reports `Healthy` status, 100.0% uptime over the last 24 hours, a 2026-12-06 02:33 probe, Remote Streamable HTTP transport, and TDQS A (4/5.0) across seven tools. These are Glama directory and probe results, not an endorsement or security audit.
 
+Raycast evidence: as of 2026-12-06, [raycast/extensions PR #34240](https://github.com/raycast/extensions/pull/34240) was merged at 2026-12-06T05:28:34Z. The upstream [Model Context Protocol Registry](https://github.com/raycast/extensions/tree/main/extensions/model-context-protocol-registry) now lists FinHot as `finhot` in its official registry data. The entry uses the hosted Streamable HTTP endpoint directly in Raycast and keeps `npx -y mcp-remote https://finhot.wangdada8208.xyz/api/mcp` as the fallback for other MCP clients. This is distribution evidence, not an endorsement or security audit.
+
 ---
 
 ## Remote MCP Server
@@ -79,6 +81,16 @@ Glama registry-canonical evidence: as of 2026-12-06, Glama's legacy connector pa
 ```bash
 claude mcp add --transport http finhot https://finhot.wangdada8208.xyz/api/mcp
 ```
+
+#### Raycast
+
+FinHot is included in Raycast's official Model Context Protocol Registry as `finhot`. In Raycast, open the registry and search for **FinHot**, or use this deeplink:
+
+```text
+raycast://extensions/raycast/model-context-protocol-registry/search-servers?context=%7B%22query%22%3A%22FinHot%22%2C%22registry%22%3A%22official%22%7D
+```
+
+Raycast connects directly to the hosted endpoint over HTTP. No account, API key, or local Node.js proxy is required in Raycast. Installation into other MCP clients can use the registry's `mcp-remote` fallback.
 
 #### Gemini CLI extension
 
