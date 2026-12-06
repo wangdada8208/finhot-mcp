@@ -140,6 +140,7 @@ gemini extensions install https://github.com/wangdada8208/finhot-mcp
 - [`examples/report-links.py`](./examples/report-links.py)：读取最新日报、周报与月报，并打印客户端应用于署名和深层链接的中英文规范网页地址。
 - [`examples/watchlist-alerts.py`](./examples/watchlist-alerts.py)：使用 ETag 条件请求轮询关注词查询。首次运行只建立当前结果基线，不输出提醒。之后只把新出现的条目输出到 stdout。加上 `--jsonl PATH` 时，也会把同批提醒追加到 JSONL 文件。
 - [`examples/hot-topics-minimal.py`](./examples/hot-topics-minimal.py)：使用紧凑的 `limit` + `fields=minimal` 热榜响应，并直接读取第一层 `storyId` / `links.storyApi`，避免抓取页面排名或手工拼接故事地址。
+- [`examples/story-lifecycle.py`](./examples/story-lifecycle.py)：跟随第一层故事链接，用 ETag 条件请求、原子状态文件和 308 规范跳转跟踪单个事件的实时修订，并如实显示 `digestUpdatedAt`。
 
 ```bash
 # Node.js 20+：调用远程 MCP 工具列表与热门事件
@@ -159,6 +160,9 @@ python3 examples/watchlist-alerts.py --q Nvidia --state /tmp/finhot-nvidia-watch
 
 # Python 3：读取紧凑热榜与第一层故事链接
 python3 examples/hot-topics-minimal.py --lang zh --limit 5
+
+# Python 3：建立或继续检查单个事件的实时修订状态
+python3 examples/story-lifecycle.py --state /tmp/finhot-story-lifecycle.json
 ```
 
 
