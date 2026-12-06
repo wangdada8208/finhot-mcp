@@ -177,6 +177,7 @@ Subscribe in Feedly, Folo (Follow), Inoreader, NetNewsWire, or any RSS reader:
 - [`examples/watchlist-alerts.py`](./examples/watchlist-alerts.py) — poll a watchlist query with ETag conditional requests. The first run seeds current matches without alerts. Later runs emit only new items to stdout. With `--jsonl PATH`, it also appends the same alerts to a JSONL file.
 - [`examples/hot-topics-minimal.py`](./examples/hot-topics-minimal.py) — use the compact `limit` + `fields=minimal` hot-topics response and follow first-class `storyId` / `links.storyApi` values instead of scraping rank or reconstructing story URLs.
 - [`examples/story-lifecycle.py`](./examples/story-lifecycle.py) — follow first-class story links and track one live story with ETag conditional requests, an atomic state file, canonical 308 redirect handling, and honest `digestUpdatedAt` output.
+- [`examples/agent-discovery-audit.py`](./examples/agent-discovery-audit.py) — audit the discovery documents, bilingual feeds, compact hot-topics API, conservative response headers, CORS, and live MCP initialize handshake before integration.
 
 ```bash
 # Node.js 20+ — test remote MCP tools/list and finhot_get_hot_topics
@@ -199,6 +200,9 @@ python3 examples/hot-topics-minimal.py --lang en --limit 5
 
 # Python 3 — seed or poll one story's live revision state
 python3 examples/story-lifecycle.py --state /tmp/finhot-story-lifecycle.json
+
+# Python 3 — audit the public agent-discovery surface before integration
+python3 examples/agent-discovery-audit.py
 ```
 
 ---
