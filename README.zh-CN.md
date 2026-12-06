@@ -146,6 +146,7 @@ gemini extensions install https://github.com/wangdada8208/finhot-mcp
 - [`examples/hot-topics-minimal.py`](./examples/hot-topics-minimal.py)：使用紧凑的 `limit` + `fields=minimal` 热榜响应，并直接读取第一层 `storyId` / `links.storyApi`，避免抓取页面排名或手工拼接故事地址。
 - [`examples/story-lifecycle.py`](./examples/story-lifecycle.py)：跟随第一层故事链接，用 ETag 条件请求、原子状态文件和 308 规范跳转跟踪单个事件的实时修订，并如实显示 `digestUpdatedAt`。
 - [`examples/agent-discovery-audit.py`](./examples/agent-discovery-audit.py)：在集成前审计公开 Agent 发现入口，包括发现文档、双语 RSS、紧凑热榜接口、保守响应头、CORS 与实时 MCP initialize 握手。
+- [`examples/api-error-handling.py`](./examples/api-error-handling.py)：只读探测类型化 `application/problem+json` 错误、ETag 重验证、浏览器预检响应头与 OpenAPI 中的 `Retry-After` 重试提示，不故意触发限流。
 
 ```bash
 # Node.js 20+：调用远程 MCP 工具列表与热门事件
@@ -171,6 +172,9 @@ python3 examples/story-lifecycle.py --state /tmp/finhot-story-lifecycle.json
 
 # Python 3：在集成前审计公开 Agent 发现入口
 python3 examples/agent-discovery-audit.py
+
+# Python 3：只读探测类型化错误、ETag 重验证、CORS 预检与重试提示
+python3 examples/api-error-handling.py
 ```
 
 
