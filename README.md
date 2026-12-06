@@ -3,7 +3,7 @@
 [![Website](https://img.shields.io/badge/Website-FinHot%20EN-0f172a)](https://finhot.wangdada8208.xyz/en)
 [![Chinese Edition](https://img.shields.io/badge/中文版-金融热榜-1d4ed8)](https://finhot.wangdada8208.xyz)
 [![MCP](https://img.shields.io/badge/MCP-Streamable%20HTTP-059669)](https://finhot.wangdada8208.xyz/en/agent)
-[![Glama MCP Score](https://glama.ai/mcp/connectors/xyz.wangdada8208.finhot/fin-hot/badges/score.svg)](https://glama.ai/mcp/connectors/xyz.wangdada8208.finhot/fin-hot)
+[![Glama MCP Score](https://glama.ai/mcp/connectors/io.github.wangdada8208/finhot/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.wangdada8208/finhot)
 [![FinHot on mcp.tc](https://mcp.tc/i/finhot/badge.svg)](https://mcp.tc/i/finhot)
 [![Listed in Awesome MCP Servers](https://sagargupta.online/awesome-mcp-servers/badge.svg)](https://github.com/Sagargupta16/awesome-mcp-servers)
 [![OpenAPI](https://img.shields.io/badge/OpenAPI-3.1-6366f1)](https://finhot.wangdada8208.xyz/openapi-v1.json)
@@ -13,7 +13,7 @@
 
 Connect AI agents, coding assistants, and financial workflows to **[FinHot](https://finhot.wangdada8208.xyz/en)** — a signal-first, bilingual (English & Chinese) China and global financial market intelligence stream clustered by story across 27 primary regulatory filings and financial wires, with a daily brief published at 08:00 UTC+8.
 
-**No API key required.** All MCP tools, REST API v1 endpoints, Agent Markdown endpoints, `llms.txt`, and RSS feeds are anonymous and read-only. Third-party directories: [Glama](https://glama.ai/mcp/connectors/xyz.wangdada8208.finhot/fin-hot), [mcp.tc](https://mcp.tc/i/finhot), [mcptry](https://mcptry.com/servers/io.github.wangdada8208/finhot), [Awesome MCP Servers](https://sagargupta.online/awesome-mcp-servers/?q=FinHot), [AIAnytime Awesome MCP Servers](https://github.com/AIAnytime/Awesome-MCP-Servers), [MobinX awesome-mcp-list](https://github.com/MobinX/awesome-mcp-list), [aowang-ai awesome-finance-agents](https://github.com/aowang-ai/awesome-finance-agents), [MCP Registry (ai.mcpharbor.dev)](https://ai.mcpharbor.dev/servers/io.github.wangdada8208/finhot), [mcpservers.org](https://mcpservers.org/servers/finhot-wangdada8208-xyz-en-agent), [HostedMCP](https://hostedmcp.org/servers/wangdada8208/finhot-mcp), [mcpHQ Awesome MCP Servers](https://mcphq.org/servers/finhot/), [Reqistry](https://reqistry.dev/apis/finhot-financial-intelligence-api), [TechTools Launchpad](https://techtools.cz/tools/launchpad/?tool=15779), [WealthMCP](https://wealthmcp.ai/server/b40b3baf-a2fa-4039-a585-ccd8aad95dfd), [Brelsford Open MCP Registry](https://bounty.brelsfordsoftware.com/registry/servers/xyz.wangdada8208.finhot%2Ffinhot), [protogrid](https://protogrid.dev/servers/io.github.wangdada8208/finhot), [llmslist](https://llmslist.com/sites/finhot), [LLMS Central](https://llmscentral.com/domain/finhot.wangdada8208.xyz), [AI-Powered MCP Directory](https://ai-powered.com/mcp/finhot), [AgentAtlas](https://agentatlas.dev/servers/io-github-wangdada8208-finhot/), [Gemini CLI Extensions gallery](https://geminicli.com/extensions/?q=finhot), [TradingAIHub](https://tradingaihub.com/tools/finhot-mcp/), [Prowl](https://prowlrank.com/service/finhot), and [wangzhe3224 awesome-systematic-trading](https://github.com/wangzhe3224/awesome-systematic-trading).
+**No API key required.** All MCP tools, REST API v1 endpoints, Agent Markdown endpoints, `llms.txt`, and RSS feeds are anonymous and read-only. Third-party directories: [Glama](https://glama.ai/mcp/connectors/io.github.wangdada8208/finhot), [mcp.tc](https://mcp.tc/i/finhot), [mcptry](https://mcptry.com/servers/io.github.wangdada8208/finhot), [Awesome MCP Servers](https://sagargupta.online/awesome-mcp-servers/?q=FinHot), [AIAnytime Awesome MCP Servers](https://github.com/AIAnytime/Awesome-MCP-Servers), [MobinX awesome-mcp-list](https://github.com/MobinX/awesome-mcp-list), [aowang-ai awesome-finance-agents](https://github.com/aowang-ai/awesome-finance-agents), [MCP Registry (ai.mcpharbor.dev)](https://ai.mcpharbor.dev/servers/io.github.wangdada8208/finhot), [mcpservers.org](https://mcpservers.org/servers/finhot-wangdada8208-xyz-en-agent), [HostedMCP](https://hostedmcp.org/servers/wangdada8208/finhot-mcp), [mcpHQ Awesome MCP Servers](https://mcphq.org/servers/finhot/), [Reqistry](https://reqistry.dev/apis/finhot-financial-intelligence-api), [TechTools Launchpad](https://techtools.cz/tools/launchpad/?tool=15779), [WealthMCP](https://wealthmcp.ai/server/b40b3baf-a2fa-4039-a585-ccd8aad95dfd), [Brelsford Open MCP Registry](https://bounty.brelsfordsoftware.com/registry/servers/xyz.wangdada8208.finhot%2Ffinhot), [protogrid](https://protogrid.dev/servers/io.github.wangdada8208/finhot), [llmslist](https://llmslist.com/sites/finhot), [LLMS Central](https://llmscentral.com/domain/finhot.wangdada8208.xyz), [AI-Powered MCP Directory](https://ai-powered.com/mcp/finhot), [AgentAtlas](https://agentatlas.dev/servers/io-github-wangdada8208-finhot/), [Gemini CLI Extensions gallery](https://geminicli.com/extensions/?q=finhot), [TradingAIHub](https://tradingaihub.com/tools/finhot-mcp/), [Prowl](https://prowlrank.com/service/finhot), and [wangzhe3224 awesome-systematic-trading](https://github.com/wangzhe3224/awesome-systematic-trading).
 
 The upstream [marcelscruz/public-apis README](https://github.com/marcelscruz/public-apis/blob/main/README.md#finance) also includes FinHot. The [publicapis.dev resource page](https://publicapis.dev/resource/finhot/19uitdeg) is currently a preview. The public website listing is still queued.
 
@@ -48,6 +48,8 @@ AgentAtlas evidence: as of 2026-12-05, the public [AgentAtlas listing](https://a
 TradingAIHub evidence: as of 2026-12-05, the public [TradingAIHub listing](https://tradingaihub.com/tools/finhot-mcp/) returns HTTP 200 and marks FinHot MCP as an official, verified market-data MCP server. The page reports that the repository and links were reachable in TradingAIHub's 2026-12-05 check, shows the hosted Streamable HTTP endpoint, anonymous read-only access, seven tools, and install instructions for multiple MCP clients. TradingAIHub's maintainer confirmed the listing in [issue #31](https://github.com/tradingaihub/awesome-finance-ai-tools/issues/31). This is directory evidence, not an endorsement or security audit.
 
 Prowl evidence: as of 2026-12-05, the public [Prowl service page](https://prowlrank.com/service/finhot) returns HTTP 200 after Prowl's free benchmark URL submission auto-registered FinHot. The public JSON reports status `active`, a raw agent-readiness score of 82/100, and a public score capped at 75/100 because the domain is unclaimed. Prowl is an agent-discovery and benchmarking directory; this is directory evidence, not an endorsement or security audit.
+
+Glama registry-canonical evidence: as of 2026-12-06, Glama's legacy connector page is marked "Replaced by its MCP Registry listing" and its canonical link points to the [registry-canonical FinHot connector](https://glama.ai/mcp/connectors/io.github.wangdada8208/finhot). That page returns HTTP 200, links the public `wangdada8208/finhot-mcp` repository, reports `Healthy` status, 100.0% uptime over the last 24 hours, a 2026-12-06 02:33 probe, Remote Streamable HTTP transport, and TDQS A (4/5.0) across seven tools. These are Glama directory and probe results, not an endorsement or security audit.
 
 ---
 
@@ -117,6 +119,8 @@ Ready-to-copy client files are in [`examples/`](./examples):
 | Curated Home | https://finhot.wangdada8208.xyz/en | https://finhot.wangdada8208.xyz/ |
 | Trending Events | https://finhot.wangdada8208.xyz/en/hot | https://finhot.wangdada8208.xyz/hot |
 | Daily Brief | https://finhot.wangdada8208.xyz/en/daily | https://finhot.wangdada8208.xyz/daily |
+| Weekly Review | https://finhot.wangdada8208.xyz/en/weekly | https://finhot.wangdada8208.xyz/weekly |
+| Monthly Synthesis | https://finhot.wangdada8208.xyz/en/monthly | https://finhot.wangdada8208.xyz/monthly |
 | Topics Index (37 Hubs) | https://finhot.wangdada8208.xyz/en/topics | https://finhot.wangdada8208.xyz/topics |
 | Agent Access Guide | https://finhot.wangdada8208.xyz/en/agent | https://finhot.wangdada8208.xyz/agent |
 | `llms.txt` | https://finhot.wangdada8208.xyz/en/llms.txt | https://finhot.wangdada8208.xyz/llms.txt |
@@ -128,6 +132,8 @@ Ready-to-copy client files are in [`examples/`](./examples):
 | Public Machine-Readable API Discovery · RFC 9727 Linkset | https://finhot.wangdada8208.xyz/.well-known/api-catalog | https://finhot.wangdada8208.xyz/.well-known/api-catalog |
 | Public Machine-Readable API Discovery · APIs.json Inventory | https://finhot.wangdada8208.xyz/.well-known/apis.json | https://finhot.wangdada8208.xyz/.well-known/apis.json |
 | Public Machine-Readable API Discovery · APIs.json Alias | https://finhot.wangdada8208.xyz/apis.json | https://finhot.wangdada8208.xyz/apis.json |
+
+Examples of crawlable topic hubs: [Tech & AI](https://finhot.wangdada8208.xyz/en/topics/tech-ai), [US Stocks](https://finhot.wangdada8208.xyz/en/topics/us-stock), [Macro & Policy](https://finhot.wangdada8208.xyz/en/topics/macro-policy), [Semiconductors](https://finhot.wangdada8208.xyz/en/topics/semiconductor), and [Crude Oil](https://finhot.wangdada8208.xyz/en/topics/oil).
 
 ---
 
@@ -148,6 +154,7 @@ Subscribe in Feedly, Folo (Follow), Inoreader, NetNewsWire, or any RSS reader:
 ## Runnable Examples (Zero Dependencies)
 
 - [`examples/selected-mirror.py`](./examples/selected-mirror.py) — bootstrap a local selected-set mirror once, save the opaque sync cursor, then apply atomic adds, edits, and removals from `/api/v1/selected/changes` without re-downloading the full set.
+- [`examples/report-links.py`](./examples/report-links.py) — fetch the latest daily, weekly, and monthly reports and print the canonical bilingual human-readable links that clients should use for attribution and deep linking.
 
 ```bash
 # Node.js 20+ — test remote MCP tools/list and finhot_get_hot_topics
