@@ -147,6 +147,7 @@ gemini extensions install https://github.com/wangdada8208/finhot-mcp
 - [`examples/story-lifecycle.py`](./examples/story-lifecycle.py)：跟随第一层故事链接，用 ETag 条件请求、原子状态文件和 308 规范跳转跟踪单个事件的实时修订，并如实显示 `digestUpdatedAt`。
 - [`examples/agent-discovery-audit.py`](./examples/agent-discovery-audit.py)：在集成前审计公开 Agent 发现入口，包括发现文档、双语 RSS、紧凑热榜接口、保守响应头、CORS 与实时 MCP initialize 握手。
 - [`examples/api-error-handling.py`](./examples/api-error-handling.py)：只读探测类型化 `application/problem+json` 错误、ETag 重验证、浏览器预检响应头与 OpenAPI 中的 `Retry-After` 重试提示，不故意触发限流。
+- [`examples/rss-feed-monitor.py`](./examples/rss-feed-monitor.py)：监测内置 FinHot 订阅组、用 `--opml` 导入的订阅源，或用 `--feed-url` 添加的专题分类 RSS。它使用 ETag 条件请求与原子状态文件。首次运行只建立当前条目基线，除非传 `--emit-existing`；之后只对新出现条目输出 item 记录。
 
 ```bash
 # Node.js 20+：调用远程 MCP 工具列表与热门事件
@@ -175,6 +176,9 @@ python3 examples/agent-discovery-audit.py
 
 # Python 3：只读探测类型化错误、ETag 重验证、CORS 预检与重试提示
 python3 examples/api-error-handling.py
+
+# Python 3：建立 RSS 基线或继续轮询，仅输出新出现条目的 JSONL
+python3 examples/rss-feed-monitor.py --opml finhot.opml --state /tmp/finhot-rss-monitor.json
 ```
 
 
