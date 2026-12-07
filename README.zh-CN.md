@@ -17,7 +17,7 @@ WealthMCP 收录证据：公开的 [WealthMCP 条目](https://wealthmcp.ai/serve
 
 llmslist 收录证据：截至 2026-12-04，[llmslist 条目](https://llmslist.com/sites/finhot)显示 FinHot 的 `llms.txt` 已验证可访问（HTTP 200），AI Resource Readiness 评分为 95/100。llmslist 对该条目的最近检查时间为 2026-12-03。
 
-protogrid 收录证据：截至 2026-12-04，[protogrid 条目](https://protogrid.dev/servers/io.github.wangdada8208/finhot)展示 Official MCP Registry 中的 1.0.2 版本、7 个只读工具、免认证接入、最近 30 天探测成功率 100%、p50 延迟 853 ms、p95 延迟 3290 ms。protogrid 明确说明这些信号来自官方注册表订阅源和其免凭据探测，并未进行代码审计。
+protogrid 收录证据：截至 2026-12-07，[protogrid 条目](https://protogrid.dev/servers/io.github.wangdada8208/finhot)返回 HTTP 200，且已镜像 Official MCP Registry 的 1.0.3 版本；页面继续展示 7 个只读工具与免凭证接入说明。protogrid 明确说明这些信号来自官方注册表订阅源和其免凭据探测，并未进行代码审计。
 
 补充目录证据：截至 2026-12-04，[LLMS Central](https://llmscentral.com/domain/finhot.wangdada8208.xyz) 已通过公开域名接口提供 FinHot 的实时 `llms.txt`。[AI-Powered MCP Directory 条目](https://ai-powered.com/mcp/finhot)镜像 Official MCP Registry 元数据，列出 7 个工具，将服务标为免费、远程、只读，并报告最近 30 天探测应答率 100%。AI-Powered 同时提供 [Markdown 版本](https://ai-powered.com/mcp/finhot.md)。
 
