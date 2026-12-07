@@ -2,7 +2,7 @@
 
 [English Documentation](./README.md)
 
-将 AI 助手、编程代理与金融研究流程一键接入 **[金融热榜（FinHot）](https://finhot.wangdada8208.xyz)** —— 覆盖 27 个监管公告、SEC 披露与财经快讯源的中英双语金融市场情报流，按事件聚合时间线，每日北京时间 08:00 发布精选日报。
+将 AI 助手、编程代理与金融研究流程一键接入 **[金融热榜（FinHot）](https://finhot.wangdada8208.xyz/zh)** —— 覆盖 27 个监管公告、SEC 披露与财经快讯源的中英双语金融市场情报流，按事件聚合时间线，每日北京时间 08:00 发布精选日报。
 
 **免密钥、零注册、开箱即用。** 全部 MCP 工具、REST API v1、Agent Markdown 接口、`llms.txt` 与 RSS 订阅均为公开只读服务。第三方目录：[Glama A 级](https://glama.ai/mcp/connectors/io.github.wangdada8208/finhot)、[Raycast MCP Registry](https://github.com/raycast/extensions/tree/main/extensions/model-context-protocol-registry)、[mcp.tc](https://mcp.tc/i/finhot)、[mcptry](https://mcptry.com/servers/io.github.wangdada8208/finhot)、[Awesome MCP Servers](https://sagargupta.online/awesome-mcp-servers/?q=FinHot)、[AIAnytime Awesome MCP Servers](https://github.com/AIAnytime/Awesome-MCP-Servers)、[MobinX awesome-mcp-list](https://github.com/MobinX/awesome-mcp-list)、[aowang-ai awesome-finance-agents](https://github.com/aowang-ai/awesome-finance-agents)、[MCP Registry（ai.mcpharbor.dev）](https://ai.mcpharbor.dev/servers/io.github.wangdada8208/finhot)、[mcpservers.org](https://mcpservers.org/servers/finhot-wangdada8208-xyz-en-agent)、[HostedMCP](https://hostedmcp.org/servers/wangdada8208/finhot-mcp)、[mcpHQ Awesome MCP Servers](https://mcphq.org/servers/finhot/)、[Reqistry](https://reqistry.dev/apis/finhot-financial-intelligence-api)、[TechTools Launchpad](https://techtools.cz/tools/launchpad/?tool=15779)、[WealthMCP](https://wealthmcp.ai/server/b40b3baf-a2fa-4039-a585-ccd8aad95dfd)、[Brelsford Open MCP Registry](https://bounty.brelsfordsoftware.com/registry/servers/xyz.wangdada8208.finhot%2Ffinhot)、[protogrid](https://protogrid.dev/servers/io.github.wangdada8208/finhot)、[llmslist](https://llmslist.com/sites/finhot)、[LLMS Central](https://llmscentral.com/domain/finhot.wangdada8208.xyz)、[AI-Powered MCP Directory](https://ai-powered.com/mcp/finhot)、[AgentAtlas](https://agentatlas.dev/servers/io-github-wangdada8208-finhot/)、[Gemini CLI Extensions gallery](https://geminicli.com/extensions/?q=finhot)、[TradingAIHub](https://tradingaihub.com/tools/finhot-mcp/)、[Prowl](https://prowlrank.com/service/finhot)、[wangzhe3224 awesome-systematic-trading](https://github.com/wangzhe3224/awesome-systematic-trading)、[MCP Collection](https://mcpcollection.com/server/finhot)、[mcpi](https://mcpi.app/servers/finhot)、[rss.mobi](https://rss.mobi/feed/finhot-wangdada8208-xyz/)。
 
@@ -108,7 +108,7 @@ gemini extensions install https://github.com/wangdada8208/finhot-mcp
 
 ## 网页入口、开放接口与 RSS 订阅
 
-- **中文版主页**：https://finhot.wangdada8208.xyz/
+- **中文版主页**：https://finhot.wangdada8208.xyz/zh
 - **英文版主页**：https://finhot.wangdada8208.xyz/en
 - **热门事件榜**：https://finhot.wangdada8208.xyz/hot （英文：https://finhot.wangdada8208.xyz/en/hot ）
 - **每日简报**：https://finhot.wangdada8208.xyz/daily （英文：https://finhot.wangdada8208.xyz/en/daily ）
@@ -200,4 +200,4 @@ FinHot 是实时监测与情报流，不是可回放任意历史时刻的行情�
 
 ## 开源协议
 
-MIT © [金融热榜 FinHot](https://finhot.wangdada8208.xyz)
+MIT © [金融热榜 FinHot](https://finhot.wangdada8208.xyz/zh)

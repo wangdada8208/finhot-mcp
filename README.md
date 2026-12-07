@@ -1,7 +1,7 @@
 # FinHot MCP & Public Financial Intelligence API
 
 [![Website](https://img.shields.io/badge/Website-FinHot%20EN-0f172a)](https://finhot.wangdada8208.xyz/en)
-[![Chinese Edition](https://img.shields.io/badge/中文版-金融热榜-1d4ed8)](https://finhot.wangdada8208.xyz)
+[![Chinese Edition](https://img.shields.io/badge/中文版-金融热榜-1d4ed8)](https://finhot.wangdada8208.xyz/zh)
 [![MCP](https://img.shields.io/badge/MCP-Streamable%20HTTP-059669)](https://finhot.wangdada8208.xyz/en/agent)
 [![Glama MCP Score](https://glama.ai/mcp/connectors/io.github.wangdada8208/finhot/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.wangdada8208/finhot)
 [![FinHot on mcp.tc](https://mcp.tc/i/finhot/badge.svg)](https://mcp.tc/i/finhot)
@@ -134,7 +134,7 @@ Ready-to-copy client files are in [`examples/`](./examples):
 
 | Surface | English URL | Chinese URL |
 |---|---|---|
-| Curated Home | https://finhot.wangdada8208.xyz/en | https://finhot.wangdada8208.xyz/ |
+| Curated Home | https://finhot.wangdada8208.xyz/en | https://finhot.wangdada8208.xyz/zh |
 | Trending Events | https://finhot.wangdada8208.xyz/en/hot | https://finhot.wangdada8208.xyz/hot |
 | Daily Brief | https://finhot.wangdada8208.xyz/en/daily | https://finhot.wangdada8208.xyz/daily |
 | Weekly Review | https://finhot.wangdada8208.xyz/en/weekly | https://finhot.wangdada8208.xyz/weekly |
