@@ -1,0 +1,17 @@
+{
+  "name": "finhot",
+  "version": "1.0.3",
+  "description": "Bilingual China and global financial intelligence through a free, anonymous, read-only hosted MCP server.",
+  "author": {
+    "name": "wangdada8208",
+    "url": "https://github.com/wangdada8208"
+  },
+  "repository": "https://github.com/wangdada8208/finhot-mcp",
+  "homepage": "https://finhot.wangdada8208.xyz/en/agent",
+  "license": "MIT",
+  "keywords": [
+    "finhot",
+    "finhot finance",
+    "china market intelligence"
+  ]
+}

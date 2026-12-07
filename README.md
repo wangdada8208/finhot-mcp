@@ -121,7 +121,7 @@ The repository root includes `gemini-extension.json`, so Gemini CLI can load the
 
 #### Agent Plugins package
 
-The repository root also includes `plugin.json` and `mcp.json` following the Agent Plugins 1.0.0 specification. Compatible clients can discover the hosted FinHot streamable HTTP MCP server from the portable package without copying client-specific JSON.
+The repository root also includes `plugin.json` and `mcp.json` following the Agent Plugins 1.0.0 specification. Compatible clients can discover the hosted FinHot streamable HTTP MCP server from the portable package without copying client-specific JSON. For Grok Build-compatible plugin packaging, the repository also includes `.mcp.json`, `.grok-plugin/plugin.json`, and a least-privilege `skills/finhot/SKILL.md` usage guide; all of them point to the same anonymous hosted endpoint and execute no local code.
 
 Ready-to-copy client files are in [`examples/`](./examples):
 

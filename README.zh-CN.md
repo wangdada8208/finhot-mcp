@@ -103,7 +103,7 @@ gemini extensions install https://github.com/wangdada8208/finhot-mcp
 
 ### Agent Plugins 便携包
 
-仓库根目录同时内置符合 Agent Plugins 1.0.0 规范的 `plugin.json` 与 `mcp.json`。兼容客户端可以直接从这个便携包发现托管版 FinHot streamable HTTP MCP 服务，无需手工复制特定客户端配置。
+仓库根目录同时内置符合 Agent Plugins 1.0.0 规范的 `plugin.json` 与 `mcp.json`。兼容客户端可以直接从这个便携包发现托管版 FinHot streamable HTTP MCP 服务，无需手工复制特定客户端配置。仓库还内置面向 Grok Build 兼容插件目录的 `.mcp.json`、`.grok-plugin/plugin.json` 与最小权限使用说明 `skills/finhot/SKILL.md`；它们都指向同一个匿名托管端点，不执行任何本地代码。
 
 ### 7 个只读 MCP 工具
 
