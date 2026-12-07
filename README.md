@@ -74,6 +74,14 @@ rss.mobi evidence: as of 2026-12-06, the public rss.mobi RSS directory has separ
 
 </details>
 
+### Technical deep dives
+
+- [Caching a Public API for Agents: ETags, Edge Hits, and 304s](https://dev.to/wangdada8208/caching-a-public-api-for-agents-etags-edge-hits-and-304s-4om5) — production cache measurements and the client-side polling contract.
+- [Designing API Errors Agents Can Recover From](https://dev.to/wangdada8208/designing-api-errors-agents-can-recover-from-52ma) — typed problem details, request IDs, revalidation, CORS preflight, and retry hints.
+- [Audit a Public MCP Server Before You Connect an Agent](https://dev.to/wangdada8208/audit-a-public-mcp-server-before-you-connect-an-agent-3h9p) — a runnable pre-integration discovery and safety audit.
+- [Packaging a remote MCP server so agents can actually install it](https://dev.to/wangdada8208/packaging-a-remote-mcp-server-so-agents-can-actually-install-it-1jkd) — registry metadata, client manifests, icons, and install checks.
+- [A snapshot-and-changes mirror for a live financial news API](https://dev.to/wangdada8208/a-snapshot-and-changes-mirror-for-a-live-financial-news-api-5d30) — cursor-based mirroring without repeated full downloads.
+
 ---
 
 ## Remote MCP Server
