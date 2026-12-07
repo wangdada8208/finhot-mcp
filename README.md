@@ -180,6 +180,7 @@ Subscribe in Feedly, Folo (Follow), Inoreader, NetNewsWire, or any RSS reader:
 - [`examples/agent-discovery-audit.py`](./examples/agent-discovery-audit.py) — audit the discovery documents, bilingual feeds, compact hot-topics API, conservative response headers, CORS, and live MCP initialize handshake before integration.
 - [`examples/api-error-handling.py`](./examples/api-error-handling.py) — probe typed `application/problem+json` errors, ETag revalidation, browser preflight headers, and documented `Retry-After` hints without triggering rate limits.
 - [`examples/rss-feed-monitor.py`](./examples/rss-feed-monitor.py) — monitor the built-in FinHot feed set, feeds imported with `--opml`, or category feeds added with `--feed-url`. The monitor uses ETag conditional requests and an atomic state file. First runs seed current items unless `--emit-existing` is passed. Later runs emit item records only for newly observed items.
+- [`examples/feed-health-check.py`](./examples/feed-health-check.py) — read `finhot.opml` by default, plus repeatable `--feed-url` additions, then fetch feeds read-only and print one compact JSON health report covering HTTP status, content type, RSS structure, item dates, duplicate GUID/link values, and ETag/Last-Modified validators. Fetch or parse failures exit nonzero unless `--no-fail` is set.
 
 ```bash
 # Node.js 20+ — test remote MCP tools/list and finhot_get_hot_topics
@@ -211,6 +212,9 @@ python3 examples/api-error-handling.py
 
 # Python 3 — seed or poll RSS feeds and emit only newly observed items as JSONL
 python3 examples/rss-feed-monitor.py --opml finhot.opml --state /tmp/finhot-rss-monitor.json
+
+# Python 3 — check the OPML feed set and print a compact JSON health report
+python3 examples/feed-health-check.py
 ```
 
 ---

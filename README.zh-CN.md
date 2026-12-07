@@ -148,6 +148,7 @@ gemini extensions install https://github.com/wangdada8208/finhot-mcp
 - [`examples/agent-discovery-audit.py`](./examples/agent-discovery-audit.py)：在集成前审计公开 Agent 发现入口，包括发现文档、双语 RSS、紧凑热榜接口、保守响应头、CORS 与实时 MCP initialize 握手。
 - [`examples/api-error-handling.py`](./examples/api-error-handling.py)：只读探测类型化 `application/problem+json` 错误、ETag 重验证、浏览器预检响应头与 OpenAPI 中的 `Retry-After` 重试提示，不故意触发限流。
 - [`examples/rss-feed-monitor.py`](./examples/rss-feed-monitor.py)：监测内置 FinHot 订阅组、用 `--opml` 导入的订阅源，或用 `--feed-url` 添加的专题分类 RSS。它使用 ETag 条件请求与原子状态文件。首次运行只建立当前条目基线，除非传 `--emit-existing`；之后只对新出现条目输出 item 记录。
+- [`examples/feed-health-check.py`](./examples/feed-health-check.py)：默认读取 `finhot.opml`，也可重复添加 `--feed-url`；只读抓取订阅源并输出一行紧凑 JSON 健康报告，检查 HTTP 状态、内容类型、RSS 结构、条目日期、GUID/链接重复以及 ETag/Last-Modified 重验证头。抓取或解析失败时以非零状态退出，除非传入 `--no-fail`。
 
 ```bash
 # Node.js 20+：调用远程 MCP 工具列表与热门事件
@@ -179,6 +180,9 @@ python3 examples/api-error-handling.py
 
 # Python 3：建立 RSS 基线或继续轮询，仅输出新出现条目的 JSONL
 python3 examples/rss-feed-monitor.py --opml finhot.opml --state /tmp/finhot-rss-monitor.json
+
+# Python 3：检查 OPML 订阅组健康并输出紧凑 JSON 报告
+python3 examples/feed-health-check.py
 ```
 
 
