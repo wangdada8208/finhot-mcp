@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "finhot",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "Free, anonymous, read-only bilingual financial intelligence MCP server and REST API.",
   "author": {
     "name": "wangdada8208",
