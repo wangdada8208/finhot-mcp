@@ -67,6 +67,7 @@ rss.mobi 收录证据：截至 2026-12-06，公开的 rss.mobi RSS 目录已分�
 
 ### 技术深入文章
 
+- [What 44.7K IndexNow Submissions Taught Me About Search Discovery](https://dev.to/wangdada8208/what-447k-indexnow-submissions-taught-me-about-search-discovery-30lo)：为什么提交量只是发现信号，不代表收录、排名或流量。
 - [Caching a Public API for Agents: ETags, Edge Hits, and 304s](https://dev.to/wangdada8208/caching-a-public-api-for-agents-etags-edge-hits-and-304s-4om5)：生产缓存实测与客户端轮询契约。
 - [Designing API Errors Agents Can Recover From](https://dev.to/wangdada8208/designing-api-errors-agents-can-recover-from-52ma)：类型化 problem details、请求 ID、重验证、CORS 预检与重试提示。
 - [Audit a Public MCP Server Before You Connect an Agent](https://dev.to/wangdada8208/audit-a-public-mcp-server-before-you-connect-an-agent-3h9p)：可运行的接入前发现与安全审计。

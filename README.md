@@ -76,6 +76,7 @@ rss.mobi evidence: as of 2026-12-06, the public rss.mobi RSS directory has separ
 
 ### Technical deep dives
 
+- [What 44.7K IndexNow Submissions Taught Me About Search Discovery](https://dev.to/wangdada8208/what-447k-indexnow-submissions-taught-me-about-search-discovery-30lo) — why submission counts are discovery signals, not indexing, ranking, or traffic.
 - [Caching a Public API for Agents: ETags, Edge Hits, and 304s](https://dev.to/wangdada8208/caching-a-public-api-for-agents-etags-edge-hits-and-304s-4om5) — production cache measurements and the client-side polling contract.
 - [Designing API Errors Agents Can Recover From](https://dev.to/wangdada8208/designing-api-errors-agents-can-recover-from-52ma) — typed problem details, request IDs, revalidation, CORS preflight, and retry hints.
 - [Audit a Public MCP Server Before You Connect an Agent](https://dev.to/wangdada8208/audit-a-public-mcp-server-before-you-connect-an-agent-3h9p) — a runnable pre-integration discovery and safety audit.
