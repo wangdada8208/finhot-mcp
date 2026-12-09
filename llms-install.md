@@ -2,6 +2,10 @@
 
 FinHot is a hosted remote MCP server. Do not clone, build, install, or run any local package. No API key or account is required.
 
+## ToolSDK MCP Registry
+
+FinHot is available in the ToolSDK MCP Registry as `@toolsdk-remote/finhot`. The public index entry resolves to `packages/finance-fintech/finhot.json`, and the published package uses the hosted Streamable HTTP endpoint `https://finhot.wangdada8208.xyz/api/mcp`. FinHot itself needs no API key or account. Any ToolSDK gateway deployment, account, or authorization layer is separate from FinHot.
+
 ## Raycast
 
 FinHot is included in Raycast's official Model Context Protocol Registry as `finhot`. Open the registry in Raycast and search for **FinHot**, or use this deeplink:
