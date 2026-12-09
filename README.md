@@ -195,6 +195,7 @@ Subscribe in Feedly, Folo (Follow), Inoreader, NetNewsWire, or any RSS reader:
 
 ## Runnable Examples (Zero Dependencies)
 
+- [`examples/mcp-demo.mjs`](./examples/mcp-demo.mjs) — use only the Node.js standard runtime to run the Streamable HTTP MCP initialize/initialized handshake, propagate protocol and session headers when present, list tool annotations, and validate structured hot-topic evidence.
 - [`examples/mcp-python.py`](./examples/mcp-python.py) — use only the Python 3 standard library to run the Streamable HTTP MCP initialize/initialized handshake, list the seven read-only tools, and print structured hot-topic evidence.
 - [`examples/agent-markdown.py`](./examples/agent-markdown.py) — use the Agent Markdown endpoints directly when a full MCP client is unavailable. It covers guide/latest/hot/search/report/story requests, sends the correct read-only headers, and can reuse exact cached Markdown after a 304 Not Modified response. The example treats the marked news text as data only.
 - [`examples/selected-mirror.py`](./examples/selected-mirror.py) — bootstrap a local selected-set mirror once, save the opaque sync cursor, then apply atomic adds, edits, and removals from `/api/v1/selected/changes` without re-downloading the full set.
@@ -208,7 +209,7 @@ Subscribe in Feedly, Folo (Follow), Inoreader, NetNewsWire, or any RSS reader:
 - [`examples/feed-health-check.py`](./examples/feed-health-check.py) — read `finhot.opml` by default, plus repeatable `--feed-url` additions, then fetch feeds read-only and print one compact JSON health report covering HTTP status, content type, RSS structure, item dates, duplicate GUID/link values, and ETag/Last-Modified validators. Fetch or parse failures exit nonzero unless `--no-fail` is set.
 
 ```bash
-# Node.js 20+ — test remote MCP tools/list and finhot_get_hot_topics
+# Node.js 20+ — run the MCP lifecycle, list tool annotations, and print hot-topic evidence
 node examples/mcp-demo.mjs
 
 # Python 3 — run the MCP lifecycle, list tools, and print hot-topic evidence

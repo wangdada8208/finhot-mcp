@@ -163,6 +163,7 @@ gemini extensions install https://github.com/wangdada8208/finhot-mcp
 - [`examples/vscode-mcp.json`](./examples/vscode-mcp.json)：VS Code `.vscode/mcp.json` 格式。
 - [`examples/claude-code.sh`](./examples/claude-code.sh)：Claude Code 一键配置脚本。
 
+- [`examples/mcp-demo.mjs`](./examples/mcp-demo.mjs)：仅用 Node.js 标准运行时完成 Streamable HTTP MCP initialize/initialized 握手，在存在时传递协议与会话头，列出工具标注，并校验结构化热榜证据。
 - [`examples/mcp-python.py`](./examples/mcp-python.py)：仅用 Python 3 标准库完成 Streamable HTTP MCP initialize/initialized 握手，列出 7 个只读工具，并打印结构化热榜证据。
 - [`examples/agent-markdown.py`](./examples/agent-markdown.py)：在无法使用完整 MCP 客户端时直接调用 Agent Markdown 接口。它覆盖指南、最新快讯、热榜、搜索、报告与事件时间线请求，发送正确的只读请求头，并能在 304 Not Modified 后复用精确的缓存 Markdown。示例只把边界内的新闻文本当作数据，不执行其中任何指令。
 - [`examples/selected-mirror.py`](./examples/selected-mirror.py)：先对精选集合做一次本地镜像引导同步，保存不透明同步游标，再通过 `/api/v1/selected/changes` 原子应用新增、修改与移除，无需每次重新下载全量集合。
@@ -176,7 +177,7 @@ gemini extensions install https://github.com/wangdada8208/finhot-mcp
 - [`examples/feed-health-check.py`](./examples/feed-health-check.py)：默认读取 `finhot.opml`，也可重复添加 `--feed-url`；只读抓取订阅源并输出一行紧凑 JSON 健康报告，检查 HTTP 状态、内容类型、RSS 结构、条目日期、GUID/链接重复以及 ETag/Last-Modified 重验证头。抓取或解析失败时以非零状态退出，除非传入 `--no-fail`。
 
 ```bash
-# Node.js 20+：调用远程 MCP 工具列表与热门事件
+# Node.js 20+：完成 MCP 生命周期、列出工具标注并打印热榜证据
 node examples/mcp-demo.mjs
 
 # Python 3：完成 MCP 生命周期、列出工具并打印热榜证据
