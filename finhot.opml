@@ -10,11 +10,13 @@
       <outline type="rss" text="FinHot — Curated" title="FinHot — Curated" xmlUrl="https://finhot.wangdada8208.xyz/en/feed.xml" htmlUrl="https://finhot.wangdada8208.xyz/en" />
       <outline type="rss" text="FinHot Daily Brief" title="FinHot Daily Brief" xmlUrl="https://finhot.wangdada8208.xyz/en/feed/daily.xml" htmlUrl="https://finhot.wangdada8208.xyz/en/daily" />
       <outline type="rss" text="FinHot Weekly Review" title="FinHot Weekly Review" xmlUrl="https://finhot.wangdada8208.xyz/en/feed/weekly.xml" htmlUrl="https://finhot.wangdada8208.xyz/en/weekly" />
+      <outline type="rss" text="FinHot Monthly Review" title="FinHot Monthly Review" xmlUrl="https://finhot.wangdada8208.xyz/en/feed/monthly.xml" htmlUrl="https://finhot.wangdada8208.xyz/en/monthly" />
     </outline>
     <outline text="金融热榜中文" title="金融热榜中文">
       <outline type="rss" text="金融热榜 — 精选" title="金融热榜 — 精选" xmlUrl="https://finhot.wangdada8208.xyz/feed.xml" htmlUrl="https://finhot.wangdada8208.xyz/" />
       <outline type="rss" text="金融热榜 日报" title="金融热榜 日报" xmlUrl="https://finhot.wangdada8208.xyz/feed/daily.xml" htmlUrl="https://finhot.wangdada8208.xyz/daily" />
       <outline type="rss" text="金融热榜 周报" title="金融热榜 周报" xmlUrl="https://finhot.wangdada8208.xyz/feed/weekly.xml" htmlUrl="https://finhot.wangdada8208.xyz/weekly" />
+      <outline type="rss" text="金融热榜 月报" title="金融热榜 月报" xmlUrl="https://finhot.wangdada8208.xyz/feed/monthly.xml" htmlUrl="https://finhot.wangdada8208.xyz/monthly" />
     </outline>
   </body>
 </opml>

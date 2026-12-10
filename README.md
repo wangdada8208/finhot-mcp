@@ -198,10 +198,13 @@ Subscribe in Feedly, Folo (Follow), Inoreader, NetNewsWire, or any RSS reader:
 - **English Curated Feed (Recommended)**: `https://finhot.wangdada8208.xyz/en/feed.xml`
 - **English Daily Brief RSS**: `https://finhot.wangdada8208.xyz/en/feed/daily.xml`
 - **English Weekly Review RSS**: `https://finhot.wangdada8208.xyz/en/feed/weekly.xml`
+- **English Monthly Review RSS**: `https://finhot.wangdada8208.xyz/en/feed/monthly.xml`
 - **Chinese Curated Feed**: `https://finhot.wangdada8208.xyz/feed.xml`
 - **Chinese Daily Brief RSS**: `https://finhot.wangdada8208.xyz/feed/daily.xml`
+- **Chinese Weekly Review RSS**: `https://finhot.wangdada8208.xyz/feed/weekly.xml`
+- **Chinese Monthly Review RSS**: `https://finhot.wangdada8208.xyz/feed/monthly.xml`
 - **Category Feeds**: `/en/feed/category/{macro|market|company|capital|industry|regulation|opinion}.xml`
-- **OPML Import Bundle**: [`finhot.opml`](./finhot.opml) — one-click import of the curated, daily, and weekly English + Chinese feeds into Feedly, Folo, Inoreader, NetNewsWire, and other OPML-compatible readers.
+- **OPML Import Bundle**: [`finhot.opml`](./finhot.opml) — one-click import of the curated, daily, weekly, and monthly English + Chinese feeds into Feedly, Folo, Inoreader, NetNewsWire, and other OPML-compatible readers.
 
 ---
 
