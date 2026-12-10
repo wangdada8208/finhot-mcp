@@ -86,6 +86,7 @@ rss.mobi evidence: as of 2026-12-06, the public rss.mobi RSS directory has separ
 
 ### Technical deep dives
 
+- [Publishing an MCP Server to the Official Registry with GitHub Actions OIDC](https://dev.to/wangdada8208/publishing-an-mcp-server-to-the-official-registry-with-github-actions-oidc-4k2i) — OIDC registry publishing, sigstore verification, narrow permissions, and guards for tags and versions.
 - [Writing a Zero-Dependency Python Client for Streamable HTTP MCP](https://dev.to/wangdada8208/writing-a-zero-dependency-python-client-for-streamable-http-mcp-4d68) — the initialize/initialized lifecycle, SSE parsing, session headers, and validation without SDK magic.
 - [What 44.7K IndexNow Submissions Taught Me About Search Discovery](https://dev.to/wangdada8208/what-447k-indexnow-submissions-taught-me-about-search-discovery-30lo) — why submission counts are discovery signals, not indexing, ranking, or traffic.
 - [Caching a Public API for Agents: ETags, Edge Hits, and 304s](https://dev.to/wangdada8208/caching-a-public-api-for-agents-etags-edge-hits-and-304s-4om5) — production cache measurements and the client-side polling contract.
