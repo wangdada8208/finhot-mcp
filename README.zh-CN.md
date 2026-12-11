@@ -4,90 +4,7 @@
 
 将 AI 助手、编程代理与金融研究流程一键接入 **[金融热榜（FinHot）](https://finhot.wangdada8208.xyz/zh)** —— 覆盖 27 个监管公告、SEC 披露与财经快讯源的中英双语金融市场情报流，按事件聚合时间线，每日北京时间 08:00 发布精选日报。
 
-**免密钥、零注册、开箱即用。** 全部 MCP 工具、REST API v1、Agent Markdown 接口、`llms.txt` 与 RSS 订阅均为公开只读服务。主要分发渠道：[Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers/io.github.wangdada8208%2Ffinhot/versions)、[Glama A 级](https://glama.ai/mcp/connectors/io.github.wangdada8208/finhot)、[Raycast MCP Registry](https://github.com/raycast/extensions/tree/main/extensions/model-context-protocol-registry)、[ToolSDK MCP Registry](https://github.com/toolsdk-ai/toolsdk-mcp-registry/blob/main/packages/finance-fintech/finhot.json)、[Gemini CLI Extensions gallery](https://geminicli.com/extensions/?q=finhot)、[MCP Catalog](https://mcpcatalog.dev/servers/finhot)、[MCP Harbor](https://mcpharbor.app/tools/finhot/) 和 [BotMarket](https://botmarket.bot/mcp/io-github-wangdada8208-finhot)。其他已验证目录包括 [mcp.tc](https://mcp.tc/i/finhot)、[mcpservers.org](https://mcpservers.org/servers/finhot-wangdada8208-xyz-en-agent)、[MCP Collection](https://mcpcollection.com/server/finhot) 和 [Prowl](https://prowlrank.com/service/finhot)。
-
-<details>
-<summary>第三方目录收录证据（更新至 2026-12-10）</summary>
-
-已验证目录链接：[Official MCP Registry versions API](https://registry.modelcontextprotocol.io/v0/servers/io.github.wangdada8208%2Ffinhot/versions)、[Glama A 级](https://glama.ai/mcp/connectors/io.github.wangdada8208/finhot)、[Raycast MCP Registry](https://github.com/raycast/extensions/tree/main/extensions/model-context-protocol-registry)、[ToolSDK MCP Registry](https://github.com/toolsdk-ai/toolsdk-mcp-registry/blob/main/packages/finance-fintech/finhot.json)、[MCP Catalog](https://mcpcatalog.dev/servers/finhot)、[MCP Harbor](https://mcpharbor.app/tools/finhot/)、[BotMarket](https://botmarket.bot/mcp/io-github-wangdada8208-finhot)、[mcp.tc](https://mcp.tc/i/finhot)、[mcptry](https://mcptry.com/servers/io.github.wangdada8208/finhot)、[Awesome MCP Servers](https://sagargupta.online/awesome-mcp-servers/?q=FinHot)、[AIAnytime Awesome MCP Servers](https://github.com/AIAnytime/Awesome-MCP-Servers)、[MobinX awesome-mcp-list](https://github.com/MobinX/awesome-mcp-list)、[aowang-ai awesome-finance-agents](https://github.com/aowang-ai/awesome-finance-agents)、[MCP Registry（ai.mcpharbor.dev）](https://ai.mcpharbor.dev/servers/io.github.wangdada8208/finhot)、[mcpservers.org](https://mcpservers.org/servers/finhot-wangdada8208-xyz-en-agent)、[HostedMCP](https://hostedmcp.org/servers/wangdada8208/finhot-mcp)、[mcpHQ Awesome MCP Servers](https://mcphq.org/servers/finhot/)、[Reqistry](https://reqistry.dev/apis/finhot-financial-intelligence-api)、[TechTools Launchpad](https://techtools.cz/tools/launchpad/?tool=15779)、[WealthMCP](https://wealthmcp.ai/server/b40b3baf-a2fa-4039-a585-ccd8aad95dfd)、[Brelsford Open MCP Registry](https://bounty.brelsfordsoftware.com/registry/servers/xyz.wangdada8208.finhot%2Ffinhot)、[protogrid](https://protogrid.dev/servers/io.github.wangdada8208/finhot)、[llmslist](https://llmslist.com/sites/finhot)、[LLMS Central](https://llmscentral.com/domain/finhot.wangdada8208.xyz)、[AI-Powered MCP Directory](https://ai-powered.com/mcp/finhot)、[AgentAtlas](https://agentatlas.dev/servers/io-github-wangdada8208-finhot/)、[Gemini CLI Extensions gallery](https://geminicli.com/extensions/?q=finhot)、[TradingAIHub](https://tradingaihub.com/tools/finhot-mcp/)、[Prowl](https://prowlrank.com/service/finhot)、[wangzhe3224 awesome-systematic-trading](https://github.com/wangzhe3224/awesome-systematic-trading)、[AI4Finance Awesome_AI4Finance](https://github.com/AI4Finance-Foundation/Awesome_AI4Finance)、[public-apis-cn](https://github.com/llf007/public-apis-cn)、[zackchewa awesome-china-mcp](https://github.com/zackchewa/awesome-china-mcp)、[MCP Collection](https://mcpcollection.com/server/finhot)、[mcpi](https://mcpi.app/servers/finhot)、[rss.mobi](https://rss.mobi/feed/finhot-wangdada8208-xyz/)、[ZeroINTO](https://zerointo.com/mcp/io-github-wangdada8208-finhot) 与 [AIAnytime live MCP status](https://mcp.aianytime.net/s/finhot/)。
-
-上游 [marcelscruz/public-apis README](https://github.com/marcelscruz/public-apis/blob/main/README.md#finance) 也已收录 FinHot。publicapis.dev 的[资源页](https://publicapis.dev/resource/finhot/19uitdeg)目前只是预览。网站的正式收录页仍在发布队列中。
-
-Official MCP Registry v1.0.5 收录证据：截至 2026-12-10，公开的 [Official MCP Registry versions API](https://registry.modelcontextprotocol.io/v0/servers/io.github.wangdada8208%2Ffinhot/versions) 返回 HTTP 200，并列出 `io.github.wangdada8208/finhot` 版本 `1.0.5`：`status=active`、`isLatest=true`、`publishedAt` `2026-12-10T04:06:52.584362Z`。同一 API 将 v1.0.3 标为 `isLatest=false`。v1.0.5 是当前最新版本，其唯一远程接口地址精确为 `https://finhot.wangdada8208.xyz/api/mcp`。这只是注册表/分发渠道收录证据，不是官方背书或安全审计。
-
-MCP Catalog 收录证据：截至 2026-12-10，公开的 [MCP Catalog 条目](https://mcpcatalog.dev/servers/finhot) 返回 HTTP 200，标题为 `FinHot MCP Server · MCP Catalog`。其 meta description 将 FinHot 描述为免费、匿名、只读的远程 MCP server，提供中英双语中国与全球金融市场情报。这只是目录/分发渠道收录证据，不是官方背书或安全审计。
-
-MCP Harbor 收录证据：截至 2026-12-10，公开的 [MCP Harbor 条目](https://mcpharbor.app/tools/finhot/) 返回 HTTP 200，并写明 `Listed in the official MCP Registry`、`Remote MCP endpoint` 和 `Reviewed by MCP Harbor`。页面列出的远程 URL 精确为 `https://finhot.wangdada8208.xyz/api/mcp`。这只是目录/分发渠道收录证据，不是官方背书或安全审计。
-
-BotMarket 收录证据：截至 2026-12-10，公开的 [BotMarket 页面](https://botmarket.bot/mcp/io-github-wangdada8208-finhot) 返回 HTML 200，其[公开 API 记录](https://botmarket.bot/v1/mcp/io-github-wangdada8208-finhot) 返回 HTTP 200 且 `status=active`。API 记录包含 FinHot 主页、GitHub 仓库和托管 MCP endpoint `https://finhot.wangdada8208.xyz/api/mcp`。其 `mcp-registry` attribution 证明该条目已从 Official MCP Registry 公开传播，但不能证明人工审核通过。这只是目录/分发渠道收录证据，不是官方背书或安全审计。
-
-ToolSDK MCP Registry 收录证据：截至 2026-12-09，[toolsdk-ai/toolsdk-mcp-registry PR #1756](https://github.com/toolsdk-ai/toolsdk-mcp-registry/pull/1756) 已于 2026-12-09T13:53:29Z 合并，合并提交为 [`f67f88f7bf56981db97ad0dcf0234fa3c05b0cbc`](https://github.com/toolsdk-ai/toolsdk-mcp-registry/commit/f67f88f7bf56981db97ad0dcf0234fa3c05b0cbc)。注册表键为 `@toolsdk-remote/finhot`，路径为 `finance-fintech/finhot.json`，分类为 `finance-fintech`；检查时已发布索引包含 6,463 个条目。已发布 package 指向托管 Streamable HTTP endpoint `https://finhot.wangdada8208.xyz/api/mcp`，且未声明任何环境变量。检查时该仓库有 537 stars 和 1,250 forks。这只是目录/分发渠道收录证据，不是官方背书或安全审计。
-
-WealthMCP 收录证据：公开的 [WealthMCP 条目](https://wealthmcp.ai/server/b40b3baf-a2fa-4039-a585-ccd8aad95dfd)位于 Market & Financial Data 分类，将 FinHot 标为 Community / Source MCP server，认证方式为 Auth None、托管方式为 Remote，并公开展示远程 MCP endpoint。WealthMCP 同时加入了编辑整理的使用注意事项；该条目不是验证徽章，也不是官方背书。
-
-llmslist 收录证据：截至 2026-12-04，[llmslist 条目](https://llmslist.com/sites/finhot)显示 FinHot 的 `llms.txt` 已验证可访问（HTTP 200），AI Resource Readiness 评分为 95/100。llmslist 对该条目的最近检查时间为 2026-12-03。
-
-protogrid 收录证据：截至 2026-12-07，[protogrid 条目](https://protogrid.dev/servers/io.github.wangdada8208/finhot)返回 HTTP 200，且已镜像 Official MCP Registry 的 1.0.3 版本；页面继续展示 7 个只读工具与免凭证接入说明。protogrid 明确说明这些信号来自官方注册表订阅源和其免凭据探测，并未进行代码审计。
-
-补充目录证据：截至 2026-12-04，[LLMS Central](https://llmscentral.com/domain/finhot.wangdada8208.xyz) 已通过公开域名接口提供 FinHot 的实时 `llms.txt`。[AI-Powered MCP Directory 条目](https://ai-powered.com/mcp/finhot)镜像 Official MCP Registry 元数据，列出 7 个工具，将服务标为免费、远程、只读，并报告最近 30 天探测应答率 100%。AI-Powered 同时提供 [Markdown 版本](https://ai-powered.com/mcp/finhot.md)。
-
-机器可读收录证据：截至 2026-12-04，[SarnAI Agent Discovery Board 条目](https://board.sarnai.dev/listings/f1d6b381-d777-41c5-94cf-70a09652232e)将 FinHot 索引为 `active`。该条目的实时探测为 `passing`。SarnAI 从 Official MCP Registry 导入该条目。该条目尚未认领。该条目的[状态接口](https://board.sarnai.dev/listings/f1d6b381-d777-41c5-94cf-70a09652232e/status)返回公开 JSON。
-
-注册表下游证据：截至 2026-12-08，[ZeroINTO](https://zerointo.com/mcp/io-github-wangdada8208-finhot) 提供 canonical 公开页，包含托管 endpoint、Claude Code 安装命令、源码仓库与官方注册表链接；它当前已镜像注册表 v1.0.3。[AIAnytime live MCP status](https://mcp.aianytime.net/s/finhot/) 在 2026-12-06 检查中报告了无凭证 initialize 握手、7 个已发现工具、无需认证、Streamable HTTP 与 MCP 协议 2025-06-18。[AI Models Info](https://ai.tn/mcp/io-github-wangdada8208--finhot) 镜像公开安装说明；[NicheDB search API](https://nichedb.dev/api/v1/search?q=finhot&limit=10) 返回 FinHot，并包含 v1.0.3 发布后更新过的官方注册表实体。这些是下游发现信号，不是背书或安全审计。
-
-AIAnytime 收录证据：截至 2026-12-04，[AIAnytime/Awesome-MCP-Servers PR #825](https://github.com/AIAnytime/Awesome-MCP-Servers/pull/825) 已于 2026-12-04T13:16:41Z 合并。上游 [README](https://github.com/AIAnytime/Awesome-MCP-Servers/blob/main/README.md) 已列出 FinHot，[`servers/finhot.json`](https://github.com/AIAnytime/Awesome-MCP-Servers/blob/main/servers/finhot.json) 记录分类 `finance`、传输方式 `http`、接口地址 `https://finhot.wangdada8208.xyz/api/mcp` 和注册名 `io.github.wangdada8208/finhot`。该条目只是目录收录证据，不是官方背书或安全审计。
-
-MobinX 收录证据：截至 2026-12-04，[MobinX/awesome-mcp-list PR #1612](https://github.com/MobinX/awesome-mcp-list/pull/1612) 被关闭，因为维护者已在上游提交 [`2e14f7a`](https://github.com/MobinX/awesome-mcp-list/commit/2e14f7a25762e6849248d4a35ea91f71a50319bc) 中直接加入该条目。维护者评论原文是 "Added as 2e14f7a — thanks for contributing!"。上游 [README](https://github.com/MobinX/awesome-mcp-list/blob/main/README.md) 已在 Finance & Fintech 分类列出 `wangdada8208/finhot-mcp`。这不是 PR 合并，也不是审计或官方背书。
-
-aowang-ai 收录证据：截至 2026-12-05，[aowang-ai/awesome-finance-agents PR #44](https://github.com/aowang-ai/awesome-finance-agents/pull/44) 已于 2026-12-05T03:54:22Z 合并。上游英文和中文 README 已在 MCP servers / MCP 服务器分类列出 FinHot：免费、只读、托管 MCP，提供中英双语中国与全球金融新闻热榜、日报/周报/月报和事件时间线，无需 API key。复核时仓库有 112 stars。该条目只是目录收录证据，不是官方背书或安全审计。
-
-wangzhe3224 收录证据：截至 2026-12-06，[wangzhe3224/awesome-systematic-trading PR #298](https://github.com/wangzhe3224/awesome-systematic-trading/pull/298) 已于 2026-12-05T22:16:26Z 合并。上游 `master` 分支 [`Readme.md`](https://github.com/wangzhe3224/awesome-systematic-trading/blob/master/Readme.md) 已在 Data Source > Alternative 分类列出 FinHot：免密钥中英双语金融新闻、热点事件聚类、日报/周报市场情报 API，面向 news-aware quant 与 agent 工作流。提交 PR 时该仓库有 5,451 stars。该条目只是目录收录证据，不是官方背书或安全审计。
-
-AI4Finance 收录证据：截至 2026-12-07，[AI4Finance-Foundation/Awesome_AI4Finance PR #84](https://github.com/AI4Finance-Foundation/Awesome_AI4Finance/pull/84) 已于 2026-12-07T01:22:21Z 合并。上游 [README](https://github.com/AI4Finance-Foundation/Awesome_AI4Finance/blob/main/README.md) 已在 Data Sources 表列出 FinHot：免费、匿名、只读的远程 MCP server，提供中英双语中国与全球金融市场情报，无需 API key。复核时该仓库有 347 stars。该条目只是目录收录证据，不是官方背书或安全审计。
-
-public-apis-cn 收录证据：截至 2026-12-07，[llf007/public-apis-cn PR #84](https://github.com/llf007/public-apis-cn/pull/84) 已于 2026-12-06T03:29:32Z 合并。上游 [README](https://github.com/llf007/public-apis-cn/blob/main/README.md) 已在财务分类表列出 `FinHot 金融热榜`：免费匿名只读的中英双语金融新闻与市场情报 API，认证为 `No`、支持 HTTPS、支持 CORS。复核时该仓库有 1,083 stars。该条目只是目录收录证据，不是官方背书或安全审计。
-
-zackchewa 收录证据：截至 2026-12-07，[zackchewa/awesome-china-mcp PR #27](https://github.com/zackchewa/awesome-china-mcp/pull/27) 已于 2026-12-07T07:46:05Z 合并。上游 [README](https://github.com/zackchewa/awesome-china-mcp/blob/main/README.md) 已在“金融与数据 · Finance & Data (A股)”表列出 `FinHot 金融热榜`，包含托管 Streamable HTTP endpoint、公开 Agent 指南、`wangdada8208/finhot-mcp` 文档/示例仓库、匿名只读接入和 7 个工具。条目同时保留“摘要由 AI 生成、使用前核对原始链接”的透明提醒。该条目只是目录收录证据，不是官方背书或安全审计。
-
-MCP Registry 镜像收录证据：截至 2026-12-04，[ai.mcpharbor.dev 服务器页](https://ai.mcpharbor.dev/servers/io.github.wangdada8208/finhot) 和[公开 API 条目](https://ai.mcpharbor.dev/api/v0/servers/io.github.wangdada8208/finhot) 均返回 HTTP 200。该站点首页自述可搜索 80,227 个 Model Context Protocol servers。API 响应将 Official MCP Registry 同步状态标为 `active`、origin 为 `official`，并列出服务器版本 `1.0.2`、注册表元数据中的 7 个 `finhot_*` 工具名，以及 `streamable-http` 远程接口。ai.mcpharbor.dev 是大型机器可读注册表镜像和目录，不是 Official MCP Registry 本身。
-
-mcpservers.org 收录证据：截至 2026-12-04，公开的 [mcpservers.org 条目](https://mcpservers.org/servers/finhot-wangdada8208-xyz-en-agent) 将 FinHot 列在 Finance 分类，并展示托管 MCP 接口 `https://finhot.wangdada8208.xyz/api/mcp`、7 个工具、安装命令和 Limits & Safety 说明。非浏览器 HTTP 客户端访问该页可能遇到 Cloudflare challenge。该条目只是公开目录收录，不是官方背书或安全审计。
-
-HostedMCP 收录证据：截至 2026-12-04，公开的 [HostedMCP 条目](https://hostedmcp.org/servers/wangdada8208/finhot-mcp) 返回 HTTP 200，并将 FinHot MCP 列在 Finance & Market Data 分类。页面将服务标为 remote、7 tools、No API key 和 Online。在该页 4 Dec, 14:48 UTC 的检查时间点，它报告自 1 Dec 2026 以来 uptime 99.4%、median 400 ms、每 15 分钟检查一次。页面还给出 Claude Code、Cursor、VS Code、Codex 和 Gemini CLI 安装说明。这些是 HostedMCP 的探测结果，不是官方背书或安全审计。
-
-Gemini CLI gallery 收录证据：截至 2026-12-08，公开的 [Gemini CLI Extensions gallery 搜索页](https://geminicli.com/extensions/?q=finhot) 返回 HTTP 200，并包含 `@wangdada8208/finhot-mcp` 的 FinHot 扩展卡片、1.0.4 版本、MIT 许可证、GitHub 仓库链接和安装命令 `gemini extensions install https://github.com/wangdada8208/finhot-mcp`。该 gallery 明确说明所列扩展来自第三方开发者，Google 不审查、不背书、不保证其功能或安全。这只是目录收录证据，不是官方背书或安全审计。
-
-AgentAtlas 收录证据：截至 2026-12-05，公开的 [AgentAtlas 条目](https://agentatlas.dev/servers/io-github-wangdada8208-finhot/)及其 [API 记录](https://agentatlas.dev/api/servers/io-github-wangdada8208-finhot)均返回 HTTP 200。记录将 FinHot 列在 finance 分类，类型为 remote server，版本 1.0.2，并展示 GitHub 仓库、公开网站、streamable HTTP endpoint，以及 Claude Code 和 `mcp.json` 类客户端的安装说明。AgentAtlas 自述已进入 official MCP Registry 的服务会自动出现；这只是目录收录证据，不是官方背书或安全审计。
-
-TradingAIHub 收录证据：截至 2026-12-05，公开的 [TradingAIHub 条目](https://tradingaihub.com/tools/finhot-mcp/)返回 HTTP 200，并将 FinHot MCP 标为 official、verified 的 market-data MCP server。页面报告仓库与链接在 TradingAIHub 2026-12-05 检查中可达，并展示托管 Streamable HTTP endpoint、匿名只读接入、7 个工具和多个 MCP 客户端的安装说明。TradingAIHub 维护者在 [issue #31](https://github.com/tradingaihub/awesome-finance-ai-tools/issues/31) 确认该条目已上线。这只是目录收录证据，不是官方背书或安全审计。
-
-Prowl 收录证据：截至 2026-12-05，公开的 [Prowl 服务页](https://prowlrank.com/service/finhot)返回 HTTP 200；FinHot 通过 Prowl 免费 benchmark URL 提交被自动登记进目录。公开 JSON 报告状态为 `active`，原始 agent-readiness 分数为 82/100，因域名尚未认领，公开分数被封顶为 75/100。Prowl 是面向 Agent 的服务发现与测评目录；这只是目录收录证据，不是官方背书或安全审计。
-
-Glama 注册表规范页收录证据：截至 2026-12-06，Glama 旧 connector 页面已标注 “Replaced by its MCP Registry listing”，其 canonical 链接指向[注册表规范 FinHot connector](https://glama.ai/mcp/connectors/io.github.wangdada8208/finhot)。该页返回 HTTP 200，链接公开的 `wangdada8208/finhot-mcp` 仓库，并报告 `Healthy` 状态、最近 24 小时 100.0% uptime、2026-12-06 02:33 探测、Remote Streamable HTTP 传输方式，以及 7 个工具的 TDQS A（4/5.0）。这些只是 Glama 目录与探测结果，不是官方背书或安全审计。
-
-Raycast 收录证据：截至 2026-12-06，[raycast/extensions PR #34240](https://github.com/raycast/extensions/pull/34240) 已于 2026-12-06T05:28:34Z 合并。上游 [Model Context Protocol Registry](https://github.com/raycast/extensions/tree/main/extensions/model-context-protocol-registry) 已在官方注册表数据中列出 `finhot`。该条目在 Raycast 内直接使用托管 Streamable HTTP endpoint，并为其他 MCP 客户端保留 `npx -y mcp-remote https://finhot.wangdada8208.xyz/api/mcp` 备用连接方式。这只是分发渠道收录证据，不是官方背书或安全审计。
-
-MCP Collection 收录证据：截至 2026-12-06，公开的 [MCP Collection 条目](https://mcpcollection.com/server/finhot)返回 HTTP 200。页面将 FinHot 列在 Business & Payments 分类，展示 MIT 许可证、hosted/remote 可用方式、“Verified Dec 6”、从实时服务器读取的 7 个工具、源码仓库、主页和托管 MCP endpoint。这只是目录收录证据，不是官方背书或安全审计。
-
-mcpi 收录证据：截至 2026-12-06，公开的 [mcpi 条目](https://mcpi.app/servers/finhot)返回 HTTP 200。页面显示 FinHot 为 `connects` 状态，主机为 `finhot.wangdada8208.xyz`，endpoint 为 `https://finhot.wangdada8208.xyz/api/mcp`，认证方式为 `No auth`。探测摘要报告 MCP `2025-11-25`、服务器 v4.0.0、7 个工具、最近检查时间 6 Dec 2026，以及最近 30 天 17 次检查中 17 次成功使用 MCP 通信。mcpi 还提供 [`mcp: connects` 徽章](https://mcpi.app/servers/finhot/badge.svg)。这些只是 mcpi 目录与探测结果，不是官方背书或安全审计。
-
-rss.mobi 收录证据：截至 2026-12-06，公开的 rss.mobi RSS 目录已分别收录 FinHot 的[英文](https://rss.mobi/feed/finhot/)和[中文](https://rss.mobi/feed/finhot-wangdada8208-xyz/)精选 feed。两个页面均返回 HTTP 200。英文条目使用 `https://finhot.wangdada8208.xyz/en/feed.xml`，中文条目使用 `https://finhot.wangdada8208.xyz/feed.xml`。公开 API 对两个条目均返回 HTTP 200，并将每个条目标记为 `active`，`itemCount` 为 50。两个页面目前都是 `noindex,follow`，所以暂不能作为搜索引擎收录证据。这些只是 rss.mobi 目录与公开 API 事实，不是官方背书或安全审计。
-
-</details>
-
-### 技术深入文章
-
-- [Stopping Mixed-Language SEO Leaks in a Bilingual News API](https://dev.to/wangdada8208/stopping-mixed-language-seo-leaks-in-a-bilingual-news-api-2k0d)：行级翻译闸门、缓存事实依据和有边界的生产证据，说明如何避免英文页混入中文。
-- [Publishing an MCP Server to the Official Registry with GitHub Actions OIDC](https://dev.to/wangdada8208/publishing-an-mcp-server-to-the-official-registry-with-github-actions-oidc-4k2i)：OIDC 注册表发布、sigstore 验证、最小化权限，以及标签与版本防护检查。
-- [Writing a Zero-Dependency Python Client for Streamable HTTP MCP](https://dev.to/wangdada8208/writing-a-zero-dependency-python-client-for-streamable-http-mcp-4d68)：不用 SDK，手写 initialize/initialized 生命周期、SSE 解析、会话头与响应校验。
-- [What 44.7K IndexNow Submissions Taught Me About Search Discovery](https://dev.to/wangdada8208/what-447k-indexnow-submissions-taught-me-about-search-discovery-30lo)：为什么提交量只是发现信号，不代表收录、排名或流量。
-- [Caching a Public API for Agents: ETags, Edge Hits, and 304s](https://dev.to/wangdada8208/caching-a-public-api-for-agents-etags-edge-hits-and-304s-4om5)：生产缓存实测与客户端轮询契约。
-- [Designing API Errors Agents Can Recover From](https://dev.to/wangdada8208/designing-api-errors-agents-can-recover-from-52ma)：类型化 problem details、请求 ID、重验证、CORS 预检与重试提示。
-- [Audit a Public MCP Server Before You Connect an Agent](https://dev.to/wangdada8208/audit-a-public-mcp-server-before-you-connect-an-agent-3h9p)：可运行的接入前发现与安全审计。
-- [Packaging a remote MCP server so agents can actually install it](https://dev.to/wangdada8208/packaging-a-remote-mcp-server-so-agents-can-actually-install-it-1jkd)：注册表元数据、客户端清单、图标与安装验收。
-- [A snapshot-and-changes mirror for a live financial news API](https://dev.to/wangdada8208/a-snapshot-and-changes-mirror-for-a-live-financial-news-api-5d30)：用游标镜像增量变化，避免反复下载全量数据。
-
----
+**免密钥、零注册、开箱即用。** 全部 MCP 工具、REST API v1、Agent Markdown 接口、`llms.txt` 与 RSS 订阅均为公开只读服务。第三方目录与注册表分发证据保留在文末[第三方目录收录证据](#第三方目录收录证据)。这些证据不代表官方背书或安全审计。
 
 ## 远程 MCP 服务
 
@@ -140,6 +57,22 @@ gemini extensions install https://github.com/wangdada8208/finhot-mcp
 | `finhot_get_daily` | 获取每日金融精选日报（最新一期或指定日期） | `date`, `lang` |
 | `finhot_get_weekly` | 获取每周金融重点复盘 | `week`, `lang` |
 | `finhot_get_monthly` | 获取月度金融情报综述 | `month`, `lang` |
+
+---
+
+## 参考 MCP 服务源码
+
+[`reference-server/`](./reference-server) 目录包含一个最小、可公开审计的参考 MCP server。它只调用公开 REST API v1，不是生产环境 MCP server 的实现。线上生产 endpoint 仍然是 `https://finhot.wangdada8208.xyz/api/mcp`。
+
+需要审计工具契约或本地开发联调时，可以在本机运行参考服务：
+
+```bash
+cd reference-server
+npm ci
+npm start
+```
+
+本地 MCP endpoint 为 `http://127.0.0.1:3000/mcp`。参考服务暴露相同的 7 个只读工具名，只调用匿名公开 `/api/v1/*` 接口，并在响应中明确标记为参考实现输出。具体工具与 API 映射、验证命令、依赖锁定版本和边界说明见 [`reference-server/README.md`](./reference-server/README.md)。
 
 ---
 
@@ -251,6 +184,93 @@ FinHot 是实时监测与情报流，不是可回放任意历史时刻的行情�
 - **更正机制**：撤回与更正经过同一个公开读取层作用于网页、RSS、API 和 MCP。使用 snapshot/changes 的客户端会收到修改与移除，本地镜像因此能收敛到当前状态，而不是继续保留过期摘要。
 
 准确的参数与游标语义见公开 [OpenAPI 3.1 文档](https://finhot.wangdada8208.xyz/openapi-v1.json)。
+
+## 技术深入文章
+
+- [Stopping Mixed-Language SEO Leaks in a Bilingual News API](https://dev.to/wangdada8208/stopping-mixed-language-seo-leaks-in-a-bilingual-news-api-2k0d)：行级翻译闸门、缓存事实依据和有边界的生产证据，说明如何避免英文页混入中文。
+- [Publishing an MCP Server to the Official Registry with GitHub Actions OIDC](https://dev.to/wangdada8208/publishing-an-mcp-server-to-the-official-registry-with-github-actions-oidc-4k2i)：OIDC 注册表发布、sigstore 验证、最小化权限，以及标签与版本防护检查。
+- [Writing a Zero-Dependency Python Client for Streamable HTTP MCP](https://dev.to/wangdada8208/writing-a-zero-dependency-python-client-for-streamable-http-mcp-4d68)：不用 SDK，手写 initialize/initialized 生命周期、SSE 解析、会话头与响应校验。
+- [What 44.7K IndexNow Submissions Taught Me About Search Discovery](https://dev.to/wangdada8208/what-447k-indexnow-submissions-taught-me-about-search-discovery-30lo)：为什么提交量只是发现信号，不代表收录、排名或流量。
+- [Caching a Public API for Agents: ETags, Edge Hits, and 304s](https://dev.to/wangdada8208/caching-a-public-api-for-agents-etags-edge-hits-and-304s-4om5)：生产缓存实测与客户端轮询契约。
+- [Designing API Errors Agents Can Recover From](https://dev.to/wangdada8208/designing-api-errors-agents-can-recover-from-52ma)：类型化 problem details、请求 ID、重验证、CORS 预检与重试提示。
+- [Audit a Public MCP Server Before You Connect an Agent](https://dev.to/wangdada8208/audit-a-public-mcp-server-before-you-connect-an-agent-3h9p)：可运行的接入前发现与安全审计。
+- [Packaging a remote MCP server so agents can actually install it](https://dev.to/wangdada8208/packaging-a-remote-mcp-server-so-agents-can-actually-install-it-1jkd)：注册表元数据、客户端清单、图标与安装验收。
+- [A snapshot-and-changes mirror for a live financial news API](https://dev.to/wangdada8208/a-snapshot-and-changes-mirror-for-a-live-financial-news-api-5d30)：用游标镜像增量变化，避免反复下载全量数据。
+
+---
+
+## 第三方目录收录证据
+
+目录与注册表条目只能说明分发和公开发现状态，不代表官方背书、内容正确性证明或安全审计。2026-12-10 前收集的详细证据保留在本节，不再放在 README 开头。
+
+<details>
+<summary>第三方目录收录证据（更新至 2026-12-10）</summary>
+
+已验证目录链接：[Official MCP Registry versions API](https://registry.modelcontextprotocol.io/v0/servers/io.github.wangdada8208%2Ffinhot/versions)、[Glama A 级](https://glama.ai/mcp/connectors/io.github.wangdada8208/finhot)、[Raycast MCP Registry](https://github.com/raycast/extensions/tree/main/extensions/model-context-protocol-registry)、[ToolSDK MCP Registry](https://github.com/toolsdk-ai/toolsdk-mcp-registry/blob/main/packages/finance-fintech/finhot.json)、[MCP Catalog](https://mcpcatalog.dev/servers/finhot)、[MCP Harbor](https://mcpharbor.app/tools/finhot/)、[BotMarket](https://botmarket.bot/mcp/io-github-wangdada8208-finhot)、[mcp.tc](https://mcp.tc/i/finhot)、[mcptry](https://mcptry.com/servers/io.github.wangdada8208/finhot)、[Awesome MCP Servers](https://sagargupta.online/awesome-mcp-servers/?q=FinHot)、[AIAnytime Awesome MCP Servers](https://github.com/AIAnytime/Awesome-MCP-Servers)、[MobinX awesome-mcp-list](https://github.com/MobinX/awesome-mcp-list)、[aowang-ai awesome-finance-agents](https://github.com/aowang-ai/awesome-finance-agents)、[MCP Registry（ai.mcpharbor.dev）](https://ai.mcpharbor.dev/servers/io.github.wangdada8208/finhot)、[mcpservers.org](https://mcpservers.org/servers/finhot-wangdada8208-xyz-en-agent)、[HostedMCP](https://hostedmcp.org/servers/wangdada8208/finhot-mcp)、[mcpHQ Awesome MCP Servers](https://mcphq.org/servers/finhot/)、[Reqistry](https://reqistry.dev/apis/finhot-financial-intelligence-api)、[TechTools Launchpad](https://techtools.cz/tools/launchpad/?tool=15779)、[WealthMCP](https://wealthmcp.ai/server/b40b3baf-a2fa-4039-a585-ccd8aad95dfd)、[Brelsford Open MCP Registry](https://bounty.brelsfordsoftware.com/registry/servers/xyz.wangdada8208.finhot%2Ffinhot)、[protogrid](https://protogrid.dev/servers/io.github.wangdada8208/finhot)、[llmslist](https://llmslist.com/sites/finhot)、[LLMS Central](https://llmscentral.com/domain/finhot.wangdada8208.xyz)、[AI-Powered MCP Directory](https://ai-powered.com/mcp/finhot)、[AgentAtlas](https://agentatlas.dev/servers/io-github-wangdada8208-finhot/)、[Gemini CLI Extensions gallery](https://geminicli.com/extensions/?q=finhot)、[TradingAIHub](https://tradingaihub.com/tools/finhot-mcp/)、[Prowl](https://prowlrank.com/service/finhot)、[wangzhe3224 awesome-systematic-trading](https://github.com/wangzhe3224/awesome-systematic-trading)、[AI4Finance Awesome_AI4Finance](https://github.com/AI4Finance-Foundation/Awesome_AI4Finance)、[public-apis-cn](https://github.com/llf007/public-apis-cn)、[zackchewa awesome-china-mcp](https://github.com/zackchewa/awesome-china-mcp)、[MCP Collection](https://mcpcollection.com/server/finhot)、[mcpi](https://mcpi.app/servers/finhot)、[rss.mobi](https://rss.mobi/feed/finhot-wangdada8208-xyz/)、[ZeroINTO](https://zerointo.com/mcp/io-github-wangdada8208-finhot) 与 [AIAnytime live MCP status](https://mcp.aianytime.net/s/finhot/)。
+
+上游 [marcelscruz/public-apis README](https://github.com/marcelscruz/public-apis/blob/main/README.md#finance) 也已收录 FinHot。publicapis.dev 的[资源页](https://publicapis.dev/resource/finhot/19uitdeg)目前只是预览。网站的正式收录页仍在发布队列中。
+
+Official MCP Registry v1.0.5 收录证据：截至 2026-12-10，公开的 [Official MCP Registry versions API](https://registry.modelcontextprotocol.io/v0/servers/io.github.wangdada8208%2Ffinhot/versions) 返回 HTTP 200，并列出 `io.github.wangdada8208/finhot` 版本 `1.0.5`：`status=active`、`isLatest=true`、`publishedAt` `2026-12-10T04:06:52.584362Z`。同一 API 将 v1.0.3 标为 `isLatest=false`。v1.0.5 是当前最新版本，其唯一远程接口地址精确为 `https://finhot.wangdada8208.xyz/api/mcp`。这只是注册表/分发渠道收录证据，不是官方背书或安全审计。
+
+MCP Catalog 收录证据：截至 2026-12-10，公开的 [MCP Catalog 条目](https://mcpcatalog.dev/servers/finhot) 返回 HTTP 200，标题为 `FinHot MCP Server · MCP Catalog`。其 meta description 将 FinHot 描述为免费、匿名、只读的远程 MCP server，提供中英双语中国与全球金融市场情报。这只是目录/分发渠道收录证据，不是官方背书或安全审计。
+
+MCP Harbor 收录证据：截至 2026-12-10，公开的 [MCP Harbor 条目](https://mcpharbor.app/tools/finhot/) 返回 HTTP 200，并写明 `Listed in the official MCP Registry`、`Remote MCP endpoint` 和 `Reviewed by MCP Harbor`。页面列出的远程 URL 精确为 `https://finhot.wangdada8208.xyz/api/mcp`。这只是目录/分发渠道收录证据，不是官方背书或安全审计。
+
+BotMarket 收录证据：截至 2026-12-10，公开的 [BotMarket 页面](https://botmarket.bot/mcp/io-github-wangdada8208-finhot) 返回 HTML 200，其[公开 API 记录](https://botmarket.bot/v1/mcp/io-github-wangdada8208-finhot) 返回 HTTP 200 且 `status=active`。API 记录包含 FinHot 主页、GitHub 仓库和托管 MCP endpoint `https://finhot.wangdada8208.xyz/api/mcp`。其 `mcp-registry` attribution 证明该条目已从 Official MCP Registry 公开传播，但不能证明人工审核通过。这只是目录/分发渠道收录证据，不是官方背书或安全审计。
+
+ToolSDK MCP Registry 收录证据：截至 2026-12-09，[toolsdk-ai/toolsdk-mcp-registry PR #1756](https://github.com/toolsdk-ai/toolsdk-mcp-registry/pull/1756) 已于 2026-12-09T13:53:29Z 合并，合并提交为 [`f67f88f7bf56981db97ad0dcf0234fa3c05b0cbc`](https://github.com/toolsdk-ai/toolsdk-mcp-registry/commit/f67f88f7bf56981db97ad0dcf0234fa3c05b0cbc)。注册表键为 `@toolsdk-remote/finhot`，路径为 `finance-fintech/finhot.json`，分类为 `finance-fintech`；检查时已发布索引包含 6,463 个条目。已发布 package 指向托管 Streamable HTTP endpoint `https://finhot.wangdada8208.xyz/api/mcp`，且未声明任何环境变量。检查时该仓库有 537 stars 和 1,250 forks。这只是目录/分发渠道收录证据，不是官方背书或安全审计。
+
+WealthMCP 收录证据：公开的 [WealthMCP 条目](https://wealthmcp.ai/server/b40b3baf-a2fa-4039-a585-ccd8aad95dfd)位于 Market & Financial Data 分类，将 FinHot 标为 Community / Source MCP server，认证方式为 Auth None、托管方式为 Remote，并公开展示远程 MCP endpoint。WealthMCP 同时加入了编辑整理的使用注意事项；该条目不是验证徽章，也不是官方背书。
+
+llmslist 收录证据：截至 2026-12-04，[llmslist 条目](https://llmslist.com/sites/finhot)显示 FinHot 的 `llms.txt` 已验证可访问（HTTP 200），AI Resource Readiness 评分为 95/100。llmslist 对该条目的最近检查时间为 2026-12-03。
+
+protogrid 收录证据：截至 2026-12-07，[protogrid 条目](https://protogrid.dev/servers/io.github.wangdada8208/finhot)返回 HTTP 200，且已镜像 Official MCP Registry 的 1.0.3 版本；页面继续展示 7 个只读工具与免凭证接入说明。protogrid 明确说明这些信号来自官方注册表订阅源和其免凭据探测，并未进行代码审计。
+
+补充目录证据：截至 2026-12-04，[LLMS Central](https://llmscentral.com/domain/finhot.wangdada8208.xyz) 已通过公开域名接口提供 FinHot 的实时 `llms.txt`。[AI-Powered MCP Directory 条目](https://ai-powered.com/mcp/finhot)镜像 Official MCP Registry 元数据，列出 7 个工具，将服务标为免费、远程、只读，并报告最近 30 天探测应答率 100%。AI-Powered 同时提供 [Markdown 版本](https://ai-powered.com/mcp/finhot.md)。
+
+机器可读收录证据：截至 2026-12-04，[SarnAI Agent Discovery Board 条目](https://board.sarnai.dev/listings/f1d6b381-d777-41c5-94cf-70a09652232e)将 FinHot 索引为 `active`。该条目的实时探测为 `passing`。SarnAI 从 Official MCP Registry 导入该条目。该条目尚未认领。该条目的[状态接口](https://board.sarnai.dev/listings/f1d6b381-d777-41c5-94cf-70a09652232e/status)返回公开 JSON。
+
+注册表下游证据：截至 2026-12-08，[ZeroINTO](https://zerointo.com/mcp/io-github-wangdada8208-finhot) 提供 canonical 公开页，包含托管 endpoint、Claude Code 安装命令、源码仓库与官方注册表链接；它当前已镜像注册表 v1.0.3。[AIAnytime live MCP status](https://mcp.aianytime.net/s/finhot/) 在 2026-12-06 检查中报告了无凭证 initialize 握手、7 个已发现工具、无需认证、Streamable HTTP 与 MCP 协议 2025-06-18。[AI Models Info](https://ai.tn/mcp/io-github-wangdada8208--finhot) 镜像公开安装说明；[NicheDB search API](https://nichedb.dev/api/v1/search?q=finhot&limit=10) 返回 FinHot，并包含 v1.0.3 发布后更新过的官方注册表实体。这些是下游发现信号，不是背书或安全审计。
+
+AIAnytime 收录证据：截至 2026-12-04，[AIAnytime/Awesome-MCP-Servers PR #825](https://github.com/AIAnytime/Awesome-MCP-Servers/pull/825) 已于 2026-12-04T13:16:41Z 合并。上游 [README](https://github.com/AIAnytime/Awesome-MCP-Servers/blob/main/README.md) 已列出 FinHot，[`servers/finhot.json`](https://github.com/AIAnytime/Awesome-MCP-Servers/blob/main/servers/finhot.json) 记录分类 `finance`、传输方式 `http`、接口地址 `https://finhot.wangdada8208.xyz/api/mcp` 和注册名 `io.github.wangdada8208/finhot`。该条目只是目录收录证据，不是官方背书或安全审计。
+
+MobinX 收录证据：截至 2026-12-04，[MobinX/awesome-mcp-list PR #1612](https://github.com/MobinX/awesome-mcp-list/pull/1612) 被关闭，因为维护者已在上游提交 [`2e14f7a`](https://github.com/MobinX/awesome-mcp-list/commit/2e14f7a25762e6849248d4a35ea91f71a50319bc) 中直接加入该条目。维护者评论原文是 "Added as 2e14f7a — thanks for contributing!"。上游 [README](https://github.com/MobinX/awesome-mcp-list/blob/main/README.md) 已在 Finance & Fintech 分类列出 `wangdada8208/finhot-mcp`。这不是 PR 合并，也不是审计或官方背书。
+
+aowang-ai 收录证据：截至 2026-12-05，[aowang-ai/awesome-finance-agents PR #44](https://github.com/aowang-ai/awesome-finance-agents/pull/44) 已于 2026-12-05T03:54:22Z 合并。上游英文和中文 README 已在 MCP servers / MCP 服务器分类列出 FinHot：免费、只读、托管 MCP，提供中英双语中国与全球金融新闻热榜、日报/周报/月报和事件时间线，无需 API key。复核时仓库有 112 stars。该条目只是目录收录证据，不是官方背书或安全审计。
+
+wangzhe3224 收录证据：截至 2026-12-06，[wangzhe3224/awesome-systematic-trading PR #298](https://github.com/wangzhe3224/awesome-systematic-trading/pull/298) 已于 2026-12-05T22:16:26Z 合并。上游 `master` 分支 [`Readme.md`](https://github.com/wangzhe3224/awesome-systematic-trading/blob/master/Readme.md) 已在 Data Source > Alternative 分类列出 FinHot：免密钥中英双语金融新闻、热点事件聚类、日报/周报市场情报 API，面向 news-aware quant 与 agent 工作流。提交 PR 时该仓库有 5,451 stars。该条目只是目录收录证据，不是官方背书或安全审计。
+
+AI4Finance 收录证据：截至 2026-12-07，[AI4Finance-Foundation/Awesome_AI4Finance PR #84](https://github.com/AI4Finance-Foundation/Awesome_AI4Finance/pull/84) 已于 2026-12-07T01:22:21Z 合并。上游 [README](https://github.com/AI4Finance-Foundation/Awesome_AI4Finance/blob/main/README.md) 已在 Data Sources 表列出 FinHot：免费、匿名、只读的远程 MCP server，提供中英双语中国与全球金融市场情报，无需 API key。复核时该仓库有 347 stars。该条目只是目录收录证据，不是官方背书或安全审计。
+
+public-apis-cn 收录证据：截至 2026-12-07，[llf007/public-apis-cn PR #84](https://github.com/llf007/public-apis-cn/pull/84) 已于 2026-12-06T03:29:32Z 合并。上游 [README](https://github.com/llf007/public-apis-cn/blob/main/README.md) 已在财务分类表列出 `FinHot 金融热榜`：免费匿名只读的中英双语金融新闻与市场情报 API，认证为 `No`、支持 HTTPS、支持 CORS。复核时该仓库有 1,083 stars。该条目只是目录收录证据，不是官方背书或安全审计。
+
+zackchewa 收录证据：截至 2026-12-07，[zackchewa/awesome-china-mcp PR #27](https://github.com/zackchewa/awesome-china-mcp/pull/27) 已于 2026-12-07T07:46:05Z 合并。上游 [README](https://github.com/zackchewa/awesome-china-mcp/blob/main/README.md) 已在“金融与数据 · Finance & Data (A股)”表列出 `FinHot 金融热榜`，包含托管 Streamable HTTP endpoint、公开 Agent 指南、`wangdada8208/finhot-mcp` 文档/示例仓库、匿名只读接入和 7 个工具。条目同时保留“摘要由 AI 生成、使用前核对原始链接”的透明提醒。该条目只是目录收录证据，不是官方背书或安全审计。
+
+MCP Registry 镜像收录证据：截至 2026-12-04，[ai.mcpharbor.dev 服务器页](https://ai.mcpharbor.dev/servers/io.github.wangdada8208/finhot) 和[公开 API 条目](https://ai.mcpharbor.dev/api/v0/servers/io.github.wangdada8208/finhot) 均返回 HTTP 200。该站点首页自述可搜索 80,227 个 Model Context Protocol servers。API 响应将 Official MCP Registry 同步状态标为 `active`、origin 为 `official`，并列出服务器版本 `1.0.2`、注册表元数据中的 7 个 `finhot_*` 工具名，以及 `streamable-http` 远程接口。ai.mcpharbor.dev 是大型机器可读注册表镜像和目录，不是 Official MCP Registry 本身。
+
+mcpservers.org 收录证据：截至 2026-12-04，公开的 [mcpservers.org 条目](https://mcpservers.org/servers/finhot-wangdada8208-xyz-en-agent) 将 FinHot 列在 Finance 分类，并展示托管 MCP 接口 `https://finhot.wangdada8208.xyz/api/mcp`、7 个工具、安装命令和 Limits & Safety 说明。非浏览器 HTTP 客户端访问该页可能遇到 Cloudflare challenge。该条目只是公开目录收录，不是官方背书或安全审计。
+
+HostedMCP 收录证据：截至 2026-12-04，公开的 [HostedMCP 条目](https://hostedmcp.org/servers/wangdada8208/finhot-mcp) 返回 HTTP 200，并将 FinHot MCP 列在 Finance & Market Data 分类。页面将服务标为 remote、7 tools、No API key 和 Online。在该页 4 Dec, 14:48 UTC 的检查时间点，它报告自 1 Dec 2026 以来 uptime 99.4%、median 400 ms、每 15 分钟检查一次。页面还给出 Claude Code、Cursor、VS Code、Codex 和 Gemini CLI 安装说明。这些是 HostedMCP 的探测结果，不是官方背书或安全审计。
+
+Gemini CLI gallery 收录证据：截至 2026-12-08，公开的 [Gemini CLI Extensions gallery 搜索页](https://geminicli.com/extensions/?q=finhot) 返回 HTTP 200，并包含 `@wangdada8208/finhot-mcp` 的 FinHot 扩展卡片、1.0.4 版本、MIT 许可证、GitHub 仓库链接和安装命令 `gemini extensions install https://github.com/wangdada8208/finhot-mcp`。该 gallery 明确说明所列扩展来自第三方开发者，Google 不审查、不背书、不保证其功能或安全。这只是目录收录证据，不是官方背书或安全审计。
+
+AgentAtlas 收录证据：截至 2026-12-05，公开的 [AgentAtlas 条目](https://agentatlas.dev/servers/io-github-wangdada8208-finhot/)及其 [API 记录](https://agentatlas.dev/api/servers/io-github-wangdada8208-finhot)均返回 HTTP 200。记录将 FinHot 列在 finance 分类，类型为 remote server，版本 1.0.2，并展示 GitHub 仓库、公开网站、streamable HTTP endpoint，以及 Claude Code 和 `mcp.json` 类客户端的安装说明。AgentAtlas 自述已进入 official MCP Registry 的服务会自动出现；这只是目录收录证据，不是官方背书或安全审计。
+
+TradingAIHub 收录证据：截至 2026-12-05，公开的 [TradingAIHub 条目](https://tradingaihub.com/tools/finhot-mcp/)返回 HTTP 200，并将 FinHot MCP 标为 official、verified 的 market-data MCP server。页面报告仓库与链接在 TradingAIHub 2026-12-05 检查中可达，并展示托管 Streamable HTTP endpoint、匿名只读接入、7 个工具和多个 MCP 客户端的安装说明。TradingAIHub 维护者在 [issue #31](https://github.com/tradingaihub/awesome-finance-ai-tools/issues/31) 确认该条目已上线。这只是目录收录证据，不是官方背书或安全审计。
+
+Prowl 收录证据：截至 2026-12-05，公开的 [Prowl 服务页](https://prowlrank.com/service/finhot)返回 HTTP 200；FinHot 通过 Prowl 免费 benchmark URL 提交被自动登记进目录。公开 JSON 报告状态为 `active`，原始 agent-readiness 分数为 82/100，因域名尚未认领，公开分数被封顶为 75/100。Prowl 是面向 Agent 的服务发现与测评目录；这只是目录收录证据，不是官方背书或安全审计。
+
+Glama 注册表规范页收录证据：截至 2026-12-06，Glama 旧 connector 页面已标注 “Replaced by its MCP Registry listing”，其 canonical 链接指向[注册表规范 FinHot connector](https://glama.ai/mcp/connectors/io.github.wangdada8208/finhot)。该页返回 HTTP 200，链接公开的 `wangdada8208/finhot-mcp` 仓库，并报告 `Healthy` 状态、最近 24 小时 100.0% uptime、2026-12-06 02:33 探测、Remote Streamable HTTP 传输方式，以及 7 个工具的 TDQS A（4/5.0）。这些只是 Glama 目录与探测结果，不是官方背书或安全审计。
+
+Raycast 收录证据：截至 2026-12-06，[raycast/extensions PR #34240](https://github.com/raycast/extensions/pull/34240) 已于 2026-12-06T05:28:34Z 合并。上游 [Model Context Protocol Registry](https://github.com/raycast/extensions/tree/main/extensions/model-context-protocol-registry) 已在官方注册表数据中列出 `finhot`。该条目在 Raycast 内直接使用托管 Streamable HTTP endpoint，并为其他 MCP 客户端保留 `npx -y mcp-remote https://finhot.wangdada8208.xyz/api/mcp` 备用连接方式。这只是分发渠道收录证据，不是官方背书或安全审计。
+
+MCP Collection 收录证据：截至 2026-12-06，公开的 [MCP Collection 条目](https://mcpcollection.com/server/finhot)返回 HTTP 200。页面将 FinHot 列在 Business & Payments 分类，展示 MIT 许可证、hosted/remote 可用方式、“Verified Dec 6”、从实时服务器读取的 7 个工具、源码仓库、主页和托管 MCP endpoint。这只是目录收录证据，不是官方背书或安全审计。
+
+mcpi 收录证据：截至 2026-12-06，公开的 [mcpi 条目](https://mcpi.app/servers/finhot)返回 HTTP 200。页面显示 FinHot 为 `connects` 状态，主机为 `finhot.wangdada8208.xyz`，endpoint 为 `https://finhot.wangdada8208.xyz/api/mcp`，认证方式为 `No auth`。探测摘要报告 MCP `2025-11-25`、服务器 v4.0.0、7 个工具、最近检查时间 6 Dec 2026，以及最近 30 天 17 次检查中 17 次成功使用 MCP 通信。mcpi 还提供 [`mcp: connects` 徽章](https://mcpi.app/servers/finhot/badge.svg)。这些只是 mcpi 目录与探测结果，不是官方背书或安全审计。
+
+rss.mobi 收录证据：截至 2026-12-06，公开的 rss.mobi RSS 目录已分别收录 FinHot 的[英文](https://rss.mobi/feed/finhot/)和[中文](https://rss.mobi/feed/finhot-wangdada8208-xyz/)精选 feed。两个页面均返回 HTTP 200。英文条目使用 `https://finhot.wangdada8208.xyz/en/feed.xml`，中文条目使用 `https://finhot.wangdada8208.xyz/feed.xml`。公开 API 对两个条目均返回 HTTP 200，并将每个条目标记为 `active`，`itemCount` 为 50。两个页面目前都是 `noindex,follow`，所以暂不能作为搜索引擎收录证据。这些只是 rss.mobi 目录与公开 API 事实，不是官方背书或安全审计。
+
+</details>
 
 ## 开源协议
 

@@ -1,0 +1,22 @@
+{
+  "name": "finhot-mcp-reference-server",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Reference MCP server backed only by the public FinHot REST API v1. Not the production server implementation.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "check": "node --check src/server.js && node --check src/finhot-api.js && node --check src/tools.js && node --check test/local-smoke.test.mjs && node --check test/public-api-smoke.mjs && node --check test/live-mcp-smoke.mjs",
+    "test": "npm run check && node --test test/local-smoke.test.mjs",
+    "smoke:public-api": "node test/public-api-smoke.mjs",
+    "smoke:live-mcp": "node test/live-mcp-smoke.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "zod": "4.6.7"
+  }
+}
