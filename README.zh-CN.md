@@ -77,6 +77,7 @@ rss.mobi 收录证据：截至 2026-12-06，公开的 rss.mobi RSS 目录已分�
 
 ### 技术深入文章
 
+- [Stopping Mixed-Language SEO Leaks in a Bilingual News API](https://dev.to/wangdada8208/stopping-mixed-language-seo-leaks-in-a-bilingual-news-api-2k0d)：行级翻译闸门、缓存事实依据和有边界的生产证据，说明如何避免英文页混入中文。
 - [Publishing an MCP Server to the Official Registry with GitHub Actions OIDC](https://dev.to/wangdada8208/publishing-an-mcp-server-to-the-official-registry-with-github-actions-oidc-4k2i)：OIDC 注册表发布、sigstore 验证、最小化权限，以及标签与版本防护检查。
 - [Writing a Zero-Dependency Python Client for Streamable HTTP MCP](https://dev.to/wangdada8208/writing-a-zero-dependency-python-client-for-streamable-http-mcp-4d68)：不用 SDK，手写 initialize/initialized 生命周期、SSE 解析、会话头与响应校验。
 - [What 44.7K IndexNow Submissions Taught Me About Search Discovery](https://dev.to/wangdada8208/what-447k-indexnow-submissions-taught-me-about-search-discovery-30lo)：为什么提交量只是发现信号，不代表收录、排名或流量。
