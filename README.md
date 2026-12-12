@@ -224,6 +224,7 @@ The exact endpoint parameters and cursor semantics are documented in the public 
 
 ## Technical deep dives
 
+- [A Zero-Dependency RSS Health Check That Agents Can Actually Use](https://dev.to/wangdada8208/a-zero-dependency-rss-health-check-that-agents-can-actually-use-2p13) — standard-library feed probes that separate hard RSS failures from warnings and return machine-readable evidence.
 - [Making a Hosted MCP Server Auditable with a Reference Implementation](https://dev.to/wangdada8208/making-a-hosted-mcp-server-auditable-with-a-reference-implementation-1hik) — publish the public tool contract as a runnable reference implementation without exposing production internals.
 - [Stopping Mixed-Language SEO Leaks in a Bilingual News API](https://dev.to/wangdada8208/stopping-mixed-language-seo-leaks-in-a-bilingual-news-api-2k0d) — row-level translation gates, cache truth, and bounded production evidence for keeping English pages English.
 - [Publishing an MCP Server to the Official Registry with GitHub Actions OIDC](https://dev.to/wangdada8208/publishing-an-mcp-server-to-the-official-registry-with-github-actions-oidc-4k2i) — OIDC registry publishing, sigstore verification, narrow permissions, and guards for tags and versions.

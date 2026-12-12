@@ -192,6 +192,7 @@ FinHot 是实时监测与情报流，不是可回放任意历史时刻的行情�
 
 ## 技术深入文章
 
+- [A Zero-Dependency RSS Health Check That Agents Can Actually Use](https://dev.to/wangdada8208/a-zero-dependency-rss-health-check-that-agents-can-actually-use-2p13)：只用 Python 标准库检查 RSS 抓取、XML 结构、条目日期与重验证证据，把硬故障和警告分开，输出机器可读报告。
 - [Making a Hosted MCP Server Auditable with a Reference Implementation](https://dev.to/wangdada8208/making-a-hosted-mcp-server-auditable-with-a-reference-implementation-1hik)：把公开工具契约发布为可运行参考实现，在不公开生产内部实现的前提下提升可审计性。
 - [Stopping Mixed-Language SEO Leaks in a Bilingual News API](https://dev.to/wangdada8208/stopping-mixed-language-seo-leaks-in-a-bilingual-news-api-2k0d)：行级翻译闸门、缓存事实依据和有边界的生产证据，说明如何避免英文页混入中文。
 - [Publishing an MCP Server to the Official Registry with GitHub Actions OIDC](https://dev.to/wangdada8208/publishing-an-mcp-server-to-the-official-registry-with-github-actions-oidc-4k2i)：OIDC 注册表发布、sigstore 验证、最小化权限，以及标签与版本防护检查。
