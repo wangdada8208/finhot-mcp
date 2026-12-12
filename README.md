@@ -206,6 +206,8 @@ FinHot documents its automated collection, scoring, clustering, ranking, generat
 
 - **27 primary & financial wire sources** covering China regulatory announcements (CSRC, PBOC, SAFE, NBS, CNINFO), US SEC filings (Nvidia, Apple, Microsoft, Amazon, Alibaba, JD, PDD, Baidu, NIO), and real-time market wires.
 - Please attribute FinHot with a link back to the corresponding story/item URL when redistributing summaries.
+- Terms, privacy, and contact: [Terms of Use](https://finhot.wangdada8208.xyz/en/terms), [Privacy Policy](https://finhot.wangdada8208.xyz/en/privacy), and [Feedback/contact](https://finhot.wangdada8208.xyz/en/feedback).
+- Original copyrights remain with their publishers. Publisher correction or takedown requests go through the [Feedback/contact page](https://finhot.wangdada8208.xyz/en/feedback).
 
 
 ### Coverage, timestamps, and revision semantics

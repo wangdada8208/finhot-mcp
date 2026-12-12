@@ -173,6 +173,11 @@ python3 examples/feed-health-check.py
 
 FinHot 已在 [METHODOLOGY.zh-CN.md](./METHODOLOGY.zh-CN.md) 记录自动采集、评分、事件归组、热榜排序、内容生成、验证与更正路径。文档也明确当前边界：AI 生成内容可能出错，可用性探测不代表内容正确，FinHot 尚未接受独立人工编辑审计。依赖任何条目前，请先打开原始来源链接核对。
 
+## 来源归属、版权与联系页面
+
+- 公开规则与联系页面：[使用规则](https://finhot.wangdada8208.xyz/terms)、[隐私说明](https://finhot.wangdada8208.xyz/privacy)、[反馈/联系](https://finhot.wangdada8208.xyz/feedback)。
+- 原文版权归各来源所有。来源方如需更正、下架或调整展示方式，请通过[反馈/联系页](https://finhot.wangdada8208.xyz/feedback)提交对应文章链接和诉求。
+
 ## 覆盖范围、时间戳与修订语义
 
 FinHot 是实时监测与情报流，不是可回放任意历史时刻的行情或新闻档案库。
