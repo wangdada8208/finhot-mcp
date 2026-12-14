@@ -224,6 +224,7 @@ The exact endpoint parameters and cursor semantics are documented in the public 
 
 ## Technical deep dives
 
+- [Building a Watchlist Poller That Does Not Become a Crawler](https://dev.to/wangdada8208/building-a-watchlist-poller-that-does-not-become-a-crawler-174p) — first-run seeding, bounded pagination, ETag revalidation, atomic state, and JSONL alerts for a read-only market watchlist.
 - [A Zero-Dependency RSS Health Check That Agents Can Actually Use](https://dev.to/wangdada8208/a-zero-dependency-rss-health-check-that-agents-can-actually-use-2p13) — standard-library feed probes that separate hard RSS failures from warnings and return machine-readable evidence.
 - [Making a Hosted MCP Server Auditable with a Reference Implementation](https://dev.to/wangdada8208/making-a-hosted-mcp-server-auditable-with-a-reference-implementation-1hik) — publish the public tool contract as a runnable reference implementation without exposing production internals.
 - [Stopping Mixed-Language SEO Leaks in a Bilingual News API](https://dev.to/wangdada8208/stopping-mixed-language-seo-leaks-in-a-bilingual-news-api-2k0d) — row-level translation gates, cache truth, and bounded production evidence for keeping English pages English.
