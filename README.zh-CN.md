@@ -6,6 +6,8 @@
 
 **免密钥、零注册、开箱即用。** 全部 MCP 工具、REST API v1、Agent Markdown 接口、`llms.txt` 与 RSS 订阅均为公开只读服务。第三方目录与注册表分发证据保留在文末[第三方目录收录证据](#第三方目录收录证据)。这些证据不代表官方背书或安全审计。
 
+**信任与透明度：**[使用规则](https://finhot.wangdada8208.xyz/terms)、[隐私说明](https://finhot.wangdada8208.xyz/privacy)、[反馈](https://finhot.wangdada8208.xyz/feedback)。
+
 ## 远程 MCP 服务
 
 - **接口地址**：`https://finhot.wangdada8208.xyz/api/mcp`
@@ -175,7 +177,6 @@ FinHot 已在 [METHODOLOGY.zh-CN.md](./METHODOLOGY.zh-CN.md) 记录自动采集�
 
 ## 来源归属、版权与联系页面
 
-- 公开规则与联系页面：[使用规则](https://finhot.wangdada8208.xyz/terms)、[隐私说明](https://finhot.wangdada8208.xyz/privacy)、[反馈/联系](https://finhot.wangdada8208.xyz/feedback)。
 - 原文版权归各来源所有。来源方如需更正、下架或调整展示方式，请通过[反馈/联系页](https://finhot.wangdada8208.xyz/feedback)提交对应文章链接和诉求。
 
 ## 覆盖范围、时间戳与修订语义

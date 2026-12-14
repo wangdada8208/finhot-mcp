@@ -12,6 +12,8 @@ Connect AI agents, coding assistants, and financial workflows to **[FinHot](http
 
 **No API key required.** All MCP tools, REST API v1 endpoints, Agent Markdown endpoints, `llms.txt`, and RSS feeds are anonymous and read-only. Registry and directory distribution evidence is preserved under [Third-party directory evidence](#third-party-directory-evidence). It is not an endorsement or security audit.
 
+**Trust & transparency:** [Terms of Use](https://finhot.wangdada8208.xyz/en/terms), [Privacy Policy](https://finhot.wangdada8208.xyz/en/privacy), and [Feedback](https://finhot.wangdada8208.xyz/en/feedback).
+
 ## Remote MCP Server
 
 - **Endpoint**: `https://finhot.wangdada8208.xyz/api/mcp`
@@ -206,7 +208,6 @@ FinHot documents its automated collection, scoring, clustering, ranking, generat
 
 - **27 primary & financial wire sources** covering China regulatory announcements (CSRC, PBOC, SAFE, NBS, CNINFO), US SEC filings (Nvidia, Apple, Microsoft, Amazon, Alibaba, JD, PDD, Baidu, NIO), and real-time market wires.
 - Please attribute FinHot with a link back to the corresponding story/item URL when redistributing summaries.
-- Terms, privacy, and contact: [Terms of Use](https://finhot.wangdada8208.xyz/en/terms), [Privacy Policy](https://finhot.wangdada8208.xyz/en/privacy), and [Feedback/contact](https://finhot.wangdada8208.xyz/en/feedback).
 - Original copyrights remain with their publishers. Publisher correction or takedown requests go through the [Feedback/contact page](https://finhot.wangdada8208.xyz/en/feedback).
 
 
