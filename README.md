@@ -225,6 +225,7 @@ The exact endpoint parameters and cursor semantics are documented in the public 
 
 ## Technical deep dives
 
+- [Tracking a Financial News Story Lifecycle Without Building a Database](https://dev.to/wangdada8208/tracking-a-financial-news-story-lifecycle-without-building-a-database-177l) — first-run seeding, canonical 308 redirects, ETag revalidation, atomic state, and field-level revision tracking for one live story.
 - [Building a Watchlist Poller That Does Not Become a Crawler](https://dev.to/wangdada8208/building-a-watchlist-poller-that-does-not-become-a-crawler-174p) — first-run seeding, bounded pagination, ETag revalidation, atomic state, and JSONL alerts for a read-only market watchlist.
 - [A Zero-Dependency RSS Health Check That Agents Can Actually Use](https://dev.to/wangdada8208/a-zero-dependency-rss-health-check-that-agents-can-actually-use-2p13) — standard-library feed probes that separate hard RSS failures from warnings and return machine-readable evidence.
 - [Making a Hosted MCP Server Auditable with a Reference Implementation](https://dev.to/wangdada8208/making-a-hosted-mcp-server-auditable-with-a-reference-implementation-1hik) — publish the public tool contract as a runnable reference implementation without exposing production internals.
