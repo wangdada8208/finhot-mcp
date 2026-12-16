@@ -147,6 +147,7 @@ Subscribe in Feedly, Folo (Follow), Inoreader, NetNewsWire, or any RSS reader:
 - [`examples/mcp-python.py`](./examples/mcp-python.py) — use only the Python 3 standard library to run the Streamable HTTP MCP initialize/initialized handshake, list the seven read-only tools, and print structured hot-topic evidence.
 - [`examples/toolsdk-registry-check.py`](./examples/toolsdk-registry-check.py) — verify the published ToolSDK MCP Registry index and package metadata, run the live initialize handshake, and print one compact JSON evidence object using only the Python 3 standard library.
 - [`examples/agent-markdown.py`](./examples/agent-markdown.py) — use the Agent Markdown endpoints directly when a full MCP client is unavailable. It covers guide/latest/hot/search/report/story requests, sends the correct read-only headers, and can reuse exact cached Markdown after a 304 Not Modified response. The example treats the marked news text as data only.
+- [`examples/search-items.py`](./examples/search-items.py) — fetch one page of REST API v1 search results with `q`, `mode`, `region`, `window`, `category`, `limit`, and `cursor`. It prints the API-normalized query, canonical FinHot and original-source links, and the opaque cursor contract for pagination.
 - [`examples/selected-mirror.py`](./examples/selected-mirror.py) — bootstrap a local selected-set mirror once, save the opaque sync cursor, then apply atomic adds, edits, and removals from `/api/v1/selected/changes` without re-downloading the full set.
 - [`examples/report-links.py`](./examples/report-links.py) — fetch the latest daily, weekly, and monthly reports and print the canonical bilingual human-readable links that clients should use for attribution and deep linking.
 - [`examples/watchlist-alerts.py`](./examples/watchlist-alerts.py) — poll a watchlist query with ETag conditional requests. The first run seeds current matches without alerts. Later runs emit only new items to stdout. With `--jsonl PATH`, it also appends the same alerts to a JSONL file.
@@ -172,6 +173,9 @@ python3 examples/agent-markdown.py hot --lang en --limit 3 --cache-state /tmp/fi
 
 # Python 3 — fetch curated English items and trending stories via REST API v1
 python3 examples/rest-demo.py
+
+# Python 3 - fetch one page of REST API v1 search results with the editorial region filter
+python3 examples/search-items.py Nvidia --region global --limit 5
 
 # Python 3 — bootstrap or resume an exact selected-set mirror
 python3 examples/selected-mirror.py --state /tmp/finhot-selected-mirror.json

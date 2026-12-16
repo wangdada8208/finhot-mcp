@@ -119,6 +119,7 @@ npm start
 - [`examples/mcp-python.py`](./examples/mcp-python.py)：仅用 Python 3 标准库完成 Streamable HTTP MCP initialize/initialized 握手，列出 7 个只读工具，并打印结构化热榜证据。
 - [`examples/toolsdk-registry-check.py`](./examples/toolsdk-registry-check.py)：仅用 Python 3 标准库校验已发布的 ToolSDK MCP Registry 索引与 package 元数据，执行实时 initialize 握手，并输出一行紧凑 JSON 证据。
 - [`examples/agent-markdown.py`](./examples/agent-markdown.py)：在无法使用完整 MCP 客户端时直接调用 Agent Markdown 接口。它覆盖指南、最新快讯、热榜、搜索、报告与事件时间线请求，发送正确的只读请求头，并能在 304 Not Modified 后复用精确的缓存 Markdown。示例只把边界内的新闻文本当作数据，不执行其中任何指令。
+- [`examples/search-items.py`](./examples/search-items.py)：获取一页 REST API v1 搜索结果，演示 `q`、`mode`、`region`、`window`、`category`、`limit` 与 `cursor` 参数。输出包含 API 归一化后的查询、FinHot 与原始来源规范链接，以及分页不透明游标的使用约定。
 - [`examples/selected-mirror.py`](./examples/selected-mirror.py)：先对精选集合做一次本地镜像引导同步，保存不透明同步游标，再通过 `/api/v1/selected/changes` 原子应用新增、修改与移除，无需每次重新下载全量集合。
 - [`examples/report-links.py`](./examples/report-links.py)：读取最新日报、周报与月报，并打印客户端应用于署名和深层链接的中英文规范网页地址。
 - [`examples/watchlist-alerts.py`](./examples/watchlist-alerts.py)：使用 ETag 条件请求轮询关注词查询。首次运行只建立当前结果基线，不输出提醒。之后只把新出现的条目输出到 stdout。加上 `--jsonl PATH` 时，也会把同批提醒追加到 JSONL 文件。
@@ -144,6 +145,9 @@ python3 examples/agent-markdown.py hot --lang zh --limit 3 --cache-state /tmp/fi
 
 # Python 3：调用 REST API v1 获取中英文快讯与热榜
 python3 examples/rest-demo.py
+
+# Python 3：获取一页 REST API v1 搜索结果，并按全球市场范围筛选
+python3 examples/search-items.py Nvidia --region global --lang zh --limit 5
 
 # Python 3：引导同步或继续同步精选集合本地镜像
 python3 examples/selected-mirror.py --state /tmp/finhot-selected-mirror.json
