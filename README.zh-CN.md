@@ -197,6 +197,7 @@ FinHot 是实时监测与情报流，不是可回放任意历史时刻的行情�
 
 ## 技术深入文章
 
+- [Why a Filter-Heavy API Endpoint Was Slow: A Read-Only PostgreSQL Diagnosis](https://dev.to/wangdada8208/why-a-filter-heavy-api-endpoint-was-slow-a-read-only-postgresql-diagnosis-38a7)：在合成数据集上复现过滤密集的读路径，用 EXPLAIN ANALYZE 区分 CPU 与 I/O 开销，先实测索引再决定是否落地，并把分类计算移到写入时完成。
 - [When Google discovers thousands of URLs but indexes none: a technical audit checklist](https://dev.to/wangdada8208/when-google-discovers-thousands-of-urls-but-indexes-none-a-technical-audit-checklist-4lm1)：一套区分 sitemap 库存、线上 URL 证据、抓取统计与索引推断的可复用审计方法。
 - [Tracking a Financial News Story Lifecycle Without Building a Database](https://dev.to/wangdada8208/tracking-a-financial-news-story-lifecycle-without-building-a-database-177l)：以首次运行基线、308 规范跳转、ETag 重验证、原子状态文件和字段级变更检测跟踪单个实时事件的修订。
 - [Building a Watchlist Poller That Does Not Become a Crawler](https://dev.to/wangdada8208/building-a-watchlist-poller-that-does-not-become-a-crawler-174p)：首次运行先建立基线，再结合有界分页、ETag 重验证、原子状态文件和 JSONL 输出，为只读行情关注列表提供可审计提醒。
