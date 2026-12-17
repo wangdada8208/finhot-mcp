@@ -229,6 +229,7 @@ The exact endpoint parameters and cursor semantics are documented in the public 
 
 ## Technical deep dives
 
+- [Writing `llms.txt` Files That Agents Can Actually Use](https://dev.to/wangdada8208/writing-llmstxt-files-that-agents-can-actually-use-2hg6) — splitting a short agent index from a full manual, generating both from the same contract constants as the API, bilingual pairs, and how discovery files complement instead of duplicate each other.
 - [Why a Filter-Heavy API Endpoint Was Slow: A Read-Only PostgreSQL Diagnosis](https://dev.to/wangdada8208/why-a-filter-heavy-api-endpoint-was-slow-a-read-only-postgresql-diagnosis-38a7) — reproducing a filter-heavy read path on a synthetic dataset, separating CPU from I/O with EXPLAIN ANALYZE, testing an index before writing one, and moving classification to write time.
 - [When Google discovers thousands of URLs but indexes none: a technical audit checklist](https://dev.to/wangdada8208/when-google-discovers-thousands-of-urls-but-indexes-none-a-technical-audit-checklist-4lm1) — a repeatable audit for separating sitemap inventory, live URL evidence, crawl statistics, and indexing inference.
 - [Tracking a Financial News Story Lifecycle Without Building a Database](https://dev.to/wangdada8208/tracking-a-financial-news-story-lifecycle-without-building-a-database-177l) — first-run seeding, canonical 308 redirects, ETag revalidation, atomic state, and field-level revision tracking for one live story.
