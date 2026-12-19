@@ -107,6 +107,18 @@ npm start
 
 ---
 
+### 制作双语专题选择器
+
+用 Python 3.8 及以上版本运行 [topic-pairs.py](./examples/topic-pairs.py)。脚本只请求一次[专题站点地图](https://finhot.wangdada8208.xyz/sitemap-topics.xml)，不逐页抓取。输出每行一个 JSON 对象，用 slug 作键，用 en 和 zh-CN 字段作跳转地址。
+
+```sh
+python3 examples/topic-pairs.py > topics.jsonl
+```
+
+例如，央行观察面板可用 `fed` 和 `pbc` 分别选择[美联储](https://finhot.wangdada8208.xyz/topics/fed)与[中国人民银行](https://finhot.wangdada8208.xyz/topics/pbc)。切换语言时保留同一个键。将[债券](https://finhot.wangdada8208.xyz/topics/bond)和[外汇](https://finhot.wangdada8208.xyz/topics/fx)市场动态与政策公告分栏展示。
+
+地图仅覆盖部分专题，缺席不代表近期没有动态。脚本会先检查每对中英文链接是否互相指向，再输出结果。请在脚本成功退出后再替换已保存的列表。
+
 ## 零依赖运行示例
 
 客户端配置文件：

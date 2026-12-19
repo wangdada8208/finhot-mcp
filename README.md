@@ -124,6 +124,18 @@ Examples of crawlable topic hubs: [Tech & AI](https://finhot.wangdada8208.xyz/en
 
 ---
 
+### Build a bilingual topic picker
+
+Run [topic-pairs.py](./examples/topic-pairs.py) with Python 3.8+ to get one JSON line per topic from the [topic sitemap](https://finhot.wangdada8208.xyz/sitemap-topics.xml). Use the slug as the key and the language fields as destinations. This takes one request and never crawls the individual pages.
+
+```sh
+python3 examples/topic-pairs.py > topics.jsonl
+```
+
+For a central bank dashboard, select [Fed](https://finhot.wangdada8208.xyz/en/topics/fed) and [PBOC](https://finhot.wangdada8208.xyz/en/topics/pbc) with the keys `fed` and `pbc`. Switching language should keep the same key. Keep [bond](https://finhot.wangdada8208.xyz/en/topics/bond) and [FX](https://finhot.wangdada8208.xyz/en/topics/fx) coverage separate from policy announcements.
+
+The sitemap covers a subset of the full topic index. A missing slug says nothing about recent activity. Replace your saved list only after a successful exit. The script checks both directions of each language pair before printing any rows.
+
 ## Bilingual RSS Feeds
 
 Subscribe in Feedly, Folo (Follow), Inoreader, NetNewsWire, or any RSS reader:
