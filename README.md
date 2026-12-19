@@ -162,6 +162,9 @@ Subscribe in Feedly, Folo (Follow), Inoreader, NetNewsWire, or any RSS reader:
 - [`examples/search-items.py`](./examples/search-items.py) — fetch one page of REST API v1 search results with `q`, `mode`, `region`, `window`, `category`, `limit`, and `cursor`. It prints the API-normalized query, canonical FinHot and original-source links, and the opaque cursor contract for pagination.
 - [`examples/selected-mirror.py`](./examples/selected-mirror.py) — bootstrap a local selected-set mirror once, save the opaque sync cursor, then apply atomic adds, edits, and removals from `/api/v1/selected/changes` without re-downloading the full set.
 - [`examples/report-links.py`](./examples/report-links.py) — fetch the latest daily, weekly, and monthly reports and print the canonical bilingual human-readable links that clients should use for attribution and deep linking.
+- [`examples/daily-briefing.py`](./examples/daily-briefing.py) — render the latest (or period-specific) daily, weekly, or monthly report as ready-to-paste Markdown (or `--json`) with atomic `--out` writes, optional `--with-hot`, honest generation timestamps, and canonical HTML landing-page links.
+- [`examples/rest-demo.py`](./examples/rest-demo.py) — fetch curated English items and trending stories via REST API v1.
+- [`examples/topic-pairs.py`](./examples/topic-pairs.py) — emit verified reciprocal English and Chinese topic landing-page URL pairs from `/sitemap-topics.xml` as JSONL.
 - [`examples/watchlist-alerts.py`](./examples/watchlist-alerts.py) — poll a watchlist query with ETag conditional requests. The first run seeds current matches without alerts. Later runs emit only new items to stdout. With `--jsonl PATH`, it also appends the same alerts to a JSONL file.
 - [`examples/hot-topics-minimal.py`](./examples/hot-topics-minimal.py) — use the compact `limit` + `fields=minimal` hot-topics response and follow first-class `storyId` / `links.storyApi` values instead of scraping rank or reconstructing story URLs.
 - [`examples/story-lifecycle.py`](./examples/story-lifecycle.py) — follow first-class story links and track one live story with ETag conditional requests, an atomic state file, canonical 308 redirect handling, and honest `digestUpdatedAt` output.
@@ -182,6 +185,12 @@ python3 examples/toolsdk-registry-check.py
 
 # Python 3 — use Agent Markdown endpoints without an MCP client; repeat with the same state file for ETag/304 reuse
 python3 examples/agent-markdown.py hot --lang en --limit 3 --cache-state /tmp/finhot-agent-markdown.json
+
+# Python 3 — render the latest English daily brief as Markdown with canonical HTML links
+python3 examples/daily-briefing.py --lang en --kind daily --max-items 5
+
+# Python 3 — fetch canonical bilingual report links for attribution
+python3 examples/report-links.py
 
 # Python 3 — fetch curated English items and trending stories via REST API v1
 python3 examples/rest-demo.py

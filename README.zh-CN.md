@@ -134,6 +134,9 @@ python3 examples/topic-pairs.py > topics.jsonl
 - [`examples/search-items.py`](./examples/search-items.py)：获取一页 REST API v1 搜索结果，演示 `q`、`mode`、`region`、`window`、`category`、`limit` 与 `cursor` 参数。输出包含 API 归一化后的查询、FinHot 与原始来源规范链接，以及分页不透明游标的使用约定。
 - [`examples/selected-mirror.py`](./examples/selected-mirror.py)：先对精选集合做一次本地镜像引导同步，保存不透明同步游标，再通过 `/api/v1/selected/changes` 原子应用新增、修改与移除，无需每次重新下载全量集合。
 - [`examples/report-links.py`](./examples/report-links.py)：读取最新日报、周报与月报，并打印客户端应用于署名和深层链接的中英文规范网页地址。
+- [`examples/daily-briefing.py`](./examples/daily-briefing.py)：将最新（或指定周期）的日报、周报或月报渲染为可直接分享的 Markdown（或 `--json`），支持原子写入 `--out`、可选 `--with-hot`、如实展示生成时间，并保留规范 HTML 落地页链接。
+- [`examples/rest-demo.py`](./examples/rest-demo.py)：通过 REST API v1 获取精选快讯与热门事件。
+- [`examples/topic-pairs.py`](./examples/topic-pairs.py)：从 `/sitemap-topics.xml` 输出经双向校验的中英文专题落地页 URL 配对 JSONL。
 - [`examples/watchlist-alerts.py`](./examples/watchlist-alerts.py)：使用 ETag 条件请求轮询关注词查询。首次运行只建立当前结果基线，不输出提醒。之后只把新出现的条目输出到 stdout。加上 `--jsonl PATH` 时，也会把同批提醒追加到 JSONL 文件。
 - [`examples/hot-topics-minimal.py`](./examples/hot-topics-minimal.py)：使用紧凑的 `limit` + `fields=minimal` 热榜响应，并直接读取第一层 `storyId` / `links.storyApi`，避免抓取页面排名或手工拼接故事地址。
 - [`examples/story-lifecycle.py`](./examples/story-lifecycle.py)：跟随第一层故事链接，用 ETag 条件请求、原子状态文件和 308 规范跳转跟踪单个事件的实时修订，并如实显示 `digestUpdatedAt`。
@@ -154,6 +157,12 @@ python3 examples/toolsdk-registry-check.py
 
 # Python 3：不用 MCP 客户端直接读取 Agent Markdown；重复使用同一状态文件可演示 ETag/304 缓存复用
 python3 examples/agent-markdown.py hot --lang zh --limit 3 --cache-state /tmp/finhot-agent-markdown.json
+
+# Python 3：将最新中文日报渲染为带规范 HTML 链接的 Markdown
+python3 examples/daily-briefing.py --lang zh --kind daily --max-items 5
+
+# Python 3：获取用于署名的中英文报告规范链接
+python3 examples/report-links.py
 
 # Python 3：调用 REST API v1 获取中英文快讯与热榜
 python3 examples/rest-demo.py
