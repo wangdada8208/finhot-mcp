@@ -142,6 +142,7 @@ python3 examples/topic-pairs.py > topics.jsonl
 - [`examples/hot-topics-minimal.py`](./examples/hot-topics-minimal.py)：使用紧凑的 `limit` + `fields=minimal` 热榜响应，并直接读取第一层 `storyId` / `links.storyApi`，避免抓取页面排名或手工拼接故事地址。
 - [`examples/story-lifecycle.py`](./examples/story-lifecycle.py)：跟随第一层故事链接，用 ETag 条件请求、原子状态文件和 308 规范跳转跟踪单个事件的实时修订，并如实显示 `digestUpdatedAt`。
 - [`examples/agent-discovery-audit.py`](./examples/agent-discovery-audit.py)：在集成前审计公开 Agent 发现入口，包括发现文档、双语 RSS、紧凑热榜接口、保守响应头、CORS 与实时 MCP initialize 握手。
+- [`examples/api-catalog-check.py`](./examples/api-catalog-check.py)：零依赖只读校验 RFC 9727 `/.well-known/api-catalog` Linkset（profile、`Link` 头、GET/HEAD 一致性与上下文锚点）、`/.well-known/apis.json` 与 `/apis.json` 字节级 SHA-256 一致性、OpenAPI 3.1 基础结构（`paths`、`responses`、唯一 `operationId` 与版本一致）以及双语 `/llms.txt` / `/en/llms.txt` 互链完整性（支持 `--check-links` 与 `--json` / 原子 `--out`），并直连 [Agent/MCP 接入指南](https://finhot.wangdada8208.xyz/en/agent)、[英文主页](https://finhot.wangdada8208.xyz/en)、[每日简报](https://finhot.wangdada8208.xyz/en/daily)、[每周复盘](https://finhot.wangdada8208.xyz/en/weekly)、[月度综述](https://finhot.wangdada8208.xyz/en/monthly) 与 [金融专题](https://finhot.wangdada8208.xyz/en/topics)。
 - [`examples/api-error-handling.py`](./examples/api-error-handling.py)：只读探测类型化 `application/problem+json` 错误、ETag 重验证、浏览器预检响应头与 OpenAPI 中的 `Retry-After` 重试提示，不故意触发限流。
 - [`examples/rss-feed-monitor.py`](./examples/rss-feed-monitor.py)：监测内置 FinHot 订阅组、用 `--opml` 导入的订阅源，或用 `--feed-url` 添加的专题分类 RSS。它使用 ETag 条件请求与原子状态文件。首次运行只建立当前条目基线，除非传 `--emit-existing`；之后只对新出现条目输出 item 记录。
 - [`examples/feed-health-check.py`](./examples/feed-health-check.py)：默认读取 `finhot.opml`，也可重复添加 `--feed-url`；只读抓取订阅源并输出一行紧凑 JSON 健康报告，检查 HTTP 状态、内容类型、RSS 结构、条目日期、GUID/链接重复以及 ETag/Last-Modified 重验证头。抓取或解析失败时以非零状态退出，除非传入 `--no-fail`。
@@ -189,6 +190,9 @@ python3 examples/story-lifecycle.py --state /tmp/finhot-story-lifecycle.json
 
 # Python 3：在集成前审计公开 Agent 发现入口
 python3 examples/agent-discovery-audit.py
+
+# Python 3：校验 RFC 9727 api-catalog、APIs.json 一致性、OpenAPI 3.1 与双语 llms.txt 互链（可加 --check-links / --json）
+python3 examples/api-catalog-check.py --check-links
 
 # Python 3：只读探测类型化错误、ETag 重验证、CORS 预检与重试提示
 python3 examples/api-error-handling.py

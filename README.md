@@ -170,6 +170,7 @@ Subscribe in Feedly, Folo (Follow), Inoreader, NetNewsWire, or any RSS reader:
 - [`examples/hot-topics-minimal.py`](./examples/hot-topics-minimal.py) — use the compact `limit` + `fields=minimal` hot-topics response and follow first-class `storyId` / `links.storyApi` values instead of scraping rank or reconstructing story URLs.
 - [`examples/story-lifecycle.py`](./examples/story-lifecycle.py) — follow first-class story links and track one live story with ETag conditional requests, an atomic state file, canonical 308 redirect handling, and honest `digestUpdatedAt` output.
 - [`examples/agent-discovery-audit.py`](./examples/agent-discovery-audit.py) — audit the discovery documents, bilingual feeds, compact hot-topics API, conservative response headers, CORS, and live MCP initialize handshake before integration.
+- [`examples/api-catalog-check.py`](./examples/api-catalog-check.py) — strict read-only verifier for RFC 9727 `/.well-known/api-catalog` Linkset (profile, `Link` header, GET/HEAD parity, context anchors), `/.well-known/apis.json` vs `/apis.json` SHA-256 parity, OpenAPI 3.1 structure (`paths`, `responses`, unique `operationId`s, version match), and bilingual `/llms.txt` / `/en/llms.txt` cross-link integrity (plus optional `--check-links` HEAD-then-GET probing and `--json` / atomic `--out`), linking [Agent & MCP Guide](https://finhot.wangdada8208.xyz/en/agent), [English Home](https://finhot.wangdada8208.xyz/en), [Daily Brief](https://finhot.wangdada8208.xyz/en/daily), [Weekly Review](https://finhot.wangdada8208.xyz/en/weekly), [Monthly Synthesis](https://finhot.wangdada8208.xyz/en/monthly), and [Topic Hubs](https://finhot.wangdada8208.xyz/en/topics).
 - [`examples/api-error-handling.py`](./examples/api-error-handling.py) — probe typed `application/problem+json` errors, ETag revalidation, browser preflight headers, and documented `Retry-After` hints without triggering rate limits.
 - [`examples/rss-feed-monitor.py`](./examples/rss-feed-monitor.py) — monitor the built-in FinHot feed set, feeds imported with `--opml`, or category feeds added with `--feed-url`. The monitor uses ETag conditional requests and an atomic state file. First runs seed current items unless `--emit-existing` is passed. Later runs emit item records only for newly observed items.
 - [`examples/feed-health-check.py`](./examples/feed-health-check.py) — read `finhot.opml` by default, plus repeatable `--feed-url` additions, then fetch feeds read-only and print one compact JSON health report covering HTTP status, content type, RSS structure, item dates, duplicate GUID/link values, and ETag/Last-Modified validators. Fetch or parse failures exit nonzero unless `--no-fail` is set.
@@ -217,6 +218,9 @@ python3 examples/story-lifecycle.py --state /tmp/finhot-story-lifecycle.json
 
 # Python 3 — audit the public agent-discovery surface before integration
 python3 examples/agent-discovery-audit.py
+
+# Python 3 — verify RFC 9727 api-catalog, APIs.json parity, OpenAPI 3.1, and bilingual llms.txt cross-links (add --check-links / --json)
+python3 examples/api-catalog-check.py --check-links
 
 # Python 3 — probe typed errors, ETag revalidation, CORS preflight, and retry hints
 python3 examples/api-error-handling.py
