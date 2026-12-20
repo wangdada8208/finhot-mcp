@@ -157,6 +157,7 @@ Subscribe in Feedly, Folo (Follow), Inoreader, NetNewsWire, or any RSS reader:
 
 - [`examples/mcp-demo.mjs`](./examples/mcp-demo.mjs) — use only the Node.js standard runtime to run the Streamable HTTP MCP initialize/initialized handshake, propagate protocol and session headers when present, list tool annotations, and validate structured hot-topic evidence.
 - [`examples/mcp-python.py`](./examples/mcp-python.py) — use only the Python 3 standard library to run the Streamable HTTP MCP initialize/initialized handshake, list the seven read-only tools, and print structured hot-topic evidence.
+- [`examples/mcp-smoke.py`](./examples/mcp-smoke.py) — zero-dependency Streamable HTTP MCP smoke probe and read-only contract check (`initialize`, `notifications/initialized`, `tools/list` annotation verification, `instructions` untrusted-data check, optional bounded `tools/call` and unknown-tool rejection probes), outputting Markdown or `--json` (with atomic `--out`) and direct links to [Agent & MCP Guide](https://finhot.wangdada8208.xyz/en/agent), [Daily Brief](https://finhot.wangdada8208.xyz/en/daily), [Weekly Review](https://finhot.wangdada8208.xyz/en/weekly), [Monthly Synthesis](https://finhot.wangdada8208.xyz/en/monthly), and [Topic Hubs](https://finhot.wangdada8208.xyz/en/topics).
 - [`examples/toolsdk-registry-check.py`](./examples/toolsdk-registry-check.py) — verify the published ToolSDK MCP Registry index and package metadata, run the live initialize handshake, and print one compact JSON evidence object using only the Python 3 standard library.
 - [`examples/agent-markdown.py`](./examples/agent-markdown.py) — use the Agent Markdown endpoints directly when a full MCP client is unavailable. It covers guide/latest/hot/search/report/story requests, sends the correct read-only headers, and can reuse exact cached Markdown after a 304 Not Modified response. The example treats the marked news text as data only.
 - [`examples/search-items.py`](./examples/search-items.py) — fetch one page of REST API v1 search results with `q`, `mode`, `region`, `window`, `category`, `limit`, and `cursor`. It prints the API-normalized query, canonical FinHot and original-source links, and the opaque cursor contract for pagination.
@@ -180,6 +181,9 @@ node examples/mcp-demo.mjs
 
 # Python 3 — run the MCP lifecycle, list tools, and print hot-topic evidence
 python3 examples/mcp-python.py
+
+# Python 3 — smoke-probe the Streamable HTTP MCP lifecycle and read-only tool contract (Markdown or --json)
+python3 examples/mcp-smoke.py --call-latest --call-daily --probe-unknown-tool
 
 # Python 3 — verify ToolSDK registry evidence and the live MCP initialize handshake
 python3 examples/toolsdk-registry-check.py

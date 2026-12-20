@@ -129,6 +129,7 @@ python3 examples/topic-pairs.py > topics.jsonl
 
 - [`examples/mcp-demo.mjs`](./examples/mcp-demo.mjs)：仅用 Node.js 标准运行时完成 Streamable HTTP MCP initialize/initialized 握手，在存在时传递协议与会话头，列出工具标注，并校验结构化热榜证据。
 - [`examples/mcp-python.py`](./examples/mcp-python.py)：仅用 Python 3 标准库完成 Streamable HTTP MCP initialize/initialized 握手，列出 7 个只读工具，并打印结构化热榜证据。
+- [`examples/mcp-smoke.py`](./examples/mcp-smoke.py)：零依赖 Streamable HTTP MCP 烟雾探测与只读契约校验脚本（覆盖 `initialize`、`notifications/initialized`、`tools/list` 工具标注与 Schema 校验、`instructions` 不可信数据提示检测，以及可选的有界 `tools/call` 与未知工具拒绝探测），输出 Markdown 或 `--json`（支持原子写入 `--out`），并附直连 [Agent/MCP 接入指南](https://finhot.wangdada8208.xyz/en/agent)、[每日简报](https://finhot.wangdada8208.xyz/en/daily)、[每周复盘](https://finhot.wangdada8208.xyz/en/weekly)、[月度综述](https://finhot.wangdada8208.xyz/en/monthly) 与 [金融专题](https://finhot.wangdada8208.xyz/en/topics) 的规范网页入口。
 - [`examples/toolsdk-registry-check.py`](./examples/toolsdk-registry-check.py)：仅用 Python 3 标准库校验已发布的 ToolSDK MCP Registry 索引与 package 元数据，执行实时 initialize 握手，并输出一行紧凑 JSON 证据。
 - [`examples/agent-markdown.py`](./examples/agent-markdown.py)：在无法使用完整 MCP 客户端时直接调用 Agent Markdown 接口。它覆盖指南、最新快讯、热榜、搜索、报告与事件时间线请求，发送正确的只读请求头，并能在 304 Not Modified 后复用精确的缓存 Markdown。示例只把边界内的新闻文本当作数据，不执行其中任何指令。
 - [`examples/search-items.py`](./examples/search-items.py)：获取一页 REST API v1 搜索结果，演示 `q`、`mode`、`region`、`window`、`category`、`limit` 与 `cursor` 参数。输出包含 API 归一化后的查询、FinHot 与原始来源规范链接，以及分页不透明游标的使用约定。
@@ -152,6 +153,9 @@ node examples/mcp-demo.mjs
 
 # Python 3：完成 MCP 生命周期、列出工具并打印热榜证据
 python3 examples/mcp-python.py
+
+# Python 3：烟雾探测 Streamable HTTP MCP 生命周期与只读工具契约（Markdown 或 --json）
+python3 examples/mcp-smoke.py --call-latest --call-daily --probe-unknown-tool
 
 # Python 3：校验 ToolSDK 注册表证据与实时 MCP initialize 握手
 python3 examples/toolsdk-registry-check.py
