@@ -144,6 +144,7 @@ python3 examples/topic-pairs.py > topics.jsonl
 - [`examples/api-error-handling.py`](./examples/api-error-handling.py)：只读探测类型化 `application/problem+json` 错误、ETag 重验证、浏览器预检响应头与 OpenAPI 中的 `Retry-After` 重试提示，不故意触发限流。
 - [`examples/rss-feed-monitor.py`](./examples/rss-feed-monitor.py)：监测内置 FinHot 订阅组、用 `--opml` 导入的订阅源，或用 `--feed-url` 添加的专题分类 RSS。它使用 ETag 条件请求与原子状态文件。首次运行只建立当前条目基线，除非传 `--emit-existing`；之后只对新出现条目输出 item 记录。
 - [`examples/feed-health-check.py`](./examples/feed-health-check.py)：默认读取 `finhot.opml`，也可重复添加 `--feed-url`；只读抓取订阅源并输出一行紧凑 JSON 健康报告，检查 HTTP 状态、内容类型、RSS 结构、条目日期、GUID/链接重复以及 ETag/Last-Modified 重验证头。抓取或解析失败时以非零状态退出，除非传入 `--no-fail`。
+- [`examples/verify-feeds.py`](./examples/verify-feeds.py)：校验 `finhot.opml` 双语 RSS/Atom 订阅源以及 `/llms.txt`、`/en/llms.txt` 和 RFC 9727 `/.well-known/api-catalog`，以 Markdown（或 `--json` / 原子写入 `--out`）报告条目数、最新 UTC 时间与空源/过期提示，并附直连 [Daily Briefing](https://finhot.wangdada8208.xyz/en/daily)、[Weekly Review](https://finhot.wangdada8208.xyz/en/weekly)、[Monthly Review](https://finhot.wangdada8208.xyz/en/monthly)、[Topics](https://finhot.wangdada8208.xyz/en/topics) 与 [Agent & API Guide](https://finhot.wangdada8208.xyz/en/agent) 的规范入口链接。
 
 ```bash
 # Node.js 20+：完成 MCP 生命周期、列出工具标注并打印热榜证据
@@ -193,6 +194,9 @@ python3 examples/rss-feed-monitor.py --opml finhot.opml --state /tmp/finhot-rss-
 
 # Python 3：检查 OPML 订阅组健康并输出紧凑 JSON 报告
 python3 examples/feed-health-check.py
+
+# Python 3：校验双语 RSS/Atom、llms.txt 与 RFC 9727 api-catalog 并输出 Markdown（或 --json）
+python3 examples/verify-feeds.py
 ```
 
 
