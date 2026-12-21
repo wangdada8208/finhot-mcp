@@ -149,6 +149,7 @@ python3 examples/topic-pairs.py > topics.jsonl
 - [`examples/verify-feeds.py`](./examples/verify-feeds.py)：校验 `finhot.opml` 双语 RSS/Atom 订阅源以及 `/llms.txt`、`/en/llms.txt` 和 RFC 9727 `/.well-known/api-catalog`，以 Markdown（或 `--json` / 原子写入 `--out`）报告条目数、最新 UTC 时间与空源/过期提示，并附直连 [Daily Briefing](https://finhot.wangdada8208.xyz/en/daily)、[Weekly Review](https://finhot.wangdada8208.xyz/en/weekly)、[Monthly Review](https://finhot.wangdada8208.xyz/en/monthly)、[Topics](https://finhot.wangdada8208.xyz/en/topics) 与 [Agent & API Guide](https://finhot.wangdada8208.xyz/en/agent) 的规范入口链接。
 - [`examples/bilingual-audit.py`](./examples/bilingual-audit.py)：零依赖只读双语 HTML SEO 卫生审计脚本，校验 HTTP 状态、`noindex` 指令、canonical 规范地址、`hreflang`（`en`/`zh-CN`/`x-default`）双向互指、meta description 长度（默认 `<=160`）、OG/Twitter 图片可达性（HEAD 优先/GET 回退）、JSON-LD 语法与 `BreadcrumbList`，以及跳过显式 `lang="zh*"` 语言切换器的英文页汉字泄漏检测（支持 `--from-sitemap` 抽样、`--json` 与原子写入 `--out`），并直连 [每日简报](https://finhot.wangdada8208.xyz/en/daily)、[每周复盘](https://finhot.wangdada8208.xyz/en/weekly)、[月度综述](https://finhot.wangdada8208.xyz/en/monthly)、[热榜](https://finhot.wangdada8208.xyz/en/hot)、[金融专题](https://finhot.wangdada8208.xyz/en/topics) 与 [Agent/MCP 接入指南](https://finhot.wangdada8208.xyz/en/agent)。
 - [`examples/jsonld-audit.py`](./examples/jsonld-audit.py)：零依赖双语 JSON-LD（`schema.org`）结构化数据校验脚本，检查 `@context`、多类型 `@type` 数组、`@graph` 展平、`@id` 重复/同页未解引用与跨页引用区分，以及 `Organization`、`WebSite`（`SearchAction`）、`CollectionPage`、`ItemList`、`BreadcrumbList`、`NewsArticle`（ISO-8601 日期、`dateModified >= datePublished`、标题长度）、`Dataset`（`DataDownload`、`license`）、`FAQPage`、`SoftwareApplication`/`WebAPI` 规则、`inLanguage` 一致性、英文内容字段汉字泄漏检测（豁免 `Organization.alternateName`）、可选 `--check-images` 图片探测与 `--compare-pair` 双语 `@type` 对称性比对，并直连 [英文主页](https://finhot.wangdada8208.xyz/en)、[每日简报](https://finhot.wangdada8208.xyz/en/daily)、[每周复盘](https://finhot.wangdada8208.xyz/en/weekly)、[月度综述](https://finhot.wangdada8208.xyz/en/monthly)、[热榜](https://finhot.wangdada8208.xyz/en/hot)、[金融专题](https://finhot.wangdada8208.xyz/en/topics) 与 [Agent/MCP 接入指南](https://finhot.wangdada8208.xyz/en/agent)。
+- [`examples/sitemap-robots-audit.py`](./examples/sitemap-robots-audit.py)：零依赖 RFC 9309 `robots.txt`、站点地图索引/子图与全站双语 `xhtml:link` 审计脚本，校验最长匹配/`Allow` 优先平局/`*`/`$` 通配符规则、`robots.txt` 与 `<sitemapindex>` 声明一致性、DTD/ENTITY 拦截、跨子图重复 `<loc>`、逐条 URL 被 `robots.txt` 拦截矛盾、ISO-8601 `lastmod` 新鲜度、`hreflang` 对称性（自引用、悬空目标、双向互指、`x-default`、`/en` 路由一致与未配对统计），支持 `--offline-dir` 离线夹具与分层抽样 `--probe-sample` 实测重定向及 `noindex`，并直连 [英文主页](https://finhot.wangdada8208.xyz/en)、[每日简报](https://finhot.wangdada8208.xyz/en/daily)、[每周复盘](https://finhot.wangdada8208.xyz/en/weekly)、[月度综述](https://finhot.wangdada8208.xyz/en/monthly)、[热榜](https://finhot.wangdada8208.xyz/en/hot)、[金融专题](https://finhot.wangdada8208.xyz/en/topics) 与 [Agent/MCP 接入指南](https://finhot.wangdada8208.xyz/en/agent)。
 
 ```bash
 # Node.js 20+：完成 MCP 生命周期、列出工具标注并打印热榜证据
@@ -213,6 +214,9 @@ python3 examples/bilingual-audit.py --path /en/daily --path /en/hot --path /en/t
 
 # Python 3：校验 JSON-LD（schema.org）实体规则、@id 图引用、图片可达性与双语 @type 对称性
 python3 examples/jsonld-audit.py --check-images --compare-pair --from-sitemap /sitemap-stories.xml --sample 5
+
+# Python 3：审计 RFC 9309 robots.txt、站点地图索引一致性、跨子图重复与双语 hreflang 对称性
+python3 examples/sitemap-robots-audit.py --bot '*' --bot Googlebot --probe-sample 8 --seed 120
 ```
 
 
