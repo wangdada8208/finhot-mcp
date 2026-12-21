@@ -234,6 +234,7 @@ FinHot 是实时监测与情报流，不是可回放任意历史时刻的行情�
 
 ## 技术深入文章
 
+- [Auditing Bilingual HTML SEO Hygiene in Python Without Dependencies](https://dev.to/wangdada8208/auditing-bilingual-html-seo-hygiene-in-python-without-dependencies-1ce3)：用零依赖 `html.parser` 排除 `lang="zh-CN"` 语言切换器、拆分正文/meta/JSON-LD 汉字泄漏计数、校验 `hreflang` 双向互指与 OG 图片可达性，并复盘 12 月 21 日 19 页线上实测结果（附 `examples/bilingual-audit.py`）。
 - [Shrinking a 7,288-URL Bilingual News Sitemap to ~550 High-Signal Pages](https://dev.to/wangdada8208/shrinking-a-7288-url-bilingual-news-sitemap-to-550-high-signal-pages-53d5)：将 7,288 条双语站点地图瘦身至约 550 个高信号页面，以空 HTTP 200 `<urlset>` 退役 `items-1/2/3` 分片，记录 GSC 重读时间线（`topics` 534→52、`stories` 821→363）、源站 Googlebot 日志与尚未改变的客观边界。
 - [Designing Seven Read-Only Tool Boundaries for a Financial MCP Server](https://dev.to/wangdada8208/designing-seven-read-only-tool-boundaries-for-a-financial-mcp-server-1ddn)：为什么 7 个窄边界只读工具比通用查询接口更安全、`readOnlyHint` 与 `openWorldHint` 标注承诺什么与不承诺什么、`listChanged: false`、双层不可信数据标记、空窗口诚实返回，以及用 `examples/mcp-smoke.py` 自动化验证契约。
 - [Writing `llms.txt` Files That Agents Can Actually Use](https://dev.to/wangdada8208/writing-llmstxt-files-that-agents-can-actually-use-2hg6)：把短索引和完整手册分开、从与 API 契约相同的常量生成两份文档、双语文件对，以及发现文件如何互补而非重复。
