@@ -175,6 +175,7 @@ Subscribe in Feedly, Folo (Follow), Inoreader, NetNewsWire, or any RSS reader:
 - [`examples/rss-feed-monitor.py`](./examples/rss-feed-monitor.py) — monitor the built-in FinHot feed set, feeds imported with `--opml`, or category feeds added with `--feed-url`. The monitor uses ETag conditional requests and an atomic state file. First runs seed current items unless `--emit-existing` is passed. Later runs emit item records only for newly observed items.
 - [`examples/feed-health-check.py`](./examples/feed-health-check.py) — read `finhot.opml` by default, plus repeatable `--feed-url` additions, then fetch feeds read-only and print one compact JSON health report covering HTTP status, content type, RSS structure, item dates, duplicate GUID/link values, and ETag/Last-Modified validators. Fetch or parse failures exit nonzero unless `--no-fail` is set.
 - [`examples/verify-feeds.py`](./examples/verify-feeds.py) — verify `finhot.opml` bilingual RSS/Atom feeds plus `/llms.txt`, `/en/llms.txt`, and RFC 9727 `/.well-known/api-catalog`, reporting item counts, latest UTC timestamps, and graceful empty/stale warnings as Markdown (or `--json` / atomic `--out`) with direct links to [Daily Briefing](https://finhot.wangdada8208.xyz/en/daily), [Weekly Review](https://finhot.wangdada8208.xyz/en/weekly), [Monthly Review](https://finhot.wangdada8208.xyz/en/monthly), [Topics](https://finhot.wangdada8208.xyz/en/topics), and [Agent & API Guide](https://finhot.wangdada8208.xyz/en/agent).
+- [`examples/bilingual-audit.py`](./examples/bilingual-audit.py) — zero-dependency read-only HTML SEO & bilingual hygiene auditor checking HTTP status, `noindex` directives, canonical URL alignment, `hreflang` (`en`/`zh-CN`/`x-default`) reciprocity, meta description length (`<=160`), OG/Twitter image reachability (HEAD-then-GET), JSON-LD validity & `BreadcrumbList`, and switcher-aware Han leakage on English pages (excluding explicit `lang="zh*"` elements), with `--from-sitemap` sampling, `--json`, and atomic `--out`, linking [Daily Brief](https://finhot.wangdada8208.xyz/en/daily), [Weekly Review](https://finhot.wangdada8208.xyz/en/weekly), [Monthly Synthesis](https://finhot.wangdada8208.xyz/en/monthly), [Hot Ranking](https://finhot.wangdada8208.xyz/en/hot), [Topic Hubs](https://finhot.wangdada8208.xyz/en/topics), and [Agent & MCP Guide](https://finhot.wangdada8208.xyz/en/agent).
 
 ```bash
 # Node.js 20+ — run the MCP lifecycle, list tool annotations, and print hot-topic evidence
@@ -233,6 +234,9 @@ python3 examples/feed-health-check.py
 
 # Python 3 — verify bilingual RSS/Atom feeds, llms.txt, and RFC 9727 api-catalog as Markdown (or --json)
 python3 examples/verify-feeds.py
+
+# Python 3 — audit bilingual HTML SEO hygiene (canonical, reciprocal hreflang, JSON-LD, OG images, EN Han leaks)
+python3 examples/bilingual-audit.py --path /en/daily --path /en/hot --path /en/topics/fed --from-sitemap /sitemap-stories.xml --sample 5
 ```
 
 ---
