@@ -242,6 +242,7 @@ FinHot 是实时监测与情报流，不是可回放任意历史时刻的行情�
 
 ## 技术深入文章
 
+- [Auditing RFC 9309 robots.txt and Bilingual Sitemaps in Python Without Dependencies](https://dev.to/wangdada8208/auditing-rfc-9309-robotstxt-and-bilingual-sitemaps-in-python-without-dependencies-45pp)：线性时间 RFC 9309 `*`/`$` 匹配与 `Allow` 平局优先、`robots.txt` 与 `<sitemapindex>` 声明一致性、跨子图重复 `<loc>` 检测、全站 `xhtml:link` 对称性校验与 12 月 21 日 501 条 URL 线上实测结果（附 `examples/sitemap-robots-audit.py`）。
 - [Validating Bilingual JSON-LD (Schema.org) in Python Without Dependencies](https://dev.to/wangdada8208/validating-bilingual-json-ld-schemaorg-in-python-without-dependencies-3h3h)：`@id` 图引用分类、`Organization.alternateName` 豁免、`ItemList`/`BreadcrumbList`/`NewsArticle`/`Dataset`/`FAQPage`/`WebAPI` 实体规则、双语 `@type` 对称性比对与 12 月 21 日 22 页线上实测结果（附 `examples/jsonld-audit.py`）。
 - [Auditing Bilingual HTML SEO Hygiene in Python Without Dependencies](https://dev.to/wangdada8208/auditing-bilingual-html-seo-hygiene-in-python-without-dependencies-1ce3)：用零依赖 `html.parser` 排除 `lang="zh-CN"` 语言切换器、拆分正文/meta/JSON-LD 汉字泄漏计数、校验 `hreflang` 双向互指与 OG 图片可达性，并复盘 12 月 21 日 19 页线上实测结果（附 `examples/bilingual-audit.py`）。
 - [Shrinking a 7,288-URL Bilingual News Sitemap to ~550 High-Signal Pages](https://dev.to/wangdada8208/shrinking-a-7288-url-bilingual-news-sitemap-to-550-high-signal-pages-53d5)：将 7,288 条双语站点地图瘦身至约 550 个高信号页面，以空 HTTP 200 `<urlset>` 退役 `items-1/2/3` 分片，记录 GSC 重读时间线（`topics` 534→52、`stories` 821→363）、源站 Googlebot 日志与尚未改变的客观边界。
