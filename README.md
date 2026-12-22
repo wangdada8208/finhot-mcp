@@ -249,6 +249,9 @@ python3 examples/sitemap-robots-audit.py --bot '*' --bot Googlebot --probe-sampl
 
 # Python 3 — audit OpenAPI 3.1.0 spec and live anonymous GET contracts (schema, 304, problem+json, pagination, lang=en Han boundary)
 python3 examples/openapi-contract-audit.py --lang en --check-304 3 --delay 0.35
+
+# Python 3 — audit HTTP->HTTPS redirects, Cache-Control/Age/Vary, ETag 304s, security/CORS headers, and EN/ZH daily freshness
+python3 examples/cache-headers-audit.py --check-304 6 --delay 0.3
 ```
 
 ---

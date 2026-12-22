@@ -221,6 +221,9 @@ python3 examples/sitemap-robots-audit.py --bot '*' --bot Googlebot --probe-sampl
 
 # Python 3：审计 OpenAPI 3.1.0 规范与匿名 GET 线上契约（schema、304、problem+json、分页、lang=en 汉字边界）
 python3 examples/openapi-contract-audit.py --lang en --check-304 3 --delay 0.35
+
+# Python 3：审计 HTTP→HTTPS 跳转、Cache-Control/Age/Vary、ETag 304 重验证、安全/CORS 响应头与中英日报新鲜度一致性
+python3 examples/cache-headers-audit.py --check-304 6 --delay 0.3
 ```
 
 
