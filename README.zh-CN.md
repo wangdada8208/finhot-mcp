@@ -152,6 +152,7 @@ python3 examples/topic-pairs.py > topics.jsonl
 - [`examples/sitemap-robots-audit.py`](./examples/sitemap-robots-audit.py)：零依赖 RFC 9309 `robots.txt`、站点地图索引/子图与全站双语 `xhtml:link` 审计脚本，校验最长匹配/`Allow` 优先平局/`*`/`$` 通配符规则、`robots.txt` 与 `<sitemapindex>` 声明一致性、DTD/ENTITY 拦截、跨子图重复 `<loc>`、逐条 URL 被 `robots.txt` 拦截矛盾、ISO-8601 `lastmod` 新鲜度、`hreflang` 对称性（自引用、悬空目标、双向互指、`x-default`、`/en` 路由一致与未配对统计），支持 `--offline-dir` 离线夹具与分层抽样 `--probe-sample` 实测重定向及 `noindex`，并直连 [英文主页](https://finhot.wangdada8208.xyz/en)、[每日简报](https://finhot.wangdada8208.xyz/en/daily)、[每周复盘](https://finhot.wangdada8208.xyz/en/weekly)、[月度综述](https://finhot.wangdada8208.xyz/en/monthly)、[热榜](https://finhot.wangdada8208.xyz/en/hot)、[金融专题](https://finhot.wangdada8208.xyz/en/topics) 与 [Agent/MCP 接入指南](https://finhot.wangdada8208.xyz/en/agent)。
 - [`examples/openapi-contract-audit.py`](./examples/openapi-contract-audit.py)：零依赖 OpenAPI 3.1.0 / JSON Schema Draft 2020-12 契约审计脚本，校验 RFC 6901 `$ref` 完整性、唯一 `operationId`、路径参数一致、`nullable: true` 遗留写法、联合 `type` 数组、`oneOf`/`anyOf`/`allOf` 与 `const`/`enum`/`format`，实测全部匿名 GET JSON 与 Agent Markdown 端点、声明头（`ETag`/`Cache-Control`）、CORS、`If-None-Match` `304` 重验证、`application/problem+json` 负例、游标分页去重、`/api/v1/dailies/latest` 期次一致性及 `lang=en` 汉字泄漏边界（拆分正文与来源归属字段），并支持 `--offline-spec` / `--offline-fixtures` 离线 CI。
 - [`examples/feed-api-parity-audit.py`](./examples/feed-api-parity-audit.py)：零依赖跨端一致性审计脚本，对比双语 OPML/RSS/Atom 订阅源（8 个 OPML 核心源 + 14 个双语分类源 + `/atom.xml` 别名）与 REST API v1（`/api/v1/items`、`/api/v1/{dailies,weeklies,monthlies}/latest`、`/api/v1/hot-topics`）及 Agent Markdown，检测 OPML `htmlUrl` 语言漂移、Atom 路由误吐 RSS、`rel=self` 不一致、XXE/DTD 拦截、英文汉字泄漏、热榜英文缺rank跳号、ID 重合度、新鲜度延迟与每条字节开销对比（支持 `--offline-dir`、`--json`、原子 `--out` 与 `--strict`）。
+- [`examples/mcp-contract-audit.py`](./examples/mcp-contract-audit.py)：零依赖六层 Streamable HTTP MCP 契约、清单与双语一致性审计脚本，对比线上 `/.well-known/mcp.json` 与仓库清单（`server.json`、`plugin.json`、`gemini-extension.json`、`mcp.json`、`.mcp.json`）及可选 `--check-icons` PNG IHDR 尺寸校验，检测 CORS/`OPTIONS` 与 `Accept` 协商对称性、协议版本协商（`2025-11-25`/`2025-06-18`/`2025-03-26`/未来版本降级）、10 项 JSON-RPC 2.0 负例（`-32700`/`-32600`/`-32601`/`-32602`/工具 `isError`）、`inputSchema`/`outputSchema` 完整性，以及全部 7 个工具的 EN/ZH `tools/call` 双语对称性、双通道字节成本、安全边界声明、英文汉字归属/正文分桶与热榜跳号缺失（支持 `--offline-dir`、`--json`、原子 `--out` 与 `--strict`）。
 
 ```bash
 # Node.js 20+：完成 MCP 生命周期、列出工具标注并打印热榜证据
@@ -228,6 +229,9 @@ python3 examples/cache-headers-audit.py --check-304 6 --delay 0.3
 
 # Python 3：审计双语 OPML/RSS/Atom 与 REST API v1、热榜对称性及 Agent Markdown 载荷效率对比
 python3 examples/feed-api-parity-audit.py --delay 0.25
+
+# Python 3：审计 MCP 清单版本、Accept/CORS 协商、JSON-RPC 2.0 负例、schema 与 7 个工具双语一致性
+python3 examples/mcp-contract-audit.py --check-icons --delay 0.25
 ```
 
 
