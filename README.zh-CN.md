@@ -154,6 +154,7 @@ python3 examples/topic-pairs.py > topics.jsonl
 - [`examples/feed-api-parity-audit.py`](./examples/feed-api-parity-audit.py)：零依赖跨端一致性审计脚本，对比双语 OPML/RSS/Atom 订阅源（8 个 OPML 核心源 + 14 个双语分类源 + `/atom.xml` 别名）与 REST API v1（`/api/v1/items`、`/api/v1/{dailies,weeklies,monthlies}/latest`、`/api/v1/hot-topics`）及 Agent Markdown，检测 OPML `htmlUrl` 语言漂移、Atom 路由误吐 RSS、`rel=self` 不一致、XXE/DTD 拦截、英文汉字泄漏、热榜英文缺rank跳号、ID 重合度、新鲜度延迟与每条字节开销对比（支持 `--offline-dir`、`--json`、原子 `--out` 与 `--strict`）。
 - [`examples/mcp-contract-audit.py`](./examples/mcp-contract-audit.py)：零依赖六层 Streamable HTTP MCP 契约、清单与双语一致性审计脚本，对比线上 `/.well-known/mcp.json` 与仓库清单（`server.json`、`plugin.json`、`gemini-extension.json`、`mcp.json`、`.mcp.json`）及可选 `--check-icons` PNG IHDR 尺寸校验，检测 CORS/`OPTIONS` 与 `Accept` 协商对称性、协议版本协商（`2025-11-25`/`2025-06-18`/`2025-03-26`/未来版本降级）、10 项 JSON-RPC 2.0 负例（`-32700`/`-32600`/`-32601`/`-32602`/工具 `isError`）、`inputSchema`/`outputSchema` 完整性，以及全部 7 个工具的 EN/ZH `tools/call` 双语对称性、双通道字节成本、安全边界声明、英文汉字归属/正文分桶与热榜跳号缺失（支持 `--offline-dir`、`--json`、原子 `--out` 与 `--strict`）。
 - [`examples/discovery-surface-audit.py`](./examples/discovery-surface-audit.py)：零依赖跨清单 AI 与爬虫发现面一致性审计脚本，覆盖 `/robots.txt`、`/sitemap.xml`（含子图）、`/llms.txt`、`/en/llms.txt`、`/llms-full.txt`、`/en/llms-full.txt`、`/.well-known/mcp.json`、`/.well-known/api-catalog`（RFC 9727 Linkset）、`/.well-known/apis.json` 与 `/apis.json` SHA-256 别名一致、`/.well-known/bounty-mcp-registry.txt`、`/.well-known/security.txt`（RFC 9116）、`/openapi-v1.json`、`finhot.opml` 与仓库清单（`server.json`、`plugin.json`、`gemini-extension.json`、`.grok-plugin/plugin.json`、`mcp.json`、`.mcp.json`、`llms-install.md`），检测双层版本漂移、互链邻接矩阵与孤立面、`robots.txt` 与子图一致性及 RFC 9309 拦截冲突、CJK 安全边界的有界链接可达性（跳过 POST-only `/api/mcp`）、PNG IHDR 图标（`--check-icons`）、MCP `initialize` 运行时版本（`--check-mcp`）、OPML 线上 `<channel><link>` 对齐（`--check-opml-live`）及英文面汉字边界（支持 `--offline-dir`、`--json`、原子 `--out` 与 `--strict`）。
+- [`examples/api-pagination-sync-audit.py`](./examples/api-pagination-sync-audit.py)：零依赖六层 REST API v1 行为契约审计脚本，覆盖 `/api/v1/items` 游标分页（去重、单调排序、环检测、`limit` 与短词边界及篡改 `it3.` 游标探测）、筛选与检索谓词（`mode`、`category`、`window=24h`、`region=china` 与 `global` 互斥、双语 `q=` 检索）、`/api/v1/selected/snapshot` 与 `/api/v1/selected/changes` 增量同步及 5 类 `409 snapshot_required` 游标负例（缺失、乱码、篡改、错类 `nextPage`、跨端点 `it3.`）、`hot-topics` `fields=minimal` 压缩率与热榜跳号、`storyId` 关联校验、`dailies`/`weeklies`/`monthlies` 排序与 `/latest` 对齐、双语载荷一致性与英文汉字边界，以及多参数组合 ETag 碰撞与 `If-None-Match` `304` 重验证（支持 `--offline-dir`、`--json`、原子 `--out`、`--strict` 与 `--no-fail`）。
 
 ```bash
 # Node.js 20+：完成 MCP 生命周期、列出工具标注并打印热榜证据
@@ -236,6 +237,9 @@ python3 examples/mcp-contract-audit.py --check-icons --delay 0.25
 
 # Python 3：审计跨清单 AI 与爬虫发现面、版本漂移、互链拓扑、RFC 9116 security.txt 与 robots 拦截冲突
 python3 examples/discovery-surface-audit.py --check-icons --check-mcp --check-opml-live --max-links 80 --delay 0.15
+
+# Python 3：审计 REST API v1 游标分页、筛选、增量同步游标守卫、双语一致性与多参数 ETag
+python3 examples/api-pagination-sync-audit.py --max-pages 3 --limit 5 --no-fail
 ```
 
 
