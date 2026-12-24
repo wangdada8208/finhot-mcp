@@ -155,6 +155,7 @@ python3 examples/topic-pairs.py > topics.jsonl
 - [`examples/mcp-contract-audit.py`](./examples/mcp-contract-audit.py)：零依赖六层 Streamable HTTP MCP 契约、清单与双语一致性审计脚本，对比线上 `/.well-known/mcp.json` 与仓库清单（`server.json`、`plugin.json`、`gemini-extension.json`、`mcp.json`、`.mcp.json`）及可选 `--check-icons` PNG IHDR 尺寸校验，检测 CORS/`OPTIONS` 与 `Accept` 协商对称性、协议版本协商（`2025-11-25`/`2025-06-18`/`2025-03-26`/未来版本降级）、10 项 JSON-RPC 2.0 负例（`-32700`/`-32600`/`-32601`/`-32602`/工具 `isError`）、`inputSchema`/`outputSchema` 完整性，以及全部 7 个工具的 EN/ZH `tools/call` 双语对称性、双通道字节成本、安全边界声明、英文汉字归属/正文分桶与热榜跳号缺失（支持 `--offline-dir`、`--json`、原子 `--out` 与 `--strict`）。
 - [`examples/discovery-surface-audit.py`](./examples/discovery-surface-audit.py)：零依赖跨清单 AI 与爬虫发现面一致性审计脚本，覆盖 `/robots.txt`、`/sitemap.xml`（含子图）、`/llms.txt`、`/en/llms.txt`、`/llms-full.txt`、`/en/llms-full.txt`、`/.well-known/mcp.json`、`/.well-known/api-catalog`（RFC 9727 Linkset）、`/.well-known/apis.json` 与 `/apis.json` SHA-256 别名一致、`/.well-known/bounty-mcp-registry.txt`、`/.well-known/security.txt`（RFC 9116）、`/openapi-v1.json`、`finhot.opml` 与仓库清单（`server.json`、`plugin.json`、`gemini-extension.json`、`.grok-plugin/plugin.json`、`mcp.json`、`.mcp.json`、`llms-install.md`），检测双层版本漂移、互链邻接矩阵与孤立面、`robots.txt` 与子图一致性及 RFC 9309 拦截冲突、CJK 安全边界的有界链接可达性（跳过 POST-only `/api/mcp`）、PNG IHDR 图标（`--check-icons`）、MCP `initialize` 运行时版本（`--check-mcp`）、OPML 线上 `<channel><link>` 对齐（`--check-opml-live`）及英文面汉字边界（支持 `--offline-dir`、`--json`、原子 `--out` 与 `--strict`）。
 - [`examples/api-pagination-sync-audit.py`](./examples/api-pagination-sync-audit.py)：零依赖六层 REST API v1 行为契约审计脚本，覆盖 `/api/v1/items` 游标分页（去重、单调排序、环检测、`limit` 与短词边界及篡改 `it3.` 游标探测）、筛选与检索谓词（`mode`、`category`、`window=24h`、`region=china` 与 `global` 互斥、双语 `q=` 检索）、`/api/v1/selected/snapshot` 与 `/api/v1/selected/changes` 增量同步及 5 类 `409 snapshot_required` 游标负例（缺失、乱码、篡改、错类 `nextPage`、跨端点 `it3.`）、`hot-topics` `fields=minimal` 压缩率与热榜跳号、`storyId` 关联校验、`dailies`/`weeklies`/`monthlies` 排序与 `/latest` 对齐、双语载荷一致性与英文汉字边界，以及多参数组合 ETag 碰撞与 `If-None-Match` `304` 重验证（支持 `--offline-dir`、`--json`、原子 `--out`、`--strict` 与 `--no-fail`）。
+- [`examples/link-graph-audit.py`](./examples/link-graph-audit.py)：零依赖六层双语内链拓扑、跳转链、Web App Manifest、图标与 HTML 资源卫生审计脚本，覆盖手动跳转追踪与中英尾斜杠状态码不对称检测、有界 BFS 点击深度/入度/死胡同/跨语言内链/站点地图孤岛分析、页内 `#fragment` 锚点校验与感知 `<noscript>` 的锚文本检查、Web App Manifest（`lang` 与 `start_url` 对齐及图标尺寸核验）与纯标准库 PNG（`IHDR`）/JPEG（`SOF`）/WebP（`VP8`/`VP8L`/`VP8X`）/GIF/多尺寸 ICO/SVG 二进制尺寸解析、HTML 语义（`h1`/跳级、地标、重复 ID、CLS 图片尺寸、阻塞式 `<head>` 脚本与静态资源可达性）及外链 HTTPS 卫生（支持 `--offline-dir`、`--json`、原子 `--out`、`--strict` 与 `--no-fail`）。
 
 ```bash
 # Node.js 20+：完成 MCP 生命周期、列出工具标注并打印热榜证据
@@ -240,6 +241,9 @@ python3 examples/discovery-surface-audit.py --check-icons --check-mcp --check-op
 
 # Python 3：审计 REST API v1 游标分页、筛选、增量同步游标守卫、双语一致性与多参数 ETag
 python3 examples/api-pagination-sync-audit.py --max-pages 3 --limit 5 --no-fail
+
+# Python 3：审计双语内链拓扑、尾斜杠跳转、#fragment 锚点、Web App Manifest、图标尺寸与 HTML 资源卫生
+python3 examples/link-graph-audit.py --max-pages 34 --max-depth 3 --max-asset-probes 30 --probe-external 8 --no-fail
 ```
 
 
