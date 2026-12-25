@@ -158,6 +158,7 @@ python3 examples/topic-pairs.py > topics.jsonl
 - [`examples/link-graph-audit.py`](./examples/link-graph-audit.py)：零依赖六层双语内链拓扑、跳转链、Web App Manifest、图标与 HTML 资源卫生审计脚本，覆盖手动跳转追踪与中英尾斜杠状态码不对称检测、有界 BFS 点击深度/入度/死胡同/跨语言内链/站点地图孤岛分析、页内 `#fragment` 锚点校验与感知 `<noscript>` 的锚文本检查、Web App Manifest（`lang` 与 `start_url` 对齐及图标尺寸核验）与纯标准库 PNG（`IHDR`）/JPEG（`SOF`）/WebP（`VP8`/`VP8L`/`VP8X`）/GIF/多尺寸 ICO/SVG 二进制尺寸解析、HTML 语义（`h1`/跳级、地标、重复 ID、CLS 图片尺寸、阻塞式 `<head>` 脚本与静态资源可达性）及外链 HTTPS 卫生（支持 `--offline-dir`、`--json`、原子 `--out`、`--strict` 与 `--no-fail`）。
 - [`examples/hreflang-canonical-audit.py`](./examples/hreflang-canonical-audit.py)：零依赖六层双语 `hreflang` 对称性、canonical、meta、OpenGraph、Twitter Card 与 OG 图片二进制审计脚本，覆盖从站点地图同时抽样已配对与未配对中英文页面、非自动跳转别名探测（`/` 与 `/zh/*`）、canonical / `og:url` / HTTP `Link: rel=canonical` 一致性与 `<meta name="robots">` / `X-Robots-Tag` 冲突检测、双向互链 `hreflang` 对称性与 `x-default` 校验（可捕获已收录页指向 `noindex` 无回链页的隐蔽缺陷）、`<html lang>` 与 `og:locale` 对齐、跨页重复 `<title>`/`description`、英文头部汉字泄漏检查、OG/Twitter 卡片完整性（含 `og:image:alt`/`twitter:image:alt`）及纯标准库 PNG/JPEG/WebP/GIF 魔数与尺寸核验（支持 `--offline-dir`、`--json`、原子 `--out`、`--strict` 与 `--no-fail`）。
 - [`examples/bilingual-content-fidelity-audit.py`](./examples/bilingual-content-fidelity-audit.py)：零依赖六层双语内容保真度、金融实体一致性与翻译漂移审计脚本，横向比对 REST API v1（`/api/v1/hot-topics`、`/items`、`/dailies`、`/stories/{id}`）、Agent Markdown（`/api/v1/agent/*`）与渲染后 HTML `<main>` 正文（跳过显式 `lang="zh*"` 元素），检测双语覆盖率与热榜缺号（含 Rank #1 缺失）、事件生命周期漂移（`active` vs `settled`、`reportCount` 差距与 `latestAt` 滞后）、百分比/基点/中西货币量级（去重标题与摘要重复项，捕获漏译及 `亿` vs `billion` 10 倍换算错误）、日期/季度与机构别名对齐、英文汉字与中文全角标点泄漏、乱码/双重转义/裸 HTML/模板占位符/抓取来源前缀错配、按翻译方向（`en_to_zh` / `zh_to_en`）区分的中英长度比异常，以及跨面标题/时间戳/`links.original` 一致性（支持 `--offline-dir`、`--json`、`--markdown-out`、原子 `--out`、`--strict` 与 `--no-fail`）。
+- [`examples/source-attribution-audit.py`](./examples/source-attribution-audit.py)：零依赖六层来源归属、外链引用卫生与出处可信度审计脚本，横跨 REST API v1（`/api/v1/items`、`/hot-topics`、`/dailies`、`/stories/{id}`）、双语 RSS（`/en/feed.xml`、`/feed.xml`）、Agent Markdown（`/api/v1/agent/*`）与渲染后 HTML 页面（`/en/items/{id}`、`/en/story/{id}`）：构建 `source.name` 与主域名映射、捕获转载来源错配（`文章来源：...` / `Source: ...`）及英文 `source.name` 汉字漂移、检测明文 `http://` 引用/追踪参数/短链/自引用/跨条重复归一化外链、校验中英引用 URL/协议/域名对齐、检查 `target="_blank"` 的 `rel="noopener"` 安全属性与 RSS `<source>`/`<description>` 原文链接、统计事件级信源多样性，并执行礼貌的手动跳转外链探测（`HEAD`→有界 `GET` 回退，区分真失效 `4xx`/`5xx` 与付费/鉴权/WAF 响应 `401`/`403`/`406`/`429`/`503`）（支持 `--skip-outbound`、`--offline-dir`、`--json`、`--markdown-out`、原子 `--out`、`--strict`、`--no-fail` 与内置 `--self-test`）。
 
 ```bash
 # Node.js 20+：完成 MCP 生命周期、列出工具标注并打印热榜证据
@@ -252,6 +253,9 @@ python3 examples/hreflang-canonical-audit.py --max-pages 60 --sample-per-sitemap
 
 # Python 3 — 审计双语内容保真度、金融实体一致性、事件生命周期漂移与 HTML <main> 汉字泄漏
 python3 examples/bilingual-content-fidelity-audit.py --item-limit 30 --hot-limit 10 --daily-limit 5 --story-sample 10 --no-fail
+
+# Python 3 — 审计来源归属、转载来源错配、外链引用卫生与外部信源可达性
+python3 examples/source-attribution-audit.py --item-limit 40 --max-outbound 16 --no-fail
 ```
 
 
