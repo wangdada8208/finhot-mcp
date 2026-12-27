@@ -41,9 +41,15 @@ FinHot 先把同一事件的报道归组，再对外提供精选条目、RSS、�
 热榜衡量的是关注广度和新近度。它不衡量重要性、准确性、价格影响或投资价值。
 
 - 排序窗口为 48 小时。
-- 每个独立参与方在窗口内只计一次。重复采集同一信源不会增加热度。
+- 每个已配置的采集渠道（信源条目）在窗口内只计一次；重复采集同一采集渠道不会增加热度。
+- **`sourceCount`、`signalCount`、`participantCount` 与 `sourceNames` 的当前口径：**
+  - `sourceCount` 统计挂接在该事件下的 editorial/采集渠道级条目数（事件详情接口的 `reportCount` 为总报道条数；内部渠道 ID 不在公开 JSON 中暴露）。
+  - `signalCount` 为热榜接口中挂接的 signal 类信源条目数。
+  - `/api/v1/hot-topics` 中的 `participantCount` 采用与 `sourceCount` + `signalCount` 相同的渠道级计数规则，而非按媒体显示名或共同上游出处去重。
+  - `sourceNames` 为去重后的媒体显示名列表，因此 `len(sourceNames)` 可能小于 `sourceCount`。
+  - **已知局限：** 同一媒体的不同采集渠道（如华尔街见闻 A 股与全球频道）目前会被分别计入；多家媒体转引同一上游原始报告（例如同一份赛迪报告）时也不会合并为单一参与方。在实测事件 `1eeb09da-1923-44fc-9acb-3f237602833e` 中，`sourceNames` 为 `["WallstreetCN", "East Money"]`，而 `sourceCount: 3`、`signalCount: 0`、`participantCount: 3`（含 2 条 WallstreetCN 快讯 `3221177` 与 `3221176`，以及 1 篇 East Money 报道）。按媒体与上游原出处去重已列为待运营方核查项。
 - 热度按 24 小时半衰期衰减。
-- 一个事件至少需要两个独立参与方，其中至少一个是 editorial 信源，才能进入热榜。
+- 一个事件按上述渠道级口径至少需要两个计入参与方，其中至少一个是 editorial 信源，才能进入热榜。
 - 趋势对比会排除在两个比较窗口内没有被完整观察的参与方。信源缺数据不会自动被当成热度下降。
 
 ## 生成摘要与事件综述

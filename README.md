@@ -14,6 +14,8 @@ Connect AI agents, coding assistants, and financial workflows to **[FinHot](http
 
 **Trust & transparency:** [Terms of Use](https://finhot.wangdada8208.xyz/en/terms), [Privacy Policy](https://finhot.wangdada8208.xyz/en/privacy), and [Feedback](https://finhot.wangdada8208.xyz/en/feedback).
 
+**GitHub-hosted doc mirrors** (for networks where the live host times out; snapshot `2026-12-27`, canonical live docs stay at `finhot.wangdada8208.xyz`): [Agent Guide (`docs/llms-full.txt`)](./docs/llms-full.txt) · [OpenAPI 3.1 Spec (`docs/openapi-v1.json`)](./docs/openapi-v1.json) · [Methodology (`METHODOLOGY.md`)](./METHODOLOGY.md).
+
 ## Remote MCP Server
 
 - **Endpoint**: `https://finhot.wangdada8208.xyz/api/mcp`

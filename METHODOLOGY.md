@@ -41,9 +41,15 @@ Clustering can still merge related events too aggressively or split one event in
 The hot-topic ranking measures attention breadth and recency. It does not measure importance, accuracy, price impact, or investment merit.
 
 - The ranking window is 48 hours.
-- Each independent participant counts once in the window. Repeated collection of the same source does not add heat.
+- Each configured feed channel (source entry) counts once in the window; repeated collection of the same feed channel does not add heat.
+- **How `sourceCount`, `signalCount`, `participantCount`, and `sourceNames` are defined (current behavior):**
+  - `sourceCount` counts the distinct editorial/feed-channel entries attached to the story (`reportCount` counts total attached reports on the story endpoint; internal channel IDs are not exposed in the public JSON).
+  - `signalCount` counts attached signal-source entries on the hot-topic endpoint.
+  - `participantCount` in `/api/v1/hot-topics` follows the same feed-level counting rule as `sourceCount` + `signalCount` rather than deduplicating by publisher display name or shared upstream citation.
+  - `sourceNames` lists unique publisher display names, so `len(sourceNames)` can be smaller than `sourceCount`.
+  - **Known limitation:** separate feed channels from the same publisher (such as WallstreetCN's A-share and global feeds) currently appear as separate entries and count separately, and multiple outlets citing the same upstream original report (for example, a shared CCID Consulting report) are not collapsed into a single participant. In observed live output for story `1eeb09da-1923-44fc-9acb-3f237602833e`, `sourceNames` is `["WallstreetCN", "East Money"]` while `sourceCount: 3`, `signalCount: 0`, and `participantCount: 3` (two WallstreetCN livenews items `3221177` and `3221176` plus one East Money article). Aligning publisher- and upstream-source deduplication is tracked as an operator review item.
 - Attention decays with a 24-hour half-life.
-- A story needs at least two independent participants, including at least one editorial source, before it can enter the ranking.
+- A story needs at least two counted participants (under the feed-level rule above), including at least one editorial source, before it can enter the ranking.
 - The trend comparison excludes participants whose sources were not observed throughout both comparison windows. Missing source data therefore does not automatically look like a decline.
 
 ## Generated summaries and digests
