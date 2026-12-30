@@ -71,12 +71,13 @@ Ready-to-copy client files are in [`examples/`](./examples):
 - [`examples/vscode-mcp.json`](./examples/vscode-mcp.json) — VS Code `.vscode/mcp.json` format (`servers` + `type: "http"`).
 - [`examples/claude-code.sh`](./examples/claude-code.sh) — copy-paste Claude Code setup script.
 
-### Available MCP Tools (7)
+### Available MCP Tools (8)
 
 | Tool | Description | Key Parameters |
 |---|---|---|
-| `finhot_get_latest` | Latest curated or all-public market items (`24h` / `7d`) | `window`, `mode`, `category`, `limit`, `lang` |
-| `finhot_search` | Search the last 7 days by company, topic, ticker, or person | `q`, `window`, `category`, `limit`, `lang` |
+| `finhot_get_latest` | Latest curated or all-public market items (`24h` / `7d`) | `window`, `mode`, `category`, `region`, `topic`, `limit`, `lang` |
+| `finhot_search` | Search the last 7 days by company, topic, ticker, or person | `q`, `window`, `category`, `region`, `topic`, `limit`, `lang` |
+| `finhot_get_topics` | List all 37 structured financial topics (slugs, labels, definitions, groups) | `lang` |
 | `finhot_get_hot_topics` | Current Top 10 trending financial events ranked by multi-source signal | `limit`, `lang` |
 | `finhot_get_story` | Evolving timeline, latest development, AI digest, and related events for a story | `public_id`, `report_limit`, `lang` |
 | `finhot_get_daily` | Curated daily market brief (latest or `YYYY-MM-DD`) | `date`, `lang` |
@@ -97,7 +98,7 @@ npm ci
 npm start
 ```
 
-The local MCP endpoint is `http://127.0.0.1:3000/mcp`. The reference server exposes the same seven read-only tool names, calls only anonymous public `/api/v1/*` endpoints, and labels its responses as reference implementation output. See [`reference-server/README.md`](./reference-server/README.md) for the exact tool-to-API mapping, validation commands, dependency pins, and boundaries.
+The local MCP endpoint is `http://127.0.0.1:3000/mcp`. The reference server exposes seven read-only tool names (the `finhot_get_topics` catalog is not served by the local reference), calls only anonymous public `/api/v1/*` endpoints, and labels its responses as reference implementation output. See [`reference-server/README.md`](./reference-server/README.md) for the exact tool-to-API mapping, validation commands, dependency pins, and boundaries.
 
 ---
 

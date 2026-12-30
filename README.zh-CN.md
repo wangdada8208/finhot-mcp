@@ -48,12 +48,13 @@ gemini extensions install https://github.com/wangdada8208/finhot-mcp
 
 仓库根目录同时内置符合 Agent Plugins 1.0.0 规范的 `plugin.json` 与 `mcp.json`。兼容客户端可以直接从这个便携包发现托管版 FinHot streamable HTTP MCP 服务，无需手工复制特定客户端配置。仓库还内置面向 Grok Build 兼容插件目录的 `.mcp.json`、`.grok-plugin/plugin.json` 与最小权限使用说明 `skills/finhot/SKILL.md`；它们都指向同一个匿名托管端点，不执行任何本地代码。
 
-### 7 个只读 MCP 工具
+### 8 个只读 MCP 工具
 
 | 工具名 | 用途 | 常用参数 |
 |---|---|---|
-| `finhot_get_latest` | 获取最近 24 小时或 7 天精选 / 全量金融快讯 | `window`, `mode`, `category`, `limit`, `lang` |
-| `finhot_search` | 按公司、行业、主题或人物检索近 7 天情报 | `q`, `window`, `category`, `limit`, `lang` |
+| `finhot_get_latest` | 获取最近 24 小时或 7 天精选 / 全量金融快讯 | `window`, `mode`, `category`, `region`, `topic`, `limit`, `lang` |
+| `finhot_search` | 按公司、行业、主题或人物检索近 7 天情报 | `q`, `window`, `category`, `region`, `topic`, `limit`, `lang` |
+| `finhot_get_topics` | 列出全部 37 个结构化金融专题（slug、名称、定义、分组） | `lang` |
 | `finhot_get_hot_topics` | 获取当前 Top 10 热门金融事件排行 | `limit`, `lang` |
 | `finhot_get_story` | 查看单个事件的演进时间线、AI 摘要与关联报道 | `public_id`, `report_limit`, `lang` |
 | `finhot_get_daily` | 获取每日金融精选日报（最新一期或指定日期） | `date`, `lang` |
@@ -74,7 +75,7 @@ npm ci
 npm start
 ```
 
-本地 MCP endpoint 为 `http://127.0.0.1:3000/mcp`。参考服务暴露相同的 7 个只读工具名，只调用匿名公开 `/api/v1/*` 接口，并在响应中明确标记为参考实现输出。具体工具与 API 映射、验证命令、依赖锁定版本和边界说明见 [`reference-server/README.md`](./reference-server/README.md)。
+本地 MCP endpoint 为 `http://127.0.0.1:3000/mcp`。参考服务暴露 7 个只读工具名（本地参考实现不含 `finhot_get_topics` 目录），只调用匿名公开 `/api/v1/*` 接口，并在响应中明确标记为参考实现输出。具体工具与 API 映射、验证命令、依赖锁定版本和边界说明见 [`reference-server/README.md`](./reference-server/README.md)。
 
 ---
 
