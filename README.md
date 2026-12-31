@@ -417,6 +417,7 @@ Directory and registry listings show distribution and public discovery. They are
 [![Glama MCP Score](https://glama.ai/mcp/connectors/io.github.wangdada8208/finhot/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.wangdada8208/finhot)
 [![FinHot on mcp.tc](https://mcp.tc/i/finhot/badge.svg)](https://mcp.tc/i/finhot)
 [![Listed in Awesome MCP Servers](https://sagargupta.online/awesome-mcp-servers/badge.svg)](https://github.com/Sagargupta16/awesome-mcp-servers)
+[![Emerging in Awesome AI Agents](https://img.shields.io/badge/Emerging_in-Awesome_AI_Agents-0969da)](https://nipunaranasinghe.github.io/awesome-ai-agents/#emerging?q=FinHot%20MCP)
 
 <details>
 <summary>Verified third-party directory evidence (updated 2026-12-14)</summary>
