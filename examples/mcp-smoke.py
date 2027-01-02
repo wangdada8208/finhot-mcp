@@ -35,6 +35,7 @@ USER_AGENT = "finhot-mcp-smoke/1.0 (+https://github.com/wangdada8208/finhot-mcp)
 EXPECTED_FINHOT_TOOLS = (
     "finhot_get_latest",
     "finhot_search",
+    "finhot_get_topics",
     "finhot_get_hot_topics",
     "finhot_get_story",
     "finhot_get_daily",
@@ -642,7 +643,7 @@ def parse_args(argv: Optional[List[str]] = None) -> argparse.Namespace:
     parser.add_argument("--lang", choices=("en", "zh"), default="en", help="Language passed to sample read-only tool calls.")
     parser.add_argument("--limit", type=int, default=1, help="Item limit for sample tool calls (1-5; default 1).")
     parser.add_argument("--timeout", type=float, default=DEFAULT_TIMEOUT, help=f"Per-request timeout in seconds (default {DEFAULT_TIMEOUT}).")
-    parser.add_argument("--expect-tool", action="append", default=[], help="Expected tool name (repeatable). Defaults to the 7 FinHot tools on finhot.wangdada8208.xyz.")
+    parser.add_argument("--expect-tool", action="append", default=[], help="Expected tool name (repeatable). Defaults to the 8 FinHot tools on finhot.wangdada8208.xyz.")
     parser.add_argument("--no-call-hot", action="store_true", help="Skip finhot_get_hot_topics probe.")
     parser.add_argument("--call-latest", action="store_true", help="Also probe finhot_get_latest (window=24h, mode=selected).")
     parser.add_argument("--call-daily", action="store_true", help="Also probe finhot_get_daily.")

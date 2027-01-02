@@ -47,7 +47,7 @@ Base URL: https://finhot.wangdada8208.xyz/api/v1. All operations are GET unless 
 
 - URL: https://finhot.wangdada8208.xyz/api/v1/items
 - Use: Recent public items, for timeline synchronization and keyword search over the last 24 hours or 7 days.
-- Parameters: `mode=selected|all` (default `selected`), `window=24h|7d` (default `7d`), `by=timeline|published` (default `timeline`), `category`, `region=all|global|china` (default `all`; `cn` is accepted as an alias for `china`), `q` (2–200 characters), `limit` (1–100, default 50), `cursor`, `lang`.
+- Parameters: `mode=selected|all` (default `selected`), `window=24h|7d` (default `7d`), `by=timeline|published` (default `timeline`), `category`, `ticker` (equity symbol, e.g. `NVDA`, `600519.SH`, `0700.HK`), `region=all|global|china` (default `all`; `cn` is accepted as an alias for `china`), `topic` (financial topic slug), `q` (2–200 characters), `limit` (1–100, default 50), `cursor`, `lang`.
 - Notes: `page.nextCursor` is opaque and valid only for the same query parameters; send it while `page.hasMore` is true. When following new items, page back only until a stored item id instead of rereading the whole 7-day window.
 
 ### `GET /api/v1/hot-topics`
@@ -144,8 +144,9 @@ Base URL: https://finhot.wangdada8208.xyz/api/v1. All operations are GET unless 
 
 Agent Markdown is optimized for an AI agent answering a person, not for durable machine parsing. Start at https://finhot.wangdada8208.xyz/api/v1/agent?lang=en; it lists current abilities and returns English Markdown with response instructions. Programs should use JSON endpoints instead.
 
-- Latest briefing: https://finhot.wangdada8208.xyz/api/v1/agent/latest?lang=en with `window`, `mode`, `category`, `limit` 1–30.
-- Search: https://finhot.wangdada8208.xyz/api/v1/agent/search?lang=en&q=keyword with `q` URL-encoded, `window`, `category`, `limit` 1–30.
+- Latest briefing: https://finhot.wangdada8208.xyz/api/v1/agent/latest?lang=en with `window`, `mode`, `category`, `region`, `topic`, `limit` 1–30.
+- Search: https://finhot.wangdada8208.xyz/api/v1/agent/search?lang=en&q=keyword with `q` URL-encoded, `window`, `category`, `region`, `topic`, `limit` 1–30.
+- Topics directory: https://finhot.wangdada8208.xyz/api/v1/agent/topics?lang=en lists valid financial topic slugs.
 - Trending: https://finhot.wangdada8208.xyz/api/v1/agent/hot?lang=en with `limit` 1–10.
 - Story timeline: use only the Timeline URL returned in Trending output; optional `limit` is 1–50.
 - Reports: https://finhot.wangdada8208.xyz/api/v1/agent/daily?lang=en, https://finhot.wangdada8208.xyz/api/v1/agent/daily/2026-09-30?lang=en, https://finhot.wangdada8208.xyz/api/v1/agent/weekly?lang=en, https://finhot.wangdada8208.xyz/api/v1/agent/weekly/2026-W39?lang=en, https://finhot.wangdada8208.xyz/api/v1/agent/monthly?lang=en, https://finhot.wangdada8208.xyz/api/v1/agent/monthly/2026-09?lang=en.
@@ -177,10 +178,11 @@ curl -X POST https://finhot.wangdada8208.xyz/api/mcp \
   --data '{"jsonrpc":"2.0","id":1,"method":"initialize","params":{"protocolVersion":"2025-03-26","capabilities":{},"clientInfo":{"name":"curl-check","version":"1.0"}}}'
 ```
 
-The server exposes these 7 read-only tools. Every tool also accepts `lang` (`zh` default, `en` for English):
+The server exposes these 8 read-only tools. Every tool also accepts `lang` (`zh` default, `en` for English):
 
-- `finhot_get_latest`: Build a briefing for the past 24 hours or 7 days. Input: `window` (default 24h), `mode` (default selected), `category`, `limit` 1–30 (default 10), `lang`.
-- `finhot_search`: Search the last 7 days by company, institution, regulator, person, or keyword; it expands from curated picks to all public items only when picks have no match. Input: `q` required (2–200 characters), `window` (default 7d), `category`, `limit` 1–30, `lang`.
+- `finhot_get_latest`: Build a briefing for the past 24 hours or 7 days. Input: `window` (default 24h), `mode` (default selected), `category`, `region` (`all|global|china`, `cn` alias), `topic`, `limit` 1–30 (default 10), `lang`.
+- `finhot_search`: Search the last 7 days by company, institution, regulator, person, or keyword; it expands from curated picks to all public items only when picks have no match. Input: `q` required (2–200 characters), `window` (default 7d), `category`, `region` (`all|global|china`, `cn` alias), `topic`, `limit` 1–30, `lang`.
+- `finhot_get_topics`: List all supported financial topic slugs, groups, and definitions. Input: `lang`.
 - `finhot_get_hot_topics`: Read the current Trending board and discover valid story public IDs. Input: `limit` 1–10 (default 10), `lang`; returns one-based ranks and never the internal heat score.
 - `finhot_get_story`: Read one story's latest development, AI synthesis, report timeline, and related stories. Input: `public_id` required, copied exactly from Trending or another story result; `report_limit` 1–50 (default 20), `lang`.
 - `finhot_get_daily`: Read the edited Daily Brief rather than a rolling 24-hour list. Input: Optional `date` such as 2026-09-30; omit for latest; `lang`.

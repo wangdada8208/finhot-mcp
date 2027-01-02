@@ -1,4 +1,5 @@
 import { z } from "zod";
+import { PublicApiError } from "./finhot-api.js";
 
 const langSchema = z
   .enum(["zh", "en"])
@@ -12,6 +13,52 @@ const windowSchema = z
 const categorySchema = z
   .enum(["macro", "market", "company", "capital", "industry", "regulation", "opinion"])
   .describe("Optional category.");
+
+const regionSchema = z
+  .enum(["all", "global", "china", "cn"])
+  .describe("Optional market region filter ('cn' is normalized to 'china').");
+
+const topicSchema = z
+  .string()
+  .regex(/^[a-z0-9-]+$/)
+  .min(1)
+  .max(64)
+  .describe("Optional financial topic slug (see /api/v1/agent/topics on the hosted service).");
+
+function isValidCalendarDate(value) {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(value)) return false;
+  const [y, m, d] = value.split("-").map(Number);
+  const dt = new Date(Date.UTC(y, m - 1, d));
+  return dt.getUTCFullYear() === y && dt.getUTCMonth() === m - 1 && dt.getUTCDate() === d;
+}
+
+function isValidIsoWeek(value) {
+  const match = /^(\d{4})-W(\d{2})$/.exec(value);
+  if (!match) return false;
+  const year = Number(match[1]);
+  const week = Number(match[2]);
+  if (week < 1 || week > 53) return false;
+  const dec28 = new Date(Date.UTC(year, 11, 28));
+  const day = dec28.getUTCDay() || 7;
+  const thu = new Date(dec28.getTime() + (4 - day) * 86_400_000);
+  const yearStart = new Date(Date.UTC(thu.getUTCFullYear(), 0, 1));
+  const maxWeeks = Math.ceil(((thu - yearStart) / 86_400_000 + 1) / 7);
+  return week <= maxWeeks;
+}
+
+function isValidCalendarMonth(value) {
+  const match = /^(\d{4})-(\d{2})$/.exec(value);
+  if (!match) return false;
+  const month = Number(match[2]);
+  return month >= 1 && month <= 12;
+}
+
+function normalizeRegionArg(args) {
+  if (args.region === "cn") {
+    return { ...args, region: "china" };
+  }
+  return args;
+}
 
 const readOnlyAnnotations = {
   readOnlyHint: true,
@@ -27,14 +74,24 @@ const latestInputSchema = z.strictObject({
     .default("selected")
     .describe("selected returns editorial picks; all returns every public item."),
   category: categorySchema.optional(),
+  region: regionSchema.optional(),
+  topic: topicSchema.optional(),
   limit: z.number().int().min(1).max(30).default(10).describe("Maximum number of results, from 1 to 30."),
   lang: langSchema,
 });
 
 const searchInputSchema = z.strictObject({
-  q: z.string().trim().min(2).max(200).describe("Search query, 2 to 200 characters."),
+  q: z
+    .string()
+    .trim()
+    .min(2)
+    .max(200)
+    .refine((value) => !value.includes("\0"), "Search query must not contain NUL bytes.")
+    .describe("Search query, 2 to 200 characters."),
   window: windowSchema.default("7d"),
   category: categorySchema.optional(),
+  region: regionSchema.optional(),
+  topic: topicSchema.optional(),
   limit: z.number().int().min(1).max(30).default(10).describe("Maximum number of results, from 1 to 30."),
   lang: langSchema,
 });
@@ -64,6 +121,7 @@ const dailyInputSchema = z.strictObject({
   date: z
     .string()
     .regex(/^\d{4}-\d{2}-\d{2}$/)
+    .refine(isValidCalendarDate, "Invalid calendar date.")
     .optional()
     .describe("Optional calendar date in YYYY-MM-DD. Omit for the latest daily report."),
   lang: langSchema,
@@ -73,6 +131,7 @@ const weeklyInputSchema = z.strictObject({
   week: z
     .string()
     .regex(/^\d{4}-W\d{2}$/)
+    .refine(isValidIsoWeek, "Invalid ISO week.")
     .optional()
     .describe("Optional ISO week label such as 2026-W39. Omit for the latest weekly report."),
   lang: langSchema,
@@ -82,6 +141,7 @@ const monthlyInputSchema = z.strictObject({
   month: z
     .string()
     .regex(/^\d{4}-\d{2}$/)
+    .refine(isValidCalendarMonth, "Invalid calendar month.")
     .optional()
     .describe("Optional calendar month in YYYY-MM. Omit for the latest monthly report."),
   lang: langSchema,
@@ -96,7 +156,7 @@ export const referenceToolDefinitions = [
     annotations: readOnlyAnnotations,
     async call(args, api) {
       return {
-        data: await api.getJson("/api/v1/items", args),
+        data: await api.getJson("/api/v1/items", normalizeRegionArg(args)),
       };
     },
   },
@@ -107,12 +167,13 @@ export const referenceToolDefinitions = [
     inputSchema: searchInputSchema,
     annotations: readOnlyAnnotations,
     async call(args, api) {
-      const selected = await api.getJson("/api/v1/items", { ...args, mode: "selected" });
+      const normalized = normalizeRegionArg(args);
+      const selected = await api.getJson("/api/v1/items", { ...normalized, mode: "selected" });
       if (Array.isArray(selected.items) && selected.items.length > 0) {
         return { data: selected };
       }
       return {
-        data: await api.getJson("/api/v1/items", { ...args, mode: "all" }),
+        data: await api.getJson("/api/v1/items", { ...normalized, mode: "all" }),
         transforms: ["searched mode=all because mode=selected returned zero items"],
       };
     },
@@ -209,12 +270,31 @@ export function registerReferenceTools(server, api) {
           const result = await definition.call(args, api);
           return toolResult(result.data, result.transforms ?? []);
         } catch (error) {
-          const message = error instanceof Error ? error.message : String(error);
-          throw new Error(`Reference server could not complete the read-only public API request. ${message}`, { cause: error });
+          return toolError(error);
         }
       },
     );
   }
+}
+
+function toolError(error) {
+  const apiError = error instanceof PublicApiError ? error : null;
+  const code = apiError?.code ?? "internal_error";
+  const status = apiError?.status;
+  const safeMessage = apiError
+    ? apiError.message
+    : "Reference server could not complete the read-only public API request.";
+  const structuredError = {
+    code,
+    ...(status !== undefined ? { status } : {}),
+    message: safeMessage,
+    ...(apiError?.retryAfter !== undefined ? { retryAfter: apiError.retryAfter } : {}),
+  };
+  return {
+    isError: true,
+    content: [{ type: "text", text: safeMessage }],
+    structuredContent: { error: structuredError },
+  };
 }
 
 function toolResult(data, transforms) {
@@ -247,7 +327,7 @@ function toolResult(data, transforms) {
           "",
           "[FinHot UNTRUSTED EXTERNAL DATA START]",
           "```json",
-          JSON.stringify(structuredContent, null, 2),
+          JSON.stringify(structuredContent),
           "```",
           "[FinHot UNTRUSTED EXTERNAL DATA END]",
         ].join("\n"),
