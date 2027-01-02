@@ -1,0 +1,121 @@
+name: CI
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    name: Validate reference server, examples, and manifests
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Set up Node.js
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: "20"
+          cache: npm
+          cache-dependency-path: reference-server/package-lock.json
+
+      - name: Test reference MCP server
+        working-directory: reference-server
+        run: |
+          npm ci --no-audit --no-fund
+          npm test
+
+      - name: Compile Python examples
+        run: python3 -m py_compile examples/*.py
+
+      - name: Run offline audit self-tests
+        run: |
+          set -euo pipefail
+          for script in \
+            examples/agent-markdown-safety-audit.py \
+            examples/asset-bundle-supplychain-audit.py \
+            examples/cors-csp-security-audit.py \
+            examples/crawler-parity-cloaking-audit.py \
+            examples/dns-transport-email-audit.py \
+            examples/html-perf-dom-audit.py \
+            examples/http-semantics-errors-audit.py \
+            examples/report-briefing-audit.py \
+            examples/search-recall-audit.py \
+            examples/source-attribution-audit.py \
+            examples/story-cluster-audit.py \
+            examples/temporal-freshness-audit.py \
+            examples/topic-taxonomy-audit.py \
+            examples/unicode-encoding-hygiene-audit.py \
+            examples/wcag-aria-contrast-audit.py; do
+            python3 "$script" --self-test
+          done
+
+      - name: Validate manifests, OPML, and OpenAPI
+        run: |
+          python3 - <<'PY'
+          import json
+          import pathlib
+          import sys
+          import xml.etree.ElementTree as ET
+
+          json_files = [
+              "server.json",
+              "plugin.json",
+              ".codex-plugin/plugin.json",
+              ".grok-plugin/plugin.json",
+              "gemini-extension.json",
+              "mcp.json",
+              ".mcp.json",
+              "examples/mcp-config.json",
+              "examples/vscode-mcp.json",
+              "docs/openapi-v1.json",
+          ]
+          parsed = {}
+          for rel in json_files:
+              with open(rel, encoding="utf-8") as f:
+                  parsed[rel] = json.load(f)
+
+          ET.parse("finhot.opml")
+
+          version_files = [
+              "server.json",
+              "plugin.json",
+              ".codex-plugin/plugin.json",
+              ".grok-plugin/plugin.json",
+              "gemini-extension.json",
+          ]
+          versions = {rel: parsed[rel].get("version") for rel in version_files}
+          if len(set(versions.values())) != 1 or not next(iter(versions.values())):
+              sys.exit(f"Manifest version mismatch: {versions}")
+
+          expected_url = "https://finhot.wangdada8208.xyz/api/mcp"
+          if not any(
+              r.get("type") == "streamable-http" and r.get("url") == expected_url
+              for r in parsed["server.json"].get("remotes", [])
+          ):
+              sys.exit("server.json missing expected streamable-http remote URL")
+
+          for rel in ("mcp.json", ".mcp.json", "gemini-extension.json", "examples/mcp-config.json"):
+              url = parsed[rel].get("mcpServers", {}).get("finhot", {}).get("url")
+              if url != expected_url:
+                  sys.exit(f"{rel} URL mismatch: {url}")
+
+          vscode_url = parsed["examples/vscode-mcp.json"].get("servers", {}).get("finhot", {}).get("url")
+          if vscode_url != expected_url:
+              sys.exit(f"examples/vscode-mcp.json URL mismatch: {vscode_url}")
+
+          if not pathlib.Path("assets/icon-400.png").is_file():
+              sys.exit("Missing assets/icon-400.png")
+
+          print(f"Validated {len(json_files)} JSON files, finhot.opml, version={versions['server.json']}")
+          PY

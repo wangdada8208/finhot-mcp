@@ -6,10 +6,15 @@ on:
       - "v*"
   workflow_dispatch:
 
+concurrency:
+  group: publish-mcp
+  cancel-in-progress: false
+
 jobs:
   publish:
     name: Publish server to MCP Registry
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     permissions:
       id-token: write
       contents: read
@@ -18,7 +23,7 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v5
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
       - name: Install cosign
         uses: sigstore/cosign-installer@6f9f17788090df1f26f669e9d70d6ae9567deba6
@@ -33,7 +38,7 @@ jobs:
           curl --fail --location --silent --show-error --output "$archive.sigstore.json" "$base_url/$archive.sigstore.json"
           cosign verify-blob \
             --bundle "$archive.sigstore.json" \
-            --certificate-identity "https://github.com/modelcontextprotocol/registry/.github/workflows/release.yml@refs/tags/v1.8.16" \
+            --certificate-identity "https://github.com/modelcontextprotocol/registry/.github/workflows/release.yml@refs/tags/${MCP_PUBLISHER_VERSION}" \
             --certificate-oidc-issuer "https://token.actions.githubusercontent.com" \
             "$archive"
           tar xzf "$archive" mcp-publisher
@@ -64,7 +69,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          version="$(python3 -c 'import json; print(json.load(open("server.json", encoding="utf-8"))["version"])')"
+          version="$(python3 -c 'import json, pathlib; print(json.loads(pathlib.Path("server.json").read_text(encoding="utf-8"))["version"])')"
           if [ "${GITHUB_EVENT_NAME}" = "push" ]; then
             tag_version="${GITHUB_REF_NAME#v}"
             if [ "${tag_version}" != "${version}" ]; then
