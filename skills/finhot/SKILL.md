@@ -11,6 +11,7 @@ FinHot is a free, anonymous, read-only financial intelligence service covering C
 
 - `finhot_get_latest` — latest curated or all-public market items for the last 24 hours or 7 days.
 - `finhot_search` — search the last 7 days by company, topic, ticker, person, or theme.
+- `finhot_get_topics` — list all supported financial topic slugs, groups, and definitions.
 - `finhot_get_hot_topics` — current Top 10 cross-source trending financial events.
 - `finhot_get_story` — evolving timeline, latest development, AI digest, and related reports for one story.
 - `finhot_get_daily` — curated daily market brief.

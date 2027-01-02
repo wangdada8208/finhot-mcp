@@ -42,10 +42,11 @@ Use this exact configuration in Cline, Cursor, Windsurf, Claude Desktop, or anot
 
 ## Verification
 
-After connecting, `tools/list` should show these seven read-only tools:
+After connecting, `tools/list` should show these eight read-only tools:
 
 - `finhot_get_latest`
 - `finhot_search`
+- `finhot_get_topics`
 - `finhot_get_hot_topics`
 - `finhot_get_story`
 - `finhot_get_daily`

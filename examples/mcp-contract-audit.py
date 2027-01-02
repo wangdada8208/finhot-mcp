@@ -67,6 +67,7 @@ FUTURE_PROTOCOL_VERSION = "2099-01-01"
 EXPECTED_FINHOT_TOOLS: Tuple[str, ...] = (
     "finhot_get_latest",
     "finhot_search",
+    "finhot_get_topics",
     "finhot_get_hot_topics",
     "finhot_get_story",
     "finhot_get_daily",
@@ -1122,7 +1123,7 @@ def audit_schemas(
         if missing:
             findings.append(make_finding("ERROR", "missing_expected_tools", "tools/list", f"Missing FinHot tools: {missing}"))
         if extra:
-            findings.append(make_finding("INFO", "extra_tools_present", "tools/list", f"Additional tools beyond 7 documented: {extra}"))
+            findings.append(make_finding("INFO", "extra_tools_present", "tools/list", f"Additional tools beyond 8 documented: {extra}"))
 
     return {
         "status": resp["status"],
@@ -1329,6 +1330,8 @@ def audit_tools_call_parity(
         tool_specs.append(("finhot_get_latest", {"lang": "en", "limit": 5}, {"lang": "zh", "limit": 5}))
     if "finhot_search" in tool_names:
         tool_specs.append(("finhot_search", {"q": "Fed", "lang": "en", "limit": 5}, {"q": "Fed", "lang": "zh", "limit": 5}))
+    if "finhot_get_topics" in tool_names:
+        tool_specs.append(("finhot_get_topics", {"lang": "en"}, {"lang": "zh"}))
     if "finhot_get_hot_topics" in tool_names:
         tool_specs.append(("finhot_get_hot_topics", {"lang": "en", "limit": 10}, {"lang": "zh", "limit": 10}))
     if "finhot_get_daily" in tool_names:

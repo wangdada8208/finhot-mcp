@@ -61,6 +61,15 @@
             }
           },
           {
+            "name": "ticker",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "maxLength": 16
+            },
+            "description": "Optional equity ticker filter (e.g. `NVDA`, `$NVDA`, `600519.SH`, `0700.HK`). Normalized to canonical uppercase form; malformed values return HTTP 400."
+          },
+          {
             "name": "region",
             "in": "query",
             "schema": {
@@ -73,6 +82,14 @@
               "default": "all"
             },
             "description": "Optional editorial market scope. Applies to both selected and all items. The case-insensitive alias `cn` is accepted and normalized to `china`."
+          },
+          {
+            "name": "topic",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            },
+            "description": "Optional financial topic slug from the site's topic taxonomy (discover valid slugs at /api/v1/agent/topics). Bound into pagination cursors."
           },
           {
             "name": "window",
@@ -3866,6 +3883,10 @@
                   "timelineDesc",
                   "publishedAtDesc"
                 ]
+              },
+              "topic": {
+                "type": "string",
+                "description": "Echoed when a topic slug was supplied."
               }
             }
           },
